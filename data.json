@@ -1,0 +1,28 @@
+{
+  "Toshkent viloyati": {
+    "Oqqoʻrgʻon tumani": {
+      "hokim": "Ismi Familiyasi (hokim)",
+      "mahalla": "Mahalla raisi: X. Y.",
+      "yoshlar": "Yoshlar yetakchisi: Z. Q."
+    }
+  },
+  "andijon": {
+    "izboskan": {
+      "hokim": "humoyun",
+      "mahalla": "akmal",
+      "yoshlar": "jamshit"
+    },
+    "yakasaroy": {
+      "hokim": "bobur ",
+      "mahalla": "sarvar",
+      "yoshlar": "akmal"
+    }
+  },
+  "namangan ": {
+    "joybog": {
+      "hokim": "men",
+      "mahalla": "sayt",
+      "yoshlar": "nodit"
+    }
+  }
+}
