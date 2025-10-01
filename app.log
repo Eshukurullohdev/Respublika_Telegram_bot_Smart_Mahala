@@ -1,0 +1,1477 @@
+2025-09-29 21:26:07,185 - httpx - DEBUG - load_ssl_context verify=True cert=None trust_env=True http2=False
+2025-09-29 21:26:07,187 - httpx - DEBUG - load_verify_locations cafile='C:\\Users\\hp\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\certifi\\cacert.pem'
+2025-09-29 21:26:07,206 - httpx - DEBUG - load_ssl_context verify=True cert=None trust_env=True http2=False
+2025-09-29 21:26:07,207 - httpx - DEBUG - load_verify_locations cafile='C:\\Users\\hp\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\certifi\\cacert.pem'
+2025-09-29 21:26:07,234 - asyncio - DEBUG - Using proactor: IocpProactor
+2025-09-29 21:26:07,290 - telegram.ext.ExtBot - DEBUG - Entering: get_me
+2025-09-29 21:26:07,308 - httpcore.connection - DEBUG - connect_tcp.started host='api.telegram.org' port=443 local_address=None timeout=5.0 socket_options=None
+2025-09-29 21:26:07,363 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.100.6:5000
+2025-09-29 21:26:07,363 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-09-29 21:26:07,523 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000002909AF7DA50>
+2025-09-29 21:26:07,523 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000002909ADEAD40> server_hostname='api.telegram.org' timeout=5.0
+2025-09-29 21:26:07,688 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000002909AF26350>
+2025-09-29 21:26:07,689 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:26:07,691 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:26:07,692 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:26:07,693 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:26:07,694 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:26:07,840 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:26:07 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'253'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:26:07,841 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getMe "HTTP/1.1 200 OK"
+2025-09-29 21:26:07,842 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:26:07,843 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:26:07,843 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:26:07,844 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:26:07,846 - telegram.ext.ExtBot - DEBUG - User(api_kwargs={'can_connect_to_business': False, 'has_main_web_app': False}, can_join_groups=True, can_read_all_group_messages=False, first_name='test bot', id=8250661516, is_bot=True, supports_inline_queries=False, username='Testsinovvv_bot')
+2025-09-29 21:26:07,848 - telegram.ext.ExtBot - DEBUG - Exiting: get_me
+2025-09-29 21:26:07,849 - telegram.ext.ExtBot - DEBUG - This Bot is already initialized.
+2025-09-29 21:26:07,851 - telegram.ext.Updater - DEBUG - Updater started (polling)
+2025-09-29 21:26:07,852 - telegram.ext.Updater - DEBUG - Start network loop retry bootstrap del webhook
+2025-09-29 21:26:07,852 - telegram.ext.Updater - DEBUG - Deleting webhook
+2025-09-29 21:26:07,852 - telegram.ext.ExtBot - DEBUG - Entering: delete_webhook
+2025-09-29 21:26:07,855 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:26:07,856 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:26:07,857 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:26:07,857 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:26:07,860 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:26:07,972 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:26:07 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'68'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:26:07,974 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/deleteWebhook "HTTP/1.1 200 OK"
+2025-09-29 21:26:07,974 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:26:07,975 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:26:07,976 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:26:07,977 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:26:07,978 - telegram.ext.ExtBot - DEBUG - True
+2025-09-29 21:26:07,978 - telegram.ext.ExtBot - DEBUG - Exiting: delete_webhook
+2025-09-29 21:26:07,978 - telegram.ext.Updater - DEBUG - Bootstrap done
+2025-09-29 21:26:07,980 - telegram.ext.Updater - DEBUG - Waiting for polling to start
+2025-09-29 21:26:07,980 - telegram.ext.Updater - DEBUG - Polling updates from Telegram started
+2025-09-29 21:26:07,981 - telegram.ext.Updater - DEBUG - Start network loop retry getting Updates
+2025-09-29 21:26:07,981 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:26:07,986 - apscheduler.scheduler - INFO - Scheduler started
+2025-09-29 21:26:07,986 - telegram.ext.Application - DEBUG - JobQueue started
+2025-09-29 21:26:07,987 - telegram.ext.Application - INFO - Application started
+2025-09-29 21:26:07,988 - httpcore.connection - DEBUG - connect_tcp.started host='api.telegram.org' port=443 local_address=None timeout=5.0 socket_options=None
+2025-09-29 21:26:07,989 - apscheduler.scheduler - DEBUG - Looking for jobs to run
+2025-09-29 21:26:07,991 - apscheduler.scheduler - DEBUG - No jobs; waiting until a job is added
+2025-09-29 21:26:09,024 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000002909AF7C790>
+2025-09-29 21:26:09,026 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000002909ADEB0C0> server_hostname='api.telegram.org' timeout=5.0
+2025-09-29 21:26:09,175 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000002909AF7FFD0>
+2025-09-29 21:26:09,176 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:26:09,178 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:26:09,179 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:26:09,181 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:26:09,182 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:26:09,411 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:09] "GET /admin HTTP/1.1" 200 -
+2025-09-29 21:26:11,045 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:11] "GET /admin/viloyatlar HTTP/1.1" 200 -
+2025-09-29 21:26:12,070 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:12] "GET /admin/tumanlar HTTP/1.1" 200 -
+2025-09-29 21:26:13,222 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:13] "GET /admin/mfylar HTTP/1.1" 200 -
+2025-09-29 21:26:13,798 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:13] "GET /admin/mfylar HTTP/1.1" 200 -
+2025-09-29 21:26:13,976 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:13] "GET /admin/mfylar HTTP/1.1" 200 -
+2025-09-29 21:26:14,185 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:14] "GET /admin/mfylar HTTP/1.1" 200 -
+2025-09-29 21:26:14,517 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:14] "GET /admin/mfylar HTTP/1.1" 200 -
+2025-09-29 21:26:15,058 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:15] "GET /admin/mfylar HTTP/1.1" 200 -
+2025-09-29 21:26:16,245 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:16] "GET /admin/mfylar HTTP/1.1" 200 -
+2025-09-29 21:26:16,883 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:16] "GET /admin/mfylar HTTP/1.1" 200 -
+2025-09-29 21:26:19,289 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:26:19 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:26:19,290 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:26:19,292 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:26:19,292 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:26:19,292 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:26:19,294 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:26:19,295 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:26:19,295 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:26:19,296 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:26:19,296 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:26:19,299 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:26:19,301 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:26:19,302 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:26:19,304 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:26:19,305 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:26:19,408 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:19] "GET /admin/foydalanuvchilar HTTP/1.1" 200 -
+2025-09-29 21:26:24,140 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:24] "GET /admin/tumanlar HTTP/1.1" 200 -
+2025-09-29 21:26:25,159 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:25] "GET /admin/foydalanuvchilar HTTP/1.1" 200 -
+2025-09-29 21:26:25,848 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:25] "GET /admin/mfylar HTTP/1.1" 200 -
+2025-09-29 21:26:26,051 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:26] "GET /admin/mfylar HTTP/1.1" 200 -
+2025-09-29 21:26:26,840 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:26] "GET /admin/foydalanuvchilar HTTP/1.1" 200 -
+2025-09-29 21:26:27,030 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:27] "GET /admin/mfylar HTTP/1.1" 200 -
+2025-09-29 21:26:27,510 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:27] "GET /admin/lavozimlar HTTP/1.1" 200 -
+2025-09-29 21:26:28,665 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:28] "GET /admin/hisobotlar HTTP/1.1" 200 -
+2025-09-29 21:26:29,413 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:26:29 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:26:29,414 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:26:29,415 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:26:29,416 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:26:29,418 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:26:29,419 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:26:29,423 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:26:29,426 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:26:29,428 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:26:29,430 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:26:29,442 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:26:29,448 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:26:29,456 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:26:29,463 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:26:29,464 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:26:30,322 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:30] "GET /admin/sozlamalar HTTP/1.1" 200 -
+2025-09-29 21:26:31,085 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:31] "GET /admin/sozlamalar HTTP/1.1" 200 -
+2025-09-29 21:26:31,650 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:31] "GET /admin/sozlamalar HTTP/1.1" 200 -
+2025-09-29 21:26:32,420 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:32] "GET /admin/sozlamalar HTTP/1.1" 200 -
+2025-09-29 21:26:33,626 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:33] "GET /admin/lavozimlar HTTP/1.1" 200 -
+2025-09-29 21:26:34,419 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:34] "GET /admin/lavozimlar HTTP/1.1" 200 -
+2025-09-29 21:26:34,618 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:34] "GET /admin/lavozimlar HTTP/1.1" 200 -
+2025-09-29 21:26:34,788 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:34] "GET /admin/lavozimlar HTTP/1.1" 200 -
+2025-09-29 21:26:39,569 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:26:39 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:26:39,572 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:26:39,573 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:26:39,574 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:26:39,575 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:26:39,578 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:26:39,580 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:26:39,581 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:26:39,582 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:26:39,598 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:26:39,604 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:26:39,608 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:26:39,609 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:26:39,611 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:26:39,612 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:26:49,580 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:49] "POST /admin/add_viloyat HTTP/1.1" 200 -
+2025-09-29 21:26:49,936 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:26:49 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:26:49,939 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:26:49,939 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:26:49,940 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:26:49,942 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:26:49,943 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:26:49,946 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:26:49,947 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:26:49,948 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:26:49,949 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:26:49,955 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:26:49,958 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:26:49,960 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:26:49,968 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:26:49,973 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:26:50,673 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:26:50] "GET /admin/lavozimlar HTTP/1.1" 200 -
+2025-09-29 21:26:54,098 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:26:54 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'418'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:26:54,099 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:26:54,100 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:26:54,102 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:26:54,102 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:26:54,103 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:26:54,105 - telegram.ext.ExtBot - DEBUG - Getting updates: [816946660]
+2025-09-29 21:26:54,108 - telegram.ext.ExtBot - DEBUG - (Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Humoyun', id=7678962106, last_name='Mamasodiqov', type=<ChatType.PRIVATE>, username='xumoyun731'), date=datetime.datetime(2025, 9, 29, 16, 26, 53, tzinfo=<UTC>), delete_chat_photo=False, entities=(MessageEntity(length=6, offset=0, type=<MessageEntityType.BOT_COMMAND>),), from_user=User(first_name='Humoyun', id=7678962106, is_bot=False, language_code='en', last_name='Mamasodiqov', username='xumoyun731'), group_chat_created=False, message_id=2898, supergroup_chat_created=False, text='/start'), update_id=816946660),)
+2025-09-29 21:26:54,111 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:26:54,112 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:26:54,114 - telegram.ext.Application - DEBUG - Processing update Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Humoyun', id=7678962106, last_name='Mamasodiqov', type=<ChatType.PRIVATE>, username='xumoyun731'), date=datetime.datetime(2025, 9, 29, 16, 26, 53, tzinfo=<UTC>), delete_chat_photo=False, entities=(MessageEntity(length=6, offset=0, type=<MessageEntityType.BOT_COMMAND>),), from_user=User(first_name='Humoyun', id=7678962106, is_bot=False, language_code='en', last_name='Mamasodiqov', username='xumoyun731'), group_chat_created=False, message_id=2898, supergroup_chat_created=False, text='/start'), update_id=816946660)
+2025-09-29 21:26:54,120 - telegram.ext.ExtBot - DEBUG - Entering: send_message
+2025-09-29 21:26:54,123 - httpcore.connection - DEBUG - close.started
+2025-09-29 21:26:54,129 - httpcore.connection - DEBUG - close.complete
+2025-09-29 21:26:54,131 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:26:54,133 - httpcore.connection - DEBUG - connect_tcp.started host='api.telegram.org' port=443 local_address=None timeout=5.0 socket_options=None
+2025-09-29 21:26:54,137 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:26:54,138 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:26:54,141 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:26:54,141 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:26:54,251 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000002909AF18DF0>
+2025-09-29 21:26:54,253 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000002909ADEAD40> server_hostname='api.telegram.org' timeout=5.0
+2025-09-29 21:26:54,363 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000002909AF1BDC0>
+2025-09-29 21:26:54,364 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:26:54,366 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:26:54,368 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:26:54,371 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:26:54,373 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:26:54,590 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:26:54 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'860'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:26:54,592 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/sendMessage "HTTP/1.1 200 OK"
+2025-09-29 21:26:54,593 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:26:54,593 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:26:54,594 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:26:54,595 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:26:54,854 - telegram.ext.ExtBot - DEBUG - Exiting: send_message
+2025-09-29 21:27:04,252 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:27:04 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:27:04,254 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:27:04,254 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:27:04,255 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:27:04,256 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:27:04,257 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:27:04,258 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:27:04,259 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:27:04,260 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:27:04,263 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:27:04,266 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:27:04,271 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:27:04,272 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:27:04,276 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:27:04,280 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:27:05,919 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:27:05] "[33mPOST /admin/add_tuman HTTP/1.1[0m" 404 -
+2025-09-29 21:27:11,816 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:27:11 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'1138'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:27:11,818 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:27:11,818 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:27:11,820 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:27:11,821 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:27:11,822 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:27:11,828 - telegram.ext.ExtBot - DEBUG - Getting updates: [816946661]
+2025-09-29 21:27:11,925 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:27:11,932 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:27:12,002 - telegram.ext.ExtBot - DEBUG - Entering: answer_callback_query
+2025-09-29 21:27:12,023 - httpcore.connection - DEBUG - close.started
+2025-09-29 21:27:12,030 - httpcore.connection - DEBUG - close.complete
+2025-09-29 21:27:12,038 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:27:12,045 - httpcore.connection - DEBUG - connect_tcp.started host='api.telegram.org' port=443 local_address=None timeout=5.0 socket_options=None
+2025-09-29 21:27:12,048 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:27:12,051 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:27:12,054 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:27:12,056 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:27:12,174 - httpcore.connection - DEBUG - connect_tcp.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000002909AF1ADD0>
+2025-09-29 21:27:12,175 - httpcore.connection - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x000002909ADEAD40> server_hostname='api.telegram.org' timeout=5.0
+2025-09-29 21:27:12,283 - httpcore.connection - DEBUG - start_tls.complete return_value=<httpcore._backends.anyio.AnyIOStream object at 0x000002909AF1A320>
+2025-09-29 21:27:12,285 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:27:12,286 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:27:12,287 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:27:12,288 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:27:12,289 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:27:12,412 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:27:12 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'25'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:27:12,414 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/answerCallbackQuery "HTTP/1.1 200 OK"
+2025-09-29 21:27:12,415 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:27:12,416 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:27:12,418 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:27:12,419 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:27:12,423 - telegram.ext.ExtBot - DEBUG - True
+2025-09-29 21:27:12,424 - telegram.ext.ExtBot - DEBUG - Exiting: answer_callback_query
+2025-09-29 21:27:12,426 - telegram.ext.ExtBot - DEBUG - Entering: edit_message_text
+2025-09-29 21:27:12,432 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:27:12,440 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:27:12,441 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:27:12,444 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:27:12,447 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:27:12,568 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:27:12 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'341'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:27:12,570 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/editMessageText "HTTP/1.1 200 OK"
+2025-09-29 21:27:12,571 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:27:12,572 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:27:12,573 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:27:12,575 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:27:12,624 - telegram.ext.ExtBot - DEBUG - Exiting: edit_message_text
+2025-09-29 21:27:18,130 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:27:18] "[33mPOST /admin/add_tuman HTTP/1.1[0m" 404 -
+2025-09-29 21:27:22,162 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:27:22 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:27:22,163 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:27:22,164 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:27:22,165 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:27:22,166 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:27:22,168 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:27:22,172 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:27:22,173 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:27:22,173 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:27:22,192 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:27:22,194 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:27:22,196 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:27:22,197 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:27:22,199 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:27:22,200 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:27:25,792 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:27:25] "[33mPOST /admin/add_tuman HTTP/1.1[0m" 404 -
+2025-09-29 21:27:32,308 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:27:32 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:27:32,309 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:27:32,325 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:27:32,326 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:27:32,328 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:27:32,329 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:27:32,331 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:27:32,332 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:27:32,334 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:27:32,335 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:27:32,339 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:27:32,341 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:27:32,342 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:27:32,344 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:27:32,345 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:27:36,803 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:27:36] "[33mPOST /admin/add_tuman HTTP/1.1[0m" 404 -
+2025-09-29 21:27:42,480 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:27:42 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:27:42,482 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:27:42,483 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:27:42,484 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:27:42,485 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:27:42,487 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:27:42,490 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:27:42,491 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:27:42,493 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:27:42,495 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:27:42,499 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:27:42,506 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:27:42,509 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:27:42,511 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:27:42,513 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:27:45,161 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:27:45] "[33mPOST /admin/add_mahalla HTTP/1.1[0m" 404 -
+2025-09-29 21:27:47,834 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:27:47] "GET /admin/lavozimlar HTTP/1.1" 200 -
+2025-09-29 21:27:49,257 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:27:49] "GET /admin/lavozimlar HTTP/1.1" 200 -
+2025-09-29 21:27:49,634 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:27:49] "GET /admin/lavozimlar HTTP/1.1" 200 -
+2025-09-29 21:27:50,010 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:27:50] "GET /admin/lavozimlar HTTP/1.1" 200 -
+2025-09-29 21:27:50,347 - werkzeug - INFO - 127.0.0.1 - - [29/Sep/2025 21:27:50] "GET /admin/lavozimlar HTTP/1.1" 200 -
+2025-09-29 21:27:52,880 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:27:52 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:27:52,881 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:27:52,882 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:27:52,884 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:27:52,886 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:27:52,892 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:27:52,904 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:27:52,906 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:27:52,912 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:27:52,913 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:27:52,918 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:27:52,927 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:27:52,929 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:27:52,940 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:27:52,943 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:28:03,049 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:28:02 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:28:03,051 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:28:03,052 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:28:03,053 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:28:03,054 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:28:03,055 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:28:03,056 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:28:03,056 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:28:03,057 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:28:03,057 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:28:03,061 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:28:03,062 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:28:03,063 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:28:03,065 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:28:03,067 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:28:13,170 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:28:13 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:28:13,171 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:28:13,173 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:28:13,174 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:28:13,175 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:28:13,177 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:28:13,179 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:28:13,180 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:28:13,181 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:28:13,182 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:28:13,186 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:28:13,189 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:28:13,190 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:28:13,194 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:28:13,195 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:28:23,296 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:28:23 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:28:23,298 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:28:23,298 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:28:23,301 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:28:23,302 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:28:23,304 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:28:23,307 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:28:23,308 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:28:23,310 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:28:23,311 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:28:23,314 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:28:23,319 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:28:23,321 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:28:23,323 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:28:23,324 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:28:33,432 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:28:33 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:28:33,434 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:28:33,436 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:28:33,438 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:28:33,438 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:28:33,440 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:28:33,443 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:28:33,445 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:28:33,448 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:28:33,452 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:28:33,462 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:28:33,464 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:28:33,465 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:28:33,469 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:28:33,471 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:28:43,576 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:28:43 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:28:43,578 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:28:43,578 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:28:43,579 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:28:43,580 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:28:43,581 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:28:43,585 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:28:43,585 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:28:43,589 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:28:43,591 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:28:43,610 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:28:43,612 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:28:43,614 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:28:43,616 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:28:43,618 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:28:53,728 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:28:53 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:28:53,730 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:28:53,731 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:28:53,732 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:28:53,733 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:28:53,735 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:28:53,737 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:28:53,738 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:28:53,740 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:28:53,742 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:28:53,744 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:28:53,748 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:28:53,749 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:28:53,753 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:28:53,756 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:29:03,869 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:29:03 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:29:03,871 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:29:03,872 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:29:03,873 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:29:03,874 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:29:03,875 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:29:03,877 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:29:03,879 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:29:03,895 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:29:03,896 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:29:03,898 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:29:03,901 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:29:03,902 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:29:03,908 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:29:03,909 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:29:14,013 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:29:13 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:29:14,014 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:29:14,031 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:29:14,032 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:29:14,034 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:29:14,035 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:29:14,037 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:29:14,039 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:29:14,040 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:29:14,042 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:29:14,045 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:29:14,048 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:29:14,049 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:29:14,055 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:29:14,059 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:29:24,159 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:29:24 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:29:24,160 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:29:24,161 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:29:24,163 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:29:24,164 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:29:24,165 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:29:24,166 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:29:24,169 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:29:24,188 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:29:24,193 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:29:24,197 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:29:24,205 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:29:24,209 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:29:24,214 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:29:24,215 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:29:34,327 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:29:34 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:29:34,328 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:29:34,329 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:29:34,331 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:29:34,332 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:29:34,335 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:29:34,339 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:29:34,341 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:29:34,342 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:29:34,343 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:29:34,346 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:29:34,349 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:29:34,366 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:29:34,372 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:29:34,375 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:29:44,495 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:29:44 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:29:44,496 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:29:44,498 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:29:44,499 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:29:44,501 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:29:44,503 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:29:44,508 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:29:44,511 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:29:44,512 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:29:44,515 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:29:44,526 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:29:44,530 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:29:44,532 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:29:44,537 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:29:44,540 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:29:54,643 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:29:54 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:29:54,645 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:29:54,646 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:29:54,647 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:29:54,648 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:29:54,649 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:29:54,650 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:29:54,652 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:29:54,653 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:29:54,654 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:29:54,657 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:29:54,661 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:29:54,662 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:29:54,665 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:29:54,666 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:30:04,871 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:30:04 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:30:04,872 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:30:04,873 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:30:04,874 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:30:04,875 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:30:04,876 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:30:04,880 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:30:04,883 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:30:04,888 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:30:04,904 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:30:04,910 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:30:04,913 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:30:04,915 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:30:04,918 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:30:04,919 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:30:15,255 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:30:14 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:30:15,256 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:30:15,257 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:30:15,258 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:30:15,259 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:30:15,260 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:30:15,262 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:30:15,263 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:30:15,264 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:30:15,265 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:30:15,269 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:30:15,271 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:30:15,286 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:30:15,291 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:30:15,291 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:30:25,394 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:30:25 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:30:25,395 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:30:25,396 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:30:25,397 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:30:25,398 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:30:25,399 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:30:25,400 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:30:25,402 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:30:25,403 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:30:25,405 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:30:25,408 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:30:25,412 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:30:25,414 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:30:25,417 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:30:25,419 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:30:35,521 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:30:35 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:30:35,524 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:30:35,525 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:30:35,526 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:30:35,527 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:30:35,528 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:30:35,532 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:30:35,533 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:30:35,534 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:30:35,537 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:30:35,542 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:30:35,548 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:30:35,549 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:30:35,552 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:30:35,555 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:30:45,666 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:30:45 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:30:45,668 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:30:45,669 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:30:45,670 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:30:45,671 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:30:45,672 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:30:45,676 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:30:45,678 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:30:45,683 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:30:45,689 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:30:45,692 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:30:45,699 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:30:45,700 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:30:45,709 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:30:45,711 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:30:56,162 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:30:55 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:30:56,164 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:30:56,165 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:30:56,166 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:30:56,166 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:30:56,168 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:30:56,169 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:30:56,170 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:30:56,171 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:30:56,171 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:30:56,176 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:30:56,180 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:30:56,181 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:30:56,184 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:30:56,185 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:31:06,303 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:31:06 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:31:06,304 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:31:06,305 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:31:06,306 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:31:06,307 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:31:06,308 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:31:06,309 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:31:06,309 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:31:06,310 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:31:06,311 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:31:06,314 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:31:06,316 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:31:06,317 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:31:06,319 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:31:06,322 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:31:16,584 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:31:16 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:31:16,587 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:31:16,588 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:31:16,589 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:31:16,590 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:31:16,591 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:31:16,595 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:31:16,595 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:31:16,597 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:31:16,598 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:31:16,602 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:31:16,605 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:31:16,606 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:31:16,611 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:31:16,613 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:31:26,724 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:31:26 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:31:26,726 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:31:26,726 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:31:26,727 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:31:26,729 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:31:26,730 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:31:26,731 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:31:26,732 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:31:26,733 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:31:26,739 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:31:26,745 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:31:26,750 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:31:26,753 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:31:26,760 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:31:26,760 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:31:36,863 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:31:36 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:31:36,866 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:31:36,867 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:31:36,867 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:31:36,869 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:31:36,870 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:31:36,872 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:31:36,873 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:31:36,875 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:31:36,876 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:31:36,882 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:31:36,954 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:31:36,959 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:31:36,961 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:31:36,963 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:31:47,179 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:31:46 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:31:47,182 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:31:47,184 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:31:47,188 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:31:47,191 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:31:47,192 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:31:47,196 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:31:47,197 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:31:47,198 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:31:47,199 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:31:47,210 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:31:47,215 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:31:47,223 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:31:47,230 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:31:47,232 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:31:57,339 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:31:57 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:31:57,344 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:31:57,348 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:31:57,350 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:31:57,363 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:31:57,377 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:31:57,389 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:31:57,405 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:31:57,408 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:31:57,411 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:31:57,444 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:31:57,454 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:31:57,464 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:31:57,486 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:31:57,496 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:32:07,672 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:32:07 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:32:07,674 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:32:07,690 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:32:07,691 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:32:07,692 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:32:07,694 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:32:07,698 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:32:07,705 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:32:07,708 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:32:07,710 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:32:07,714 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:32:07,773 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:32:07,799 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:32:07,813 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:32:07,817 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:32:17,931 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:32:17 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:32:17,948 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:32:17,949 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:32:17,950 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:32:17,953 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:32:17,954 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:32:17,956 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:32:17,958 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:32:17,958 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:32:17,960 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:32:17,966 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:32:17,971 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:32:17,976 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:32:17,979 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:32:17,982 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:32:28,090 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:32:28 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:32:28,091 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:32:28,103 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:32:28,106 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:32:28,107 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:32:28,109 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:32:28,120 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:32:28,129 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:32:28,131 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:32:28,132 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:32:28,139 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:32:28,145 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:32:28,147 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:32:28,149 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:32:28,153 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:32:38,299 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:32:38 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:32:38,301 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:32:38,302 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:32:38,303 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:32:38,304 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:32:38,305 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:32:38,306 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:32:38,307 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:32:38,309 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:32:38,310 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:32:38,314 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:32:38,320 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:32:38,323 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:32:38,328 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:32:38,331 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:32:48,461 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:32:48 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:32:48,462 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:32:48,462 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:32:48,463 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:32:48,464 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:32:48,465 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:32:48,469 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:32:48,471 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:32:48,471 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:32:48,474 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:32:48,527 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:32:48,528 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:32:48,529 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:32:48,532 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:32:48,533 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:32:59,366 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:32:58 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:32:59,367 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:32:59,368 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:32:59,370 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:32:59,371 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:32:59,372 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:32:59,374 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:32:59,376 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:32:59,377 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:32:59,379 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:32:59,384 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:32:59,390 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:32:59,395 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:32:59,399 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:32:59,400 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:33:10,464 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:33:09 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:33:10,465 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:33:10,467 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:33:10,468 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:33:10,470 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:33:10,471 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:33:10,475 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:33:10,479 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:33:10,479 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:33:10,481 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:33:10,486 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:33:10,490 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:33:10,491 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:33:10,494 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:33:10,495 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:33:21,107 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:33:20 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:33:21,109 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:33:21,109 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:33:21,111 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:33:21,111 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:33:21,112 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:33:21,115 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:33:21,121 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:33:21,124 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:33:21,125 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:33:21,129 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:33:21,131 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:33:21,131 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:33:21,134 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:33:21,135 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:33:31,627 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:33:31 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:33:31,628 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:33:31,629 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:33:31,630 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:33:31,631 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:33:31,631 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:33:31,633 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:33:31,634 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:33:31,635 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:33:31,636 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:33:31,641 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:33:31,643 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:33:31,644 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:33:31,660 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:33:31,661 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:33:41,779 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:33:41 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:33:41,780 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:33:41,782 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:33:41,783 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:33:41,783 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:33:41,784 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:33:41,785 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:33:41,786 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:33:41,787 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:33:41,787 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:33:41,792 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:33:41,796 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:33:41,797 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:33:41,812 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:33:41,813 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:33:52,086 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:33:51 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:33:52,088 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:33:52,090 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:33:52,091 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:33:52,092 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:33:52,093 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:33:52,095 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:33:52,096 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:33:52,105 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:33:52,106 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:33:52,109 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:33:52,113 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:33:52,115 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:33:52,120 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:33:52,122 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:34:02,237 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:34:02 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:34:02,238 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:34:02,240 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:34:02,241 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:34:02,242 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:34:02,243 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:34:02,244 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:34:02,245 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:34:02,246 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:34:02,247 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:34:02,255 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:34:02,260 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:34:02,262 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:34:02,264 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:34:02,267 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:34:12,382 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:34:12 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:34:12,383 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:34:12,384 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:34:12,385 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:34:12,385 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:34:12,387 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:34:12,388 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:34:12,389 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:34:12,392 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:34:12,393 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:34:12,398 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:34:12,404 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:34:12,407 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:34:12,412 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:34:12,413 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:34:22,517 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:34:22 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:34:22,518 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:34:22,518 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:34:22,519 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:34:22,521 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:34:22,522 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:34:22,523 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:34:22,524 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:34:22,524 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:34:22,525 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:34:22,527 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:34:22,530 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:34:22,532 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:34:22,538 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:34:22,539 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:34:32,637 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:34:32 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:34:32,638 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:34:32,639 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:34:32,639 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:34:32,641 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:34:32,641 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:34:32,642 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:34:32,643 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:34:32,643 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:34:32,644 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:34:32,645 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:34:32,647 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:34:32,649 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:34:32,650 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:34:32,652 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:34:42,756 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:34:42 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:34:42,757 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:34:42,763 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:34:42,765 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:34:42,766 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:34:42,772 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:34:42,775 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:34:42,779 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:34:42,781 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:34:42,783 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:34:42,792 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:34:42,795 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:34:42,797 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:34:42,800 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:34:42,801 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:34:52,923 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:34:52 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:34:52,924 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:34:52,925 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:34:52,925 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:34:52,926 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:34:52,926 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:34:52,927 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:34:52,928 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:34:52,928 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:34:52,928 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:34:52,930 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:34:52,933 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:34:52,936 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:34:52,938 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:34:52,939 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:35:03,043 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:35:02 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:35:03,044 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:35:03,044 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:35:03,045 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:35:03,045 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:35:03,045 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:35:03,046 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:35:03,059 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:35:03,070 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:35:03,114 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:35:03,121 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:35:03,123 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:35:03,123 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:35:03,124 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:35:03,124 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:35:13,916 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:35:13 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:35:13,916 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:35:13,917 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:35:13,917 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:35:13,918 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:35:13,918 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:35:13,919 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:35:13,919 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:35:13,919 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:35:13,921 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:35:13,922 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:35:13,924 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:35:13,925 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:35:13,933 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:35:13,934 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:35:24,202 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:35:24 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:35:24,205 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:35:24,206 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:35:24,207 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:35:24,208 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:35:24,210 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:35:24,213 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:35:24,214 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:35:24,218 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:35:24,222 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:35:24,228 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:35:24,230 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:35:24,233 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:35:24,245 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:35:24,247 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:35:34,369 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:35:34 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:35:34,371 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:35:34,373 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:35:34,374 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:35:34,375 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:35:34,376 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:35:34,378 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:35:34,412 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:35:34,413 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:35:34,414 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:35:34,424 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:35:34,427 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:35:34,433 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:35:34,440 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:35:34,442 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:35:44,576 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:35:44 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:35:44,577 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:35:44,578 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:35:44,581 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:35:44,583 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:35:44,588 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:35:44,596 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:35:44,604 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:35:44,607 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:35:44,608 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:35:44,614 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:35:44,616 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:35:44,623 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:35:44,630 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:35:44,631 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:35:54,758 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:35:54 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:35:54,761 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:35:54,762 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:35:54,764 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:35:54,766 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:35:54,771 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:35:54,775 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:35:54,776 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:35:54,777 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:35:54,778 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:35:54,795 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:35:54,800 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:35:54,803 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:35:54,809 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:35:54,811 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:36:04,932 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:36:04 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:36:04,933 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:36:04,936 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:36:04,939 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:36:04,940 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:36:04,942 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:36:04,944 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:36:04,946 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:36:04,946 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:36:04,949 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:36:04,956 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:36:04,960 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:36:04,961 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:36:04,964 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:36:04,966 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:36:15,073 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:36:15 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:36:15,075 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:36:15,076 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:36:15,077 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:36:15,078 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:36:15,079 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:36:15,080 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:36:15,081 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:36:15,082 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:36:15,082 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:36:15,084 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:36:15,085 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:36:15,086 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:36:15,087 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:36:15,088 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:36:25,194 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:36:25 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:36:25,195 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:36:25,213 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:36:25,214 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:36:25,214 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:36:25,215 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:36:25,216 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:36:25,216 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:36:25,218 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:36:25,219 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:36:25,222 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:36:25,223 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:36:25,224 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:36:25,225 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:36:25,226 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:36:35,352 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:36:35 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:36:35,354 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:36:35,355 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:36:35,356 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:36:35,358 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:36:35,359 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:36:35,360 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:36:35,361 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:36:35,362 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:36:35,363 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:36:35,365 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:36:35,367 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:36:35,368 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:36:35,369 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:36:35,370 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:36:45,478 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:36:45 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:36:45,479 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:36:45,480 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:36:45,481 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:36:45,482 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:36:45,483 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:36:45,485 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:36:45,485 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:36:45,487 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:36:45,488 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:36:45,491 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:36:45,493 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:36:45,493 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:36:45,495 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:36:45,496 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:36:55,600 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:36:55 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:36:55,602 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:36:55,603 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:36:55,605 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:36:55,606 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:36:55,607 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:36:55,608 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:36:55,609 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:36:55,610 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:36:55,611 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:36:55,613 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:36:55,615 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:36:55,616 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:36:55,619 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:36:55,620 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:37:05,789 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:37:05 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:37:05,791 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:37:05,792 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:37:05,793 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:37:05,794 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:37:05,795 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:37:05,797 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:37:05,798 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:37:05,800 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:37:05,801 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:37:05,803 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:37:05,806 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:37:05,808 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:37:05,810 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:37:05,811 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:37:15,973 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:37:15 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:37:15,975 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:37:15,976 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:37:15,978 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:37:15,978 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:37:15,979 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:37:15,982 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:37:15,983 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:37:15,984 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:37:15,985 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:37:15,989 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:37:15,991 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:37:15,992 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:37:15,996 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:37:15,999 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:37:26,244 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:37:26 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:37:26,247 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:37:26,247 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:37:26,249 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:37:26,250 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:37:26,251 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:37:26,253 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:37:26,254 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:37:26,256 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:37:26,258 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:37:26,262 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:37:26,265 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:37:26,266 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:37:26,268 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:37:26,268 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:37:36,380 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:37:36 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:37:36,381 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:37:36,382 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:37:36,382 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:37:36,384 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:37:36,385 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:37:36,387 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:37:36,387 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:37:36,388 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:37:36,389 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:37:36,391 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:37:36,392 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:37:36,392 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:37:36,393 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:37:36,394 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:37:46,598 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:37:46 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:37:46,602 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:37:46,603 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:37:46,604 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:37:46,605 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:37:46,605 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:37:46,605 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:37:46,605 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:37:46,605 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:37:46,607 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:37:46,608 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:37:46,609 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:37:46,610 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:37:46,613 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:37:46,614 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:37:56,719 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:37:56 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:37:56,720 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:37:56,721 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:37:56,722 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:37:56,723 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:37:56,724 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:37:56,726 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:37:56,728 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:37:56,729 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:37:56,729 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:37:56,732 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:37:56,734 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:37:56,735 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:37:56,737 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:37:56,738 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:38:06,844 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:38:06 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:38:06,845 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:38:06,847 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:38:06,848 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:38:06,849 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:38:06,850 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:38:06,851 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:38:06,851 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:38:06,853 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:38:06,854 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:38:06,856 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:38:06,859 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:38:06,860 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:38:06,862 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:38:06,863 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:38:16,966 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:38:16 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:38:16,969 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:38:16,970 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:38:16,971 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:38:16,972 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:38:16,973 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:38:16,974 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:38:16,975 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:38:16,975 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:38:16,977 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:38:16,979 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:38:16,981 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:38:16,981 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:38:16,986 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:38:16,990 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:38:27,090 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:38:27 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:38:27,091 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:38:27,091 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:38:27,092 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:38:27,093 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:38:27,093 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:38:27,094 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:38:27,094 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:38:27,094 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:38:27,094 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:38:27,096 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:38:27,097 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:38:27,099 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:38:27,100 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:38:27,100 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:38:37,229 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:38:37 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:38:37,230 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:38:37,233 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:38:37,236 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:38:37,237 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:38:37,238 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:38:37,240 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:38:37,240 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:38:37,241 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:38:37,241 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:38:37,243 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:38:37,245 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:38:37,246 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:38:37,248 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:38:37,248 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:38:47,351 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:38:47 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:38:47,352 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:38:47,353 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:38:47,353 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:38:47,354 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:38:47,355 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:38:47,356 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:38:47,356 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:38:47,358 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:38:47,358 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:38:47,360 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:38:47,361 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:38:47,362 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:38:47,363 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:38:47,364 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:38:57,515 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:38:57 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:38:57,519 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:38:57,520 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:38:57,521 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:38:57,522 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:38:57,524 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:38:57,526 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:38:57,527 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:38:57,527 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:38:57,528 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:38:57,531 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:38:57,532 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:38:57,533 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:38:57,536 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:38:57,536 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:39:07,649 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:39:07 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:39:07,650 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:39:07,650 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:39:07,650 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:39:07,650 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:39:07,651 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:39:07,651 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:39:07,652 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:39:07,652 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:39:07,653 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:39:07,656 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:39:07,658 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:39:07,659 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:39:07,661 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:39:07,661 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:39:17,945 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:39:17 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:39:17,963 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:39:17,964 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:39:17,965 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:39:17,967 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:39:17,968 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:39:17,969 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:39:17,970 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:39:17,971 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:39:17,972 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:39:17,975 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:39:17,976 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:39:17,979 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:39:17,981 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:39:17,981 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:39:28,096 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:39:28 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:39:28,098 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:39:28,100 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:39:28,101 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:39:28,102 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:39:28,104 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:39:28,107 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:39:28,107 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:39:28,109 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:39:28,110 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:39:28,115 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:39:28,117 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:39:28,118 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:39:28,121 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:39:28,122 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:39:38,223 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:39:38 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:39:38,226 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:39:38,227 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:39:38,228 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:39:38,229 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:39:38,230 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:39:38,231 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:39:38,232 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:39:38,232 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:39:38,233 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:39:38,235 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:39:38,237 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:39:38,238 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:39:38,240 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:39:38,242 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:39:48,343 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:39:48 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:39:48,345 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:39:48,346 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:39:48,348 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:39:48,349 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:39:48,350 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:39:48,352 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:39:48,353 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:39:48,354 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:39:48,355 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:39:48,359 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:39:48,361 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:39:48,362 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:39:48,364 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:39:48,365 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:39:58,470 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:39:58 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:39:58,472 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:39:58,473 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:39:58,476 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:39:58,477 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:39:58,478 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:39:58,480 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:39:58,482 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:39:58,482 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:39:58,483 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:39:58,487 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:39:58,490 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:39:58,491 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:39:58,493 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:39:58,495 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:40:08,598 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:40:08 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:40:08,601 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:40:08,602 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:40:08,604 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:40:08,605 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:40:08,607 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:40:08,609 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:40:08,610 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:40:08,611 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:40:08,611 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:40:08,615 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:40:08,617 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:40:08,618 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:40:08,621 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:40:08,623 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:40:18,728 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:40:18 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:40:18,729 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:40:18,730 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:40:18,731 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:40:18,732 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:40:18,733 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:40:18,735 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:40:18,737 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:40:18,737 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:40:18,738 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:40:18,741 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:40:18,743 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:40:18,743 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:40:18,745 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:40:18,745 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:40:28,854 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:40:28 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:40:28,855 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:40:28,856 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:40:28,858 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:40:28,859 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:40:28,859 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:40:28,861 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:40:28,862 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:40:28,862 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:40:28,863 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:40:28,866 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:40:28,868 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:40:28,869 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:40:28,871 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:40:28,872 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:40:38,990 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:40:38 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:40:38,993 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:40:38,993 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:40:38,995 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:40:38,997 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:40:38,998 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:40:39,000 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:40:39,001 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:40:39,002 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:40:39,003 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:40:39,007 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:40:39,009 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:40:39,010 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:40:39,012 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:40:39,014 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:40:49,120 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:40:49 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:40:49,122 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:40:49,123 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:40:49,124 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:40:49,125 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:40:49,126 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:40:49,127 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:40:49,128 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:40:49,128 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:40:49,128 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:40:49,129 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:40:49,131 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:40:49,131 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:40:49,133 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:40:49,134 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2025-09-29 21:40:59,238 - httpcore.http11 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Server', b'nginx/1.18.0'), (b'Date', b'Mon, 29 Sep 2025 16:40:59 GMT'), (b'Content-Type', b'application/json'), (b'Content-Length', b'23'), (b'Connection', b'keep-alive'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Access-Control-Allow-Origin', b'*'), (b'Access-Control-Allow-Methods', b'GET, POST, OPTIONS'), (b'Access-Control-Expose-Headers', b'Content-Length,Content-Type,Date,Server,Connection')])
+2025-09-29 21:40:59,239 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98/getUpdates "HTTP/1.1 200 OK"
+2025-09-29 21:40:59,239 - httpcore.http11 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2025-09-29 21:40:59,240 - httpcore.http11 - DEBUG - receive_response_body.complete
+2025-09-29 21:40:59,240 - httpcore.http11 - DEBUG - response_closed.started
+2025-09-29 21:40:59,241 - httpcore.http11 - DEBUG - response_closed.complete
+2025-09-29 21:40:59,241 - telegram.ext.ExtBot - DEBUG - No new updates found.
+2025-09-29 21:40:59,242 - telegram.ext.ExtBot - DEBUG - ()
+2025-09-29 21:40:59,242 - telegram.ext.ExtBot - DEBUG - Exiting: get_updates
+2025-09-29 21:40:59,242 - telegram.ext.ExtBot - DEBUG - Entering: get_updates
+2025-09-29 21:40:59,242 - httpcore.http11 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2025-09-29 21:40:59,242 - httpcore.http11 - DEBUG - send_request_headers.complete
+2025-09-29 21:40:59,243 - httpcore.http11 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2025-09-29 21:40:59,243 - httpcore.http11 - DEBUG - send_request_body.complete
+2025-09-29 21:40:59,243 - httpcore.http11 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
