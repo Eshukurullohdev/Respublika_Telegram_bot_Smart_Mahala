@@ -1,86 +1,6 @@
 [
   {
     "action": "Yangi tuman/shahar qo'shildi",
-    "details": "xorazim, Xorazim Tumani (tuman) qo'shildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T12:12:30.011692",
-    "time_display": "12:12",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Yangi MFY qo'shildi",
-    "details": "xorazim, Xorazim Tumani, Guzar mfy MFYsi qo'shildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T12:13:05.591347",
-    "time_display": "12:13",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Xodim qo'shildi",
-    "details": "xorazim, Xorazim Tumani, Guzar mfy - 2-sektor_rahbari: Humoyun Mamasodiqov",
-    "username": "admin",
-    "timestamp": "2025-10-01T12:13:52.268869",
-    "time_display": "12:13",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Yangi viloyat qo'shildi",
-    "details": "Buxoro qo'shildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T12:16:53.119696",
-    "time_display": "12:16",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Tizimga kirish",
-    "details": "admin tizimga kirdi",
-    "username": "admin",
-    "timestamp": "2025-10-01T12:37:57.276049",
-    "time_display": "12:37",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Yangi viloyat qo'shildi",
-    "details": "lola qo'shildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T12:38:24.756820",
-    "time_display": "12:38",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Yangi tuman/shahar qo'shildi",
-    "details": "lola, fdsfs (tuman) qo'shildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T12:38:44.004433",
-    "time_display": "12:38",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Yangi MFY qo'shildi",
-    "details": "lola, fdsfs, FSDFSDFSDFSDFSD MFYsi qo'shildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T12:38:55.518386",
-    "time_display": "12:38",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Yangi viloyat qo'shildi",
-    "details": "andijon qo'shildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T12:41:42.663441",
-    "time_display": "12:41",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Yangi tuman/shahar qo'shildi",
-    "details": "andijon, fdsfs (shahar) qo'shildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T12:49:57.149412",
-    "time_display": "12:49",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Yangi tuman/shahar qo'shildi",
     "details": "andijon, SASASA (shahar) qo'shildi",
     "username": "admin",
     "timestamp": "2025-10-01T12:50:05.425793",
@@ -397,6 +317,86 @@
     "username": "HUMOYUN",
     "timestamp": "2025-10-01T20:23:51.974106",
     "time_display": "20:23",
+    "date_display": "01.10.2025"
+  },
+  {
+    "action": "Yangi viloyat qo'shildi",
+    "details": "andijon qo'shildi",
+    "username": "admin",
+    "timestamp": "2025-10-01T22:01:35.376790",
+    "time_display": "22:01",
+    "date_display": "01.10.2025"
+  },
+  {
+    "action": "Yangi viloyat qo'shildi",
+    "details": "fargona qo'shildi",
+    "username": "admin",
+    "timestamp": "2025-10-01T22:01:50.627760",
+    "time_display": "22:01",
+    "date_display": "01.10.2025"
+  },
+  {
+    "action": "Yangi tuman/shahar qo'shildi",
+    "details": "andijon, izboskan (shahar) qo'shildi",
+    "username": "admin",
+    "timestamp": "2025-10-01T22:02:39.082985",
+    "time_display": "22:02",
+    "date_display": "01.10.2025"
+  },
+  {
+    "action": "Yangi MFY qo'shildi",
+    "details": "andijon, izboskan, guzar mfy MFYsi qo'shildi",
+    "username": "admin",
+    "timestamp": "2025-10-01T22:03:05.115752",
+    "time_display": "22:03",
+    "date_display": "01.10.2025"
+  },
+  {
+    "action": "Xodim qo'shildi",
+    "details": "andijon, izboskan, guzar mfy - Mashalla rais: Gopirov Zokirjon",
+    "username": "admin",
+    "timestamp": "2025-10-01T22:04:01.842352",
+    "time_display": "22:04",
+    "date_display": "01.10.2025"
+  },
+  {
+    "action": "Xodim tahrirlandi",
+    "details": "andijon, izboskan, guzar mfy - Mashalla rais: Gopirov Zokirjon",
+    "username": "admin",
+    "timestamp": "2025-10-01T22:04:59.704764",
+    "time_display": "22:04",
+    "date_display": "01.10.2025"
+  },
+  {
+    "action": "Xodim qo'shildi",
+    "details": "andijon, izboskan, guzar mfy - Hokim orin bosari: abbos kenjayev",
+    "username": "admin",
+    "timestamp": "2025-10-01T22:06:07.206553",
+    "time_display": "22:06",
+    "date_display": "01.10.2025"
+  },
+  {
+    "action": "Xodim o'chirildi",
+    "details": "andijon, izboskan, guzar mfy - Hokim orin bosari: abbos kenjayev",
+    "username": "admin",
+    "timestamp": "2025-10-01T22:06:44.897167",
+    "time_display": "22:06",
+    "date_display": "01.10.2025"
+  },
+  {
+    "action": "Tizimdan chiqish",
+    "details": "admin tizimdan chiqdi",
+    "username": "admin",
+    "timestamp": "2025-10-01T22:07:41.404760",
+    "time_display": "22:07",
+    "date_display": "01.10.2025"
+  },
+  {
+    "action": "Tizimga kirish",
+    "details": "HUMOYUN tizimga kirdi",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-01T22:15:21.197679",
+    "time_display": "22:15",
     "date_display": "01.10.2025"
   }
 ]
