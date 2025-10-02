@@ -42,6 +42,18 @@
                 "telefon": "",
                 "email": "",
                 "holat": "faol"
+              },
+              "ish boshqaruvchi": {
+                "ism": "humoyun",
+                "telefon": "9998",
+                "email": "",
+                "holat": "faol"
+              },
+              "hokimssa": {
+                "ism": "humoyun",
+                "telefon": "9998",
+                "email": "",
+                "holat": "faol"
               }
             },
             "foydalanuvchilar_soni": "0",

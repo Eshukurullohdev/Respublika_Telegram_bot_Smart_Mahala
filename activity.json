@@ -1,29 +1,5 @@
 [
   {
-    "action": "Yangi tuman/shahar qo'shildi",
-    "details": "andijon, SASASA (shahar) qo'shildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T12:50:05.425793",
-    "time_display": "12:50",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Yangi MFY qo'shildi",
-    "details": "andijon, SASASA, SASAA MFYsi qo'shildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T12:50:23.101616",
-    "time_display": "12:50",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Xodim o'chirildi",
-    "details": "xorazim, Xorazim Tumani, Guzar mfy - 2-sektor_rahbari: Humoyun Mamasodiqov",
-    "username": "admin",
-    "timestamp": "2025-10-01T13:42:25.824376",
-    "time_display": "13:42",
-    "date_display": "01.10.2025"
-  },
-  {
     "action": "Xodim qo'shildi",
     "details": "xorazim, Xorazim Tumani, Guzar mfy - sa: sa",
     "username": "admin",
@@ -398,5 +374,29 @@
     "timestamp": "2025-10-01T22:15:21.197679",
     "time_display": "22:15",
     "date_display": "01.10.2025"
+  },
+  {
+    "action": "Tizimga kirish",
+    "details": "HUMOYUN tizimga kirdi",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T07:33:14.392497",
+    "time_display": "07:33",
+    "date_display": "02.10.2025"
+  },
+  {
+    "action": "Xodim tahrirlandi",
+    "details": "Namangan, samarqat tumani, guzarti;l - ish boshqaruvchi: humoyun",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T07:58:54.728498",
+    "time_display": "07:58",
+    "date_display": "02.10.2025"
+  },
+  {
+    "action": "Xodim tahrirlandi",
+    "details": "Namangan, samarqat tumani, guzarti;l - hokimssa: humoyun",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T07:59:18.478420",
+    "time_display": "07:59",
+    "date_display": "02.10.2025"
   }
 ]
