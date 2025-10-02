@@ -14,6 +14,14 @@
             --warning-color: #f39c12;
             --danger-color: #e74c3c;
             --info-color: #17a2b8;
+            --light-bg: #f8f9fa;
+            --card-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            --hover-shadow: 0 8px 25px rgba(0,0,0,0.12);
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--light-bg);
         }
         
         .sidebar {
@@ -21,6 +29,20 @@
             min-height: 100vh;
             color: white;
             box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .sidebar.collapsed {
+            width: 70px;
+            min-width: 70px;
+        }
+        
+        .sidebar.collapsed .sidebar-text {
+            display: none;
+        }
+        
+        .sidebar.collapsed .logo-text {
+            display: none;
         }
         
         .sidebar .nav-link {
@@ -30,6 +52,8 @@
             margin: 5px 0;
             transition: all 0.3s ease;
             border: none;
+            white-space: nowrap;
+            overflow: hidden;
         }
         
         .sidebar .nav-link:hover {
@@ -50,9 +74,10 @@
             color: white;
             transition: all 0.3s ease;
             border: none;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            box-shadow: var(--card-shadow);
             position: relative;
             overflow: hidden;
+            cursor: pointer;
         }
         
         .stat-card::before {
@@ -69,7 +94,7 @@
         
         .stat-card:hover {
             transform: translateY(-8px);
-            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            box-shadow: var(--hover-shadow);
         }
         
         .stat-card.districts { 
@@ -99,19 +124,20 @@
         }
         
         .main-content {
-            background-color: #f8f9fa;
+            background-color: var(--light-bg);
             min-height: 100vh;
+            transition: all 0.3s ease;
         }
         
         .card {
             border: none;
             border-radius: 15px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            box-shadow: var(--card-shadow);
             transition: all 0.3s ease;
         }
         
         .card:hover {
-            box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+            box-shadow: var(--hover-shadow);
         }
         
         .card-header {
@@ -216,21 +242,122 @@
             background: var(--primary-color);
             color: white;
         }
+        
+        .toggle-sidebar {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            z-index: 1000;
+            background: var(--secondary-color);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .toggle-sidebar:hover {
+            transform: scale(1.1);
+        }
+        
+        .loading-spinner {
+            display: none;
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .empty-state {
+            text-align: center;
+            padding: 40px 20px;
+        }
+        
+        .empty-state i {
+            font-size: 4rem;
+            color: #dee2e6;
+            margin-bottom: 20px;
+        }
+        
+        .pagination-container {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+        }
+        
+        .table-row-highlight {
+            transition: all 0.2s ease;
+        }
+        
+        .table-row-highlight:hover {
+            background-color: rgba(52, 152, 219, 0.05);
+        }
+        
+        .quick-actions {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .quick-action-btn {
+            flex: 1;
+            padding: 15px;
+            text-align: center;
+            border-radius: 10px;
+            background: white;
+            border: 1px solid #e9ecef;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .quick-action-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--card-shadow);
+        }
+        
+        .quick-action-btn i {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: var(--secondary-color);
+        }
+        
+        @media (max-width: 768px) {
+            .sidebar {
+                position: fixed;
+                z-index: 100;
+                transform: translateX(-100%);
+            }
+            
+            .sidebar.show {
+                transform: translateX(0);
+            }
+            
+            .main-content {
+                width: 100%;
+            }
+            
+            .quick-actions {
+                flex-direction: column;
+            }
+        }
     </style>
 </head>
 <body>
     <div class="container-fluid">
         <div class="row">
             <!-- Sidebar -->
-            <div class="col-md-3 col-lg-2 sidebar p-0">
+            <div class="col-md-3 col-lg-2 sidebar p-0" id="sidebar">
                 <div class="d-flex flex-column p-3 h-100">
                     <!-- Logo -->
                     <div class="text-center mb-4 py-3">
                         <div class="bg-white rounded-circle d-inline-flex align-items-center justify-content-center mb-2" style="width: 60px; height: 60px;">
                             <i class="fas fa-city fa-2x text-primary"></i>
                         </div>
-                        <h5 class="mb-0 fw-bold">Smart Mahallah</h5>
-                        <small class="text-light opacity-75">Admin Panel</small>
+                        <h5 class="mb-0 fw-bold logo-text">Smart Mahallah</h5>
+                        <small class="text-light opacity-75 logo-text">Admin Panel</small>
                     </div>
                     
                     <!-- Navigation Menu -->
@@ -238,49 +365,49 @@
                         <li class="nav-item">
                             <a href="/admin" class="nav-link">
                                 <i class="fas fa-tachometer-alt me-3"></i>
-                                {{ texts.dashboard }}
+                                <span class="sidebar-text">{{ texts.dashboard }}</span>
                             </a>
                         </li>
                         <li class="nav-item">
                             <a href="/admin/viloyatlar" class="nav-link">
                                 <i class="fas fa-map-marker-alt me-3"></i>
-                                {{ texts.regions }}
+                                <span class="sidebar-text">{{ texts.regions }}</span>
                             </a>
                         </li>
                         <li class="nav-item">
                             <a href="/admin/tumanlar" class="nav-link active">
                                 <i class="fas fa-map me-3"></i>
-                                {{ texts.districts }}
+                                <span class="sidebar-text">{{ texts.districts }}</span>
                             </a>
                         </li>
                         <li class="nav-item">
                             <a href="/admin/mfylar" class="nav-link">
                                 <i class="fas fa-home me-3"></i>
-                                {{ texts.neighborhoods }}
+                                <span class="sidebar-text">{{ texts.neighborhoods }}</span>
                             </a>
                         </li>
                         <li class="nav-item">
                             <a href="/admin/lavozimlar" class="nav-link">
                                 <i class="fas fa-users me-3"></i>
-                                {{ texts.positions }}
+                                <span class="sidebar-text">{{ texts.positions }}</span>
                             </a>
                         </li>
                         <li class="nav-item">
                             <a href="/admin/xodimlar" class="nav-link">
                                 <i class="fas fa-user-tie me-3"></i>
-                                {{ texts.staff_list }}
+                                <span class="sidebar-text">{{ texts.staff_list }}</span>
                             </a>
                         </li>
                         <li class="nav-item">
                             <a href="/admin/faoliyat" class="nav-link">
                                 <i class="fas fa-history me-3"></i>
-                                {{ texts.activity }}
+                                <span class="sidebar-text">{{ texts.activity }}</span>
                             </a>
                         </li>
                         <li class="nav-item">
                             <a href="/admin/sozlamalar" class="nav-link">
                                 <i class="fas fa-cogs me-3"></i>
-                                {{ texts.settings }}
+                                <span class="sidebar-text">{{ texts.settings }}</span>
                             </a>
                         </li>
                     </ul>
@@ -295,7 +422,7 @@
                                  style="width: 40px; height: 40px;">
                                 <i class="fas fa-user text-primary"></i>
                             </div>
-                            <div class="flex-grow-1">
+                            <div class="flex-grow-1 sidebar-text">
                                 <strong class="d-block">{{ username }}</strong>
                                 <small class="opacity-75">
                                     {% if session.role %}
@@ -326,11 +453,14 @@
             </div>
 
             <!-- Main Content -->
-            <div class="col-md-9 col-lg-10 ms-sm-auto px-4 py-4 main-content">
+            <div class="col-md-9 col-lg-10 ms-sm-auto px-4 py-4 main-content" id="mainContent">
                 <!-- Header -->
                 <div class="d-flex justify-content-between align-items-center mb-4 fade-in">
                     <div>
-                        <h2 class="fw-bold text-dark mb-1">
+                        <button class="btn btn-sm btn-outline-secondary d-md-none me-2" id="mobileMenuToggle">
+                            <i class="fas fa-bars"></i>
+                        </button>
+                        <h2 class="fw-bold text-dark mb-1 d-inline-block">
                             <i class="fas fa-map me-2"></i>
                             {{ texts.districts }}
                         </h2>
@@ -344,10 +474,29 @@
                     </div>
                 </div>
 
+                <!-- Quick Actions -->
+                <div class="quick-actions fade-in">
+                    <div class="quick-action-btn" onclick="filterByViloyat('all')">
+                        <i class="fas fa-globe"></i>
+                        <div>Barchasi</div>
+                        <small class="text-muted">{{ tumanlar|length }} tuman</small>
+                    </div>
+                    <div class="quick-action-btn" onclick="showViloyatStats()">
+                        <i class="fas fa-chart-pie"></i>
+                        <div>Statistika</div>
+                        <small class="text-muted">Viloyatlar bo'yicha</small>
+                    </div>
+                    <div class="quick-action-btn" data-bs-toggle="modal" data-bs-target="#addDistrictModal">
+                        <i class="fas fa-plus-circle"></i>
+                        <div>Qo'shish</div>
+                        <small class="text-muted">Yangi tuman</small>
+                    </div>
+                </div>
+
                 <!-- Statistics Cards -->
                 <div class="row mb-4 fade-in">
                     <div class="col-xl-3 col-md-6">
-                        <div class="stat-card districts">
+                        <div class="stat-card districts" onclick="filterByViloyat('all')">
                             <div class="d-flex justify-content-between align-items-start">
                                 <div>
                                     <h3 class="fw-bold display-6">{{ stats.total_districts }}</h3>
@@ -364,7 +513,7 @@
                         </div>
                     </div>
                     <div class="col-xl-3 col-md-6">
-                        <div class="stat-card neighborhoods">
+                        <div class="stat-card neighborhoods" onclick="window.location.href='/admin/mfylar'">
                             <div class="d-flex justify-content-between align-items-start">
                                 <div>
                                     <h3 class="fw-bold display-6">{{ stats.total_neighborhoods }}</h3>
@@ -381,7 +530,7 @@
                         </div>
                     </div>
                     <div class="col-xl-3 col-md-6">
-                        <div class="stat-card users">
+                        <div class="stat-card users" onclick="window.location.href='/admin/xodimlar'">
                             <div class="d-flex justify-content-between align-items-start">
                                 <div>
                                     <h3 class="fw-bold display-6">{{ "{:,}".format(stats.total_users) }}</h3>
@@ -398,7 +547,7 @@
                         </div>
                     </div>
                     <div class="col-xl-3 col-md-6">
-                        <div class="stat-card staff">
+                        <div class="stat-card staff" onclick="window.location.href='/admin/xodimlar'">
                             <div class="d-flex justify-content-between align-items-start">
                                 <div>
                                     <h3 class="fw-bold display-6">{{ stats.total_staff }}</h3>
@@ -436,8 +585,11 @@
                             <div class="col-md-6">
                                 <div class="input-group search-box ms-auto">
                                     <input type="text" class="form-control" placeholder="Tuman nomi bo'yicha qidirish..." id="searchInput">
-                                    <button class="btn btn-outline-secondary" type="button">
+                                    <button class="btn btn-outline-secondary" type="button" id="searchButton">
                                         <i class="fas fa-search"></i>
+                                    </button>
+                                    <button class="btn btn-outline-danger" type="button" id="clearSearch" style="display: none;">
+                                        <i class="fas fa-times"></i>
                                     </button>
                                 </div>
                             </div>
@@ -454,25 +606,45 @@
                         </h5>
                         <div class="text-muted">
                             <span id="filterInfo">Barcha tumanlar</span>
+                            <span class="badge bg-light text-dark ms-2" id="rowCount">{{ tumanlar|length }}</span>
                         </div>
                     </div>
                     <div class="card-body">
-                        <div class="table-responsive">
+                        <div class="loading-spinner" id="tableLoading">
+                            <div class="spinner-border text-primary" role="status">
+                                <span class="visually-hidden">Yuklanmoqda...</span>
+                            </div>
+                            <p class="mt-2">Ma'lumotlar yuklanmoqda...</p>
+                        </div>
+                        
+                        <div class="table-responsive" id="tableContainer">
                             <table class="table table-hover" id="districtsTable">
                                 <thead>
                                     <tr>
-                                        <th width="50">#</th>
-                                        <th>Viloyat</th>
-                                        <th>Tuman/Shahar</th>
+                                        <th width="50">
+                                            <a href="#" class="text-decoration-none" onclick="sortTable(0)">
+                                                # <i class="fas fa-sort ms-1"></i>
+                                            </a>
+                                        </th>
+                                        <th>
+                                            <a href="#" class="text-decoration-none" onclick="sortTable(1)">
+                                                Viloyat <i class="fas fa-sort ms-1"></i>
+                                            </a>
+                                        </th>
+                                        <th>
+                                            <a href="#" class="text-decoration-none" onclick="sortTable(2)">
+                                                Tuman/Shahar <i class="fas fa-sort ms-1"></i>
+                                            </a>
+                                        </th>
                                         <th width="120">Turi</th>
                                         <th width="120">MFYlar soni</th>
                                         <th width="120">Xodimlar</th>
                                         <th width="150" class="text-center">Harakatlar</th>
                                     </tr>
                                 </thead>
-                                <tbody>
+                                <tbody id="districtsTableBody">
                                     {% for tuman in tumanlar %}
-                                    <tr data-viloyat="{{ tuman.viloyat }}">
+                                    <tr data-viloyat="{{ tuman.viloyat }}" class="table-row-highlight">
                                         <td class="fw-bold text-muted">{{ loop.index }}</td>
                                         <td>
                                             <div class="d-flex align-items-center">
@@ -521,24 +693,27 @@
                                         <td class="table-actions text-center">
                                             <button class="btn btn-sm btn-outline-info" 
                                                     onclick="viewMFYlar('{{ tuman.viloyat }}', '{{ tuman.tuman }}')"
-                                                    title="MFYlarni ko'rish">
+                                                    title="MFYlarni ko'rish"
+                                                    data-bs-toggle="tooltip">
                                                 <i class="fas fa-eye"></i>
                                             </button>
                                             <button class="btn btn-sm btn-outline-warning" 
                                                     onclick="editTuman('{{ tuman.viloyat }}', '{{ tuman.tuman }}')"
-                                                    title="Tahrirlash">
+                                                    title="Tahrirlash"
+                                                    data-bs-toggle="tooltip">
                                                 <i class="fas fa-edit"></i>
                                             </button>
                                             <button class="btn btn-sm btn-outline-danger" 
                                                     onclick="deleteTuman('{{ tuman.viloyat }}', '{{ tuman.tuman }}')"
-                                                    title="O'chirish">
+                                                    title="O'chirish"
+                                                    data-bs-toggle="tooltip">
                                                 <i class="fas fa-trash"></i>
                                             </button>
                                         </td>
                                     </tr>
                                     {% else %}
                                     <tr>
-                                        <td colspan="7" class="text-center py-5">
+                                        <td colspan="7" class="text-center py-5 empty-state">
                                             <i class="fas fa-map fa-3x text-muted mb-3"></i>
                                             <h5 class="text-muted">Hech qanday tuman topilmadi</h5>
                                             <p class="text-muted">Birinchi tuman qo'shish uchun "Tuman qo'shish" tugmasini bosing</p>
@@ -616,7 +791,7 @@
                         <i class="fas fa-times me-2"></i>
                         {{ texts.cancel }}
                     </button>
-                    <button type="button" class="btn btn-primary" onclick="addTuman()">
+                    <button type="button" class="btn btn-primary" onclick="addTuman()" id="addDistrictBtn">
                         <i class="fas fa-save me-2"></i>
                         {{ texts.save }}
                     </button>
@@ -667,7 +842,7 @@
                         <i class="fas fa-times me-2"></i>
                         {{ texts.cancel }}
                     </button>
-                    <button type="button" class="btn btn-primary" onclick="updateTuman()">
+                    <button type="button" class="btn btn-primary" onclick="updateTuman()" id="updateDistrictBtn">
                         <i class="fas fa-save me-2"></i>
                         Yangilash
                     </button>
@@ -675,6 +850,11 @@
             </div>
         </div>
     </div>
+
+    <!-- Sidebar Toggle Button -->
+    <button class="toggle-sidebar d-none d-lg-block" id="sidebarToggle">
+        <i class="fas fa-chevron-left" id="sidebarToggleIcon"></i>
+    </button>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
     <script>
@@ -718,18 +898,71 @@
             }, 5000);
         }
 
+        // Sidebar toggle functionality
+        document.getElementById('sidebarToggle').addEventListener('click', function() {
+            const sidebar = document.getElementById('sidebar');
+            const mainContent = document.getElementById('mainContent');
+            const icon = document.getElementById('sidebarToggleIcon');
+            
+            sidebar.classList.toggle('collapsed');
+            
+            if (sidebar.classList.contains('collapsed')) {
+                icon.classList.remove('fa-chevron-left');
+                icon.classList.add('fa-chevron-right');
+            } else {
+                icon.classList.remove('fa-chevron-right');
+                icon.classList.add('fa-chevron-left');
+            }
+        });
+
+        // Mobile menu toggle
+        document.getElementById('mobileMenuToggle').addEventListener('click', function() {
+            const sidebar = document.getElementById('sidebar');
+            sidebar.classList.toggle('show');
+        });
+
         // Search functionality
         document.getElementById('searchInput')?.addEventListener('input', function(e) {
             const searchTerm = e.target.value.toLowerCase();
+            const clearBtn = document.getElementById('clearSearch');
+            
+            if (searchTerm.length > 0) {
+                clearBtn.style.display = 'block';
+            } else {
+                clearBtn.style.display = 'none';
+            }
+            
+            filterTable(searchTerm);
+        });
+
+        document.getElementById('searchButton').addEventListener('click', function() {
+            const searchTerm = document.getElementById('searchInput').value.toLowerCase();
+            filterTable(searchTerm);
+        });
+
+        document.getElementById('clearSearch').addEventListener('click', function() {
+            document.getElementById('searchInput').value = '';
+            this.style.display = 'none';
+            filterTable('');
+        });
+
+        function filterTable(searchTerm) {
             const rows = document.querySelectorAll('#districtsTable tbody tr');
+            let visibleCount = 0;
             
             rows.forEach(row => {
                 const text = row.textContent.toLowerCase();
-                row.style.display = text.includes(searchTerm) ? '' : 'none';
+                const isVisible = text.includes(searchTerm);
+                row.style.display = isVisible ? '' : 'none';
+                
+                if (isVisible) {
+                    visibleCount++;
+                }
             });
             
+            document.getElementById('rowCount').textContent = visibleCount;
             updateFilterInfo();
-        });
+        }
 
         // Filter functionality
         document.querySelectorAll('.filter-badge').forEach(badge => {
@@ -742,17 +975,27 @@
         function filterByViloyat(viloyat) {
             const rows = document.querySelectorAll('#districtsTable tbody tr');
             const filterInfo = document.getElementById('filterInfo');
+            let visibleCount = 0;
             
             rows.forEach(row => {
                 if (viloyat === 'all') {
                     row.style.display = '';
+                    visibleCount++;
                     filterInfo.textContent = 'Barcha tumanlar';
                 } else {
                     const rowViloyat = row.getAttribute('data-viloyat');
-                    row.style.display = rowViloyat === viloyat ? '' : 'none';
+                    const isVisible = rowViloyat === viloyat;
+                    row.style.display = isVisible ? '' : 'none';
+                    
+                    if (isVisible) {
+                        visibleCount++;
+                    }
+                    
                     filterInfo.textContent = `${viloyat} tumanlari`;
                 }
             });
+            
+            document.getElementById('rowCount').textContent = visibleCount;
             
             // Update active filter badge
             document.querySelectorAll('.filter-badge').forEach(badge => {
@@ -793,10 +1036,15 @@
             const form = document.getElementById('addDistrictForm');
             const formData = new FormData(form);
             const data = Object.fromEntries(formData);
+            const addBtn = document.getElementById('addDistrictBtn');
             
             if (!validateDistrictName(form.querySelector('input[name="tuman_nomi"]'))) {
                 return;
             }
+            
+            // Show loading state
+            addBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i> Saqlanmoqda...';
+            addBtn.disabled = true;
             
             try {
                 const response = await fetch('/admin/add_tuman', {
@@ -820,6 +1068,10 @@
             } catch (error) {
                 console.error('Xatolik yuz berdi:', error);
                 showNotification('Xatolik yuz berdi', 'danger');
+            } finally {
+                // Reset button state
+                addBtn.innerHTML = '<i class="fas fa-save me-2"></i> {{ texts.save }}';
+                addBtn.disabled = false;
             }
         }
 
@@ -843,11 +1095,16 @@
             const form = document.getElementById('editDistrictForm');
             const formData = new FormData(form);
             const data = Object.fromEntries(formData);
+            const updateBtn = document.getElementById('updateDistrictBtn');
             
             if (!data.new_tuman_nomi.trim()) {
                 showNotification('Yangi nomni kiriting', 'warning');
                 return;
             }
+            
+            // Show loading state
+            updateBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i> Yangilanmoqda...';
+            updateBtn.disabled = true;
             
             try {
                 const response = await fetch('/admin/update_tuman', {
@@ -870,6 +1127,10 @@
             } catch (error) {
                 console.error('Xatolik yuz berdi:', error);
                 showNotification('Xatolik yuz berdi', 'danger');
+            } finally {
+                // Reset button state
+                updateBtn.innerHTML = '<i class="fas fa-save me-2"></i> Yangilash';
+                updateBtn.disabled = false;
             }
         }
 
@@ -909,8 +1170,79 @@
             window.location.href = `/admin/mfylar?viloyat=${encodeURIComponent(viloyatNomi)}&tuman=${encodeURIComponent(tumanNomi)}`;
         }
 
+        // Table sorting
+        function sortTable(columnIndex) {
+            const table = document.getElementById('districtsTable');
+            const tbody = table.querySelector('tbody');
+            const rows = Array.from(tbody.querySelectorAll('tr'));
+            const isNumeric = columnIndex === 0 || columnIndex === 4 || columnIndex === 5;
+            
+            // Toggle sort direction
+            const currentDir = table.getAttribute('data-sort-dir') || 'asc';
+            const newDir = currentDir === 'asc' ? 'desc' : 'asc';
+            table.setAttribute('data-sort-dir', newDir);
+            table.setAttribute('data-sort-col', columnIndex);
+            
+            rows.sort((a, b) => {
+                let aValue = a.cells[columnIndex].textContent.trim();
+                let bValue = b.cells[columnIndex].textContent.trim();
+                
+                if (isNumeric) {
+                    aValue = parseInt(aValue) || 0;
+                    bValue = parseInt(bValue) || 0;
+                }
+                
+                if (aValue < bValue) return newDir === 'asc' ? -1 : 1;
+                if (aValue > bValue) return newDir === 'asc' ? 1 : -1;
+                return 0;
+            });
+            
+            // Remove existing rows
+            while (tbody.firstChild) {
+                tbody.removeChild(tbody.firstChild);
+            }
+            
+            // Add sorted rows
+            rows.forEach(row => {
+                tbody.appendChild(row);
+            });
+            
+            // Update sort indicators
+            updateSortIndicators(columnIndex, newDir);
+        }
+
+        function updateSortIndicators(columnIndex, direction) {
+            const headers = document.querySelectorAll('#districtsTable th a');
+            
+            headers.forEach((header, index) => {
+                const icon = header.querySelector('i');
+                if (index === columnIndex) {
+                    icon.className = direction === 'asc' ? 'fas fa-sort-up ms-1' : 'fas fa-sort-down ms-1';
+                } else {
+                    icon.className = 'fas fa-sort ms-1';
+                }
+            });
+        }
+
+        // Additional utility functions
+        function showViloyatStats() {
+            showNotification('Viloyatlar statistikasi tayyorlanmoqda...', 'info');
+            // Real implementation would show a modal with statistics
+        }
+
+        function exportToExcel() {
+            showNotification('Excel fayl tayyorlanmoqda...', 'info');
+            // Real implementation would generate and download Excel file
+        }
+
         // DOM ready
         document.addEventListener('DOMContentLoaded', function() {
+            // Initialize tooltips
+            const tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+            const tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+                return new bootstrap.Tooltip(tooltipTriggerEl);
+            });
+
             // Add animation delays
             const elements = document.querySelectorAll('.fade-in');
             elements.forEach((element, index) => {
@@ -931,6 +1263,15 @@
                     }
                 });
             });
+
+            // Auto-hide sidebar on mobile after click
+            if (window.innerWidth < 768) {
+                document.querySelectorAll('.sidebar .nav-link').forEach(link => {
+                    link.addEventListener('click', function() {
+                        document.getElementById('sidebar').classList.remove('show');
+                    });
+                });
+            }
         });
 
         // Global error handler

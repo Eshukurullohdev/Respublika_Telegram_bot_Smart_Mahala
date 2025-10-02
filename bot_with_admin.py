@@ -798,6 +798,104 @@ def update_viloyat():
     except Exception as e:
         return jsonify({'success': False, 'message': f'Server xatosi: {e}'})
 
+@app.route('/admin/update_tuman', methods=['POST'])
+@login_required
+def update_tuman():
+    try:
+        DATA = load_data()
+        old_viloyat_nomi = request.json.get('old_viloyat_nomi', '').strip()
+        old_tuman_nomi = request.json.get('old_tuman_nomi', '').strip()
+        new_viloyat_nomi = request.json.get('viloyat_nomi', '').strip()
+        new_tuman_nomi = request.json.get('new_tuman_nomi', '').strip()
+        tuman_turi = request.json.get('tuman_turi', 'tuman')
+        
+        if not all([old_viloyat_nomi, old_tuman_nomi, new_viloyat_nomi, new_tuman_nomi]):
+            return jsonify({'success': False, 'message': 'Barcha maydonlarni to\'ldiring'})
+        
+        if old_viloyat_nomi not in DATA or old_tuman_nomi not in DATA[old_viloyat_nomi]['tumanlar']:
+            return jsonify({'success': False, 'message': 'Tuman topilmadi'})
+        
+        # Agar viloyat o'zgartirilgan bo'lsa
+        if old_viloyat_nomi != new_viloyat_nomi:
+            if new_viloyat_nomi not in DATA:
+                return jsonify({'success': False, 'message': 'Yangi viloyat topilmadi'})
+            
+            # Tuman ma'lumotlarini yangi viloyatga ko'chirish
+            tuman_data = DATA[old_viloyat_nomi]['tumanlar'].pop(old_tuman_nomi)
+            DATA[new_viloyat_nomi]['tumanlar'][new_tuman_nomi] = tuman_data
+        else:
+            # Faqat tuman nomi o'zgartirilgan bo'lsa
+            if old_tuman_nomi != new_tuman_nomi:
+                if new_tuman_nomi in DATA[old_viloyat_nomi]['tumanlar']:
+                    return jsonify({'success': False, 'message': 'Bu tuman nomi allaqachon mavjud'})
+                
+                tuman_data = DATA[old_viloyat_nomi]['tumanlar'].pop(old_tuman_nomi)
+                DATA[old_viloyat_nomi]['tumanlar'][new_tuman_nomi] = tuman_data
+        
+        # Tuman turini yangilash
+        DATA[new_viloyat_nomi]['tumanlar'][new_tuman_nomi]['type'] = tuman_turi
+        
+        success = save_data(DATA)
+        
+        if success:
+            add_activity("Tuman yangilandi", 
+                        f"{old_viloyat_nomi}, {old_tuman_nomi} -> {new_viloyat_nomi}, {new_tuman_nomi} ({tuman_turi})", 
+                        session.get('username'))
+            return jsonify({'success': True, 'message': f'Tuman muvaffaqiyatli yangilandi!'})
+        else:
+            return jsonify({'success': False, 'message': 'Ma\'lumotlarni saqlashda xato'})
+        
+    except Exception as e:
+        return jsonify({'success': False, 'message': f'Server xatosi: {e}'})
+
+@app.route('/admin/update_mahalla', methods=['POST'])
+@login_required
+def update_mahalla():
+    try:
+        DATA = load_data()
+        old_viloyat_nomi = request.json.get('old_viloyat_nomi', '').strip()
+        old_tuman_nomi = request.json.get('old_tuman_nomi', '').strip()
+        old_mahalla_nomi = request.json.get('old_mahalla_nomi', '').strip()
+        new_viloyat_nomi = request.json.get('viloyat_nomi', '').strip()
+        new_tuman_nomi = request.json.get('tuman_nomi', '').strip()
+        new_mahalla_nomi = request.json.get('new_mahalla_nomi', '').strip()
+        
+        if not all([old_viloyat_nomi, old_tuman_nomi, old_mahalla_nomi, new_viloyat_nomi, new_tuman_nomi, new_mahalla_nomi]):
+            return jsonify({'success': False, 'message': 'Barcha maydonlarni to\'ldiring'})
+        
+        if (old_viloyat_nomi not in DATA or 
+            old_tuman_nomi not in DATA[old_viloyat_nomi]['tumanlar'] or 
+            old_mahalla_nomi not in DATA[old_viloyat_nomi]['tumanlar'][old_tuman_nomi]['mfylar']):
+            return jsonify({'success': False, 'message': 'MFY topilmadi'})
+        
+        # MFY ma'lumotlarini olish
+        mahalla_data = DATA[old_viloyat_nomi]['tumanlar'][old_tuman_nomi]['mfylar'].pop(old_mahalla_nomi)
+        
+        # Yangi joyga qo'shish
+        if new_viloyat_nomi not in DATA:
+            return jsonify({'success': False, 'message': 'Yangi viloyat topilmadi'})
+        
+        if new_tuman_nomi not in DATA[new_viloyat_nomi]['tumanlar']:
+            return jsonify({'success': False, 'message': 'Yangi tuman topilmadi'})
+        
+        if new_mahalla_nomi in DATA[new_viloyat_nomi]['tumanlar'][new_tuman_nomi]['mfylar']:
+            return jsonify({'success': False, 'message': 'Bu MFY nomi allaqachon mavjud'})
+        
+        DATA[new_viloyat_nomi]['tumanlar'][new_tuman_nomi]['mfylar'][new_mahalla_nomi] = mahalla_data
+        
+        success = save_data(DATA)
+        
+        if success:
+            add_activity("MFY yangilandi", 
+                        f"{old_viloyat_nomi}, {old_tuman_nomi}, {old_mahalla_nomi} -> {new_viloyat_nomi}, {new_tuman_nomi}, {new_mahalla_nomi}", 
+                        session.get('username'))
+            return jsonify({'success': True, 'message': f'MFY muvaffaqiyatli yangilandi!'})
+        else:
+            return jsonify({'success': False, 'message': 'Ma\'lumotlarni saqlashda xato'})
+        
+    except Exception as e:
+        return jsonify({'success': False, 'message': f'Server xatosi: {e}'})
+
 @app.route('/admin/update_xodim', methods=['POST'])
 @login_required
 def update_xodim():
@@ -885,15 +983,20 @@ def delete_tuman():
         if viloyat_nomi not in DATA or tuman_nomi not in DATA[viloyat_nomi]['tumanlar']:
             return jsonify({'success': False, 'message': 'Tuman topilmadi'})
         
+        # MFYlar sonini hisoblash
+        mfy_count = len(DATA[viloyat_nomi]['tumanlar'][tuman_nomi].get('mfylar', {}))
+        
         del DATA[viloyat_nomi]['tumanlar'][tuman_nomi]
         success = save_data(DATA)
         
         if success:
-            add_activity("Tuman o'chirildi", f"{viloyat_nomi}, {tuman_nomi} tumani o'chirildi", session.get('username'))
-            return jsonify({'success': True, 'message': f'"{tuman_nomi}" tumani o\'chirildi'})
+            add_activity("Tuman o'chirildi", 
+                        f"{viloyat_nomi}, {tuman_nomi} ({mfy_count} ta MFY bilan)", 
+                        session.get('username'))
+            return jsonify({'success': True, 'message': f'"{tuman_nomi}" tumani {mfy_count} ta MFY bilan o\'chirildi'})
         else:
             return jsonify({'success': False, 'message': 'Saqlashda xato'})
-            
+        
     except Exception as e:
         return jsonify({'success': False, 'message': f'Xato: {e}'})
 
@@ -997,6 +1100,46 @@ def update_password():
     except Exception as e:
         return jsonify({'success': False, 'message': f'Xato: {e}'})
 
+@app.route('/admin/update_username', methods=['POST'])
+@login_required
+def update_username():
+    try:
+        new_username = request.json.get('new_username', '').strip()
+        password = request.json.get('password', '')
+        current_username = session.get('username')
+        
+        if not new_username or not password:
+            return jsonify({'success': False, 'message': 'Barcha maydonlarni to\'ldiring'})
+        
+        if len(new_username) < 3:
+            return jsonify({'success': False, 'message': 'Login kamida 3 belgidan iborat bo\'lishi kerak'})
+        
+        admins = load_admins()
+        
+        if current_username not in admins:
+            return jsonify({'success': False, 'message': 'Foydalanuvchi topilmadi'})
+        
+        if not check_password_hash(admins[current_username]['password'], password):
+            return jsonify({'success': False, 'message': 'Parol noto\'g\'ri'})
+        
+        if new_username in admins and new_username != current_username:
+            return jsonify({'success': False, 'message': 'Bu login allaqachon mavjud'})
+        
+        # Yangi username bilan admin ma'lumotlarini ko'chirish
+        admins[new_username] = admins.pop(current_username)
+        
+        success = save_admins(admins)
+        
+        if success:
+            session['username'] = new_username
+            add_activity("Login o'zgartirildi", f"{current_username} -> {new_username}", new_username)
+            return jsonify({'success': True, 'message': f'Login muvaffaqiyatli "{new_username}" ga o\'zgartirildi!'})
+        else:
+            return jsonify({'success': False, 'message': 'Loginni saqlashda xato'})
+        
+    except Exception as e:
+        return jsonify({'success': False, 'message': f'Xato: {e}'})
+
 @app.route('/admin/add_admin', methods=['POST'])
 @login_required
 def add_admin():
@@ -1038,6 +1181,39 @@ def add_admin():
             return jsonify({'success': True, 'message': f'Yangi admin "{new_login}" muvaffaqiyatli qo\'shildi!'})
         else:
             return jsonify({'success': False, 'message': 'Adminni saqlashda xato'})
+        
+    except Exception as e:
+        return jsonify({'success': False, 'message': f'Xato: {e}'})
+
+@app.route('/admin/delete_admin', methods=['POST'])
+@login_required
+def delete_admin():
+    try:
+        if session.get('role') != 'super_admin':
+            return jsonify({'success': False, 'message': 'Faqat super admin adminlarni o\'chira oladi'})
+        
+        login = request.json.get('login', '').strip()
+        current_username = session.get('username')
+        
+        if not login:
+            return jsonify({'success': False, 'message': 'Login berilmagan'})
+        
+        if login == current_username:
+            return jsonify({'success': False, 'message': 'O\'zingizni o\'chira olmaysiz'})
+        
+        admins = load_admins()
+        
+        if login not in admins:
+            return jsonify({'success': False, 'message': 'Admin topilmadi'})
+        
+        del admins[login]
+        success = save_admins(admins)
+        
+        if success:
+            add_activity("Admin o'chirildi", f"{login} admini o'chirildi", current_username)
+            return jsonify({'success': True, 'message': f'Admin "{login}" muvaffaqiyatli o\'chirildi!'})
+        else:
+            return jsonify({'success': False, 'message': 'Adminni o\'chirishda xato'})
         
     except Exception as e:
         return jsonify({'success': False, 'message': f'Xato: {e}'})

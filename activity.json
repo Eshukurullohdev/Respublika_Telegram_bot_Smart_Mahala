@@ -1,402 +1,402 @@
 [
   {
-    "action": "Xodim qo'shildi",
-    "details": "xorazim, Xorazim Tumani, Guzar mfy - sa: sa",
-    "username": "admin",
-    "timestamp": "2025-10-01T13:43:01.737645",
-    "time_display": "13:43",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Yangi viloyat qo'shildi",
-    "details": "Andijon qo'shildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T14:27:11.179216",
-    "time_display": "14:27",
-    "date_display": "01.10.2025"
-  },
-  {
     "action": "Yangi tuman/shahar qo'shildi",
-    "details": "Andijon, poytug (shahar) qo'shildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T14:27:56.159871",
-    "time_display": "14:27",
-    "date_display": "01.10.2025"
+    "details": "TOSHKENTA, DSDS (tuman) qo'shildi",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T16:57:03.325207",
+    "time_display": "16:57",
+    "date_display": "02.10.2025"
   },
   {
     "action": "Yangi MFY qo'shildi",
-    "details": "Andijon, poytug, guzar MFYsi qo'shildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T14:28:12.732598",
-    "time_display": "14:28",
-    "date_display": "01.10.2025"
+    "details": "TOSHKENTA, DSDS, DS MFYsi qo'shildi",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T16:57:11.996944",
+    "time_display": "16:57",
+    "date_display": "02.10.2025"
   },
   {
-    "action": "Xodim qo'shildi",
-    "details": "Andijon, poytug, guzar - hokim: Humoyun mamasodiqov",
-    "username": "admin",
-    "timestamp": "2025-10-01T14:29:10.445787",
-    "time_display": "14:29",
-    "date_display": "01.10.2025"
+    "action": "Xodim tahrirlandi",
+    "details": "TOSHKENT, frdavis aby, Guzar mfy - hokim: saA",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T17:08:59.611736",
+    "time_display": "17:08",
+    "date_display": "02.10.2025"
   },
   {
-    "action": "Xodim qo'shildi",
-    "details": "Andijon, poytug, guzar - hokim: Humoyun Mamasodiqov",
-    "username": "admin",
-    "timestamp": "2025-10-01T14:30:08.735919",
-    "time_display": "14:30",
-    "date_display": "01.10.2025"
+    "action": "Xodim tahrirlandi",
+    "details": "TOSHKENT, frdavis aby, Guzar mfy - hokim YO=RDAMCHI: saDSSD",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T17:09:06.571534",
+    "time_display": "17:09",
+    "date_display": "02.10.2025"
   },
   {
-    "action": "Xodim qo'shildi",
-    "details": "Andijon, poytug, guzar - ish boshqaruvchi: abods",
-    "username": "admin",
-    "timestamp": "2025-10-01T14:30:39.032448",
-    "time_display": "14:30",
-    "date_display": "01.10.2025"
+    "action": "Xodim tahrirlandi",
+    "details": "TOSHKENT, frdavis aby, Guzar mfy - hokim: HUMOYUN",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T17:09:25.817178",
+    "time_display": "17:09",
+    "date_display": "02.10.2025"
   },
   {
-    "action": "Parol yangilandi",
-    "details": "admin parolini yangiladi",
-    "username": "admin",
-    "timestamp": "2025-10-01T14:33:24.918650",
-    "time_display": "14:33",
-    "date_display": "01.10.2025"
+    "action": "Xodim tahrirlandi",
+    "details": "TOSHKENT, frdavis aby, Guzar mfy - hokim YO=RDAMCSADSHI: TUGSAJO",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T17:09:39.651588",
+    "time_display": "17:09",
+    "date_display": "02.10.2025"
   },
   {
-    "action": "Tizimga kirish",
-    "details": "admin tizimga kirdi",
-    "username": "admin",
-    "timestamp": "2025-10-01T14:34:02.831608",
-    "time_display": "14:34",
-    "date_display": "01.10.2025"
+    "action": "Xodim tahrirlandi",
+    "details": "Namangan, samarqat tumani, guzarti;l - hokim5: SHUKURULLOH",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T17:20:22.403459",
+    "time_display": "17:20",
+    "date_display": "02.10.2025"
   },
   {
-    "action": "Yangi viloyat qo'shildi",
-    "details": "Namangan qo'shildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T15:20:01.159028",
-    "time_display": "15:20",
-    "date_display": "01.10.2025"
+    "action": "Xodim tahrirlandi",
+    "details": "andijon, izboskan, guzar mfy - HOKIM: Gopirov Zokirjon",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T17:27:45.189895",
+    "time_display": "17:27",
+    "date_display": "02.10.2025"
   },
   {
-    "action": "Yangi tuman/shahar qo'shildi",
-    "details": "Namangan, izbsokan (shahar) qo'shildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T15:20:16.842445",
-    "time_display": "15:20",
-    "date_display": "01.10.2025"
+    "action": "Xodim tahrirlandi",
+    "details": "Namangan, samarqat tumani, guzarti;l - dsdds: dsSDFHGHdsds",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T19:35:36.370786",
+    "time_display": "19:35",
+    "date_display": "02.10.2025"
   },
   {
-    "action": "Yangi MFY qo'shildi",
-    "details": "Namangan, izbsokan, joja MFYsi qo'shildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T15:20:28.736416",
-    "time_display": "15:20",
-    "date_display": "01.10.2025"
+    "action": "Xodim tahrirlandi",
+    "details": "Namangan, samarqat tumani, guzarti;l - dsdds: humoyun",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T19:35:45.854825",
+    "time_display": "19:35",
+    "date_display": "02.10.2025"
   },
   {
-    "action": "Xodim qo'shildi",
-    "details": "Namangan, izbsokan, joja - 2sektor rahbartio: akli valiyev",
-    "username": "admin",
-    "timestamp": "2025-10-01T15:21:11.979579",
-    "time_display": "15:21",
-    "date_display": "01.10.2025"
+    "action": "Xodim tahrirlandi",
+    "details": "Namangan, samarqat tumani, guzarti;l - dsdds: diyorbek",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T19:35:57.169177",
+    "time_display": "19:35",
+    "date_display": "02.10.2025"
   },
   {
-    "action": "Xodim qo'shildi",
-    "details": "Namangan, izbsokan, joja - DSD: ASDASD",
-    "username": "admin",
-    "timestamp": "2025-10-01T15:48:16.016089",
-    "time_display": "15:48",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Til o'zgartirildi",
-    "details": "Til en ga o'zgartirildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T16:54:46.882528",
-    "time_display": "16:54",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Til o'zgartirildi",
-    "details": "Til ru ga o'zgartirildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T16:54:51.841471",
-    "time_display": "16:54",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Til o'zgartirildi",
-    "details": "Til uz ga o'zgartirildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T16:54:55.843452",
-    "time_display": "16:54",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Yangi admin qo'shildi",
-    "details": "HUMOYUN admin qo'shildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T16:55:51.670347",
-    "time_display": "16:55",
-    "date_display": "01.10.2025"
+    "action": "Xodim tahrirlandi",
+    "details": "andijon, izboskan, guzar mfy - lols: Gopirov Zokirjon",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T19:38:20.453362",
+    "time_display": "19:38",
+    "date_display": "02.10.2025"
   },
   {
     "action": "Tizimga kirish",
     "details": "HUMOYUN tizimga kirdi",
     "username": "HUMOYUN",
-    "timestamp": "2025-10-01T16:56:18.526750",
-    "time_display": "16:56",
-    "date_display": "01.10.2025"
+    "timestamp": "2025-10-02T20:15:52.621288",
+    "time_display": "20:15",
+    "date_display": "02.10.2025"
   },
   {
-    "action": "Viloyat o'chirildi",
-    "details": "Andijon viloyati o'chirildi",
+    "action": "Xodim tahrirlandi",
+    "details": "Namangan, samarqat tumani, guzarti;l - ds: dsSDFHGHdsdsdsdsd",
     "username": "HUMOYUN",
-    "timestamp": "2025-10-01T18:31:47.991420",
-    "time_display": "18:31",
-    "date_display": "01.10.2025"
+    "timestamp": "2025-10-02T20:16:22.685812",
+    "time_display": "20:16",
+    "date_display": "02.10.2025"
   },
   {
     "action": "Tuman o'chirildi",
-    "details": "Namangan, izbsokan tumani o'chirildi",
+    "details": "Namangan, OLMOTA tumani o'chirildi",
     "username": "HUMOYUN",
-    "timestamp": "2025-10-01T18:48:42.826755",
-    "time_display": "18:48",
-    "date_display": "01.10.2025"
+    "timestamp": "2025-10-02T20:16:49.424641",
+    "time_display": "20:16",
+    "date_display": "02.10.2025"
   },
   {
-    "action": "Yangi tuman/shahar qo'shildi",
-    "details": "Namangan, samarqat tumani (tuman) qo'shildi",
+    "action": "Xodim o'chirildi",
+    "details": "Namangan, samarqat tumani, guzarti;l - ds: dsSDFHGHdsdsdsdsd",
     "username": "HUMOYUN",
-    "timestamp": "2025-10-01T18:49:11.440063",
-    "time_display": "18:49",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Yangi MFY qo'shildi",
-    "details": "Namangan, samarqat tumani, guzarti;l MFYsi qo'shildi",
-    "username": "HUMOYUN",
-    "timestamp": "2025-10-01T18:49:48.846072",
-    "time_display": "18:49",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Xodim qo'shildi",
-    "details": "Namangan, samarqat tumani, guzarti;l - hokim: fjh",
-    "username": "HUMOYUN",
-    "timestamp": "2025-10-01T18:51:42.746288",
-    "time_display": "18:51",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Xodim tahrirlandi",
-    "details": "Namangan, samarqat tumani, guzarti;l - hokim: humoyun",
-    "username": "HUMOYUN",
-    "timestamp": "2025-10-01T18:52:47.096041",
-    "time_display": "18:52",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Xodim tahrirlandi",
-    "details": "Namangan, samarqat tumani, guzarti;l - hokim: humoyun",
-    "username": "HUMOYUN",
-    "timestamp": "2025-10-01T18:52:57.008032",
-    "time_display": "18:52",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Yangi viloyat qo'shildi",
-    "details": "TOSHKENT qo'shildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T19:15:42.991627",
-    "time_display": "19:15",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Yangi tuman/shahar qo'shildi",
-    "details": "TOSHKENT, frdavis aby (shahar) qo'shildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T19:15:59.199532",
-    "time_display": "19:15",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Yangi MFY qo'shildi",
-    "details": "TOSHKENT, frdavis aby, Guzar mfy MFYsi qo'shildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T19:16:11.345479",
-    "time_display": "19:16",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Yangi tuman/shahar qo'shildi",
-    "details": "TOSHKENT, humoyun taur (shahar) qo'shildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T19:16:51.881273",
-    "time_display": "19:16",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Yangi MFY qo'shildi",
-    "details": "TOSHKENT, humoyun taur, izboskan MFYsi qo'shildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T19:17:11.935350",
-    "time_display": "19:17",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Xodim qo'shildi",
-    "details": "TOSHKENT, humoyun taur, izboskan - hokim: Humoyun Mamasodiqov",
-    "username": "admin",
-    "timestamp": "2025-10-01T19:17:47.098790",
-    "time_display": "19:17",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Yangi viloyat qo'shildi",
-    "details": "rfwadefr qo'shildi",
-    "username": "HUMOYUN",
-    "timestamp": "2025-10-01T19:26:05.834201",
-    "time_display": "19:26",
-    "date_display": "01.10.2025"
+    "timestamp": "2025-10-02T20:16:57.260667",
+    "time_display": "20:16",
+    "date_display": "02.10.2025"
   },
   {
     "action": "Viloyat o'chirildi",
-    "details": "rfwadefr viloyati o'chirildi",
+    "details": "fargona viloyati o'chirildi",
     "username": "HUMOYUN",
-    "timestamp": "2025-10-01T19:26:17.083918",
-    "time_display": "19:26",
-    "date_display": "01.10.2025"
+    "timestamp": "2025-10-02T20:17:07.191983",
+    "time_display": "20:17",
+    "date_display": "02.10.2025"
+  },
+  {
+    "action": "Yangi viloyat qo'shildi",
+    "details": "dfargona qo'shildi",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T21:13:09.706572",
+    "time_display": "21:13",
+    "date_display": "02.10.2025"
+  },
+  {
+    "action": "Xodim tahrirlandi",
+    "details": "Namangan, samarqat tumani, guzarti;l - dsdds: diyorbek aka",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T21:29:02.064604",
+    "time_display": "21:29",
+    "date_display": "02.10.2025"
   },
   {
     "action": "Xodim qo'shildi",
-    "details": "TOSHKENT, frdavis aby, Guzar mfy - hokim YO=RDAMCHI: sa",
-    "username": "admin",
-    "timestamp": "2025-10-01T19:57:14.169789",
-    "time_display": "19:57",
-    "date_display": "01.10.2025"
+    "details": "Namangan, samarqat tumani, guzarti;l - sa: sa",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T21:29:10.691480",
+    "time_display": "21:29",
+    "date_display": "02.10.2025"
+  },
+  {
+    "action": "Xodim o'chirildi",
+    "details": "Namangan, samarqat tumani, guzarti;l - sa: sa",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T21:29:15.685048",
+    "time_display": "21:29",
+    "date_display": "02.10.2025"
+  },
+  {
+    "action": "Xodim tahrirlandi",
+    "details": "Namangan, samarqat tumani, guzarti;l - dsdds: diyorbek akadsad",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T21:40:39.447205",
+    "time_display": "21:40",
+    "date_display": "02.10.2025"
+  },
+  {
+    "action": "Xodim qo'shildi",
+    "details": "Namangan, samarqat tumani, guzarti;l - ds: ds",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T21:40:54.478205",
+    "time_display": "21:40",
+    "date_display": "02.10.2025"
+  },
+  {
+    "action": "Yangi tuman/shahar qo'shildi",
+    "details": "Namangan, ds (tuman) qo'shildi",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T21:41:09.444800",
+    "time_display": "21:41",
+    "date_display": "02.10.2025"
+  },
+  {
+    "action": "Yangi viloyat qo'shildi",
+    "details": "buxoro qo'shildi",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T22:09:56.011358",
+    "time_display": "22:09",
+    "date_display": "02.10.2025"
+  },
+  {
+    "action": "Yangi viloyat qo'shildi",
+    "details": "Samarqant qo'shildi",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T22:10:13.398719",
+    "time_display": "22:10",
+    "date_display": "02.10.2025"
+  },
+  {
+    "action": "Yangi viloyat qo'shildi",
+    "details": "Samarqant4 qo'shildi",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T22:10:28.545484",
+    "time_display": "22:10",
+    "date_display": "02.10.2025"
+  },
+  {
+    "action": "Xodim tahrirlandi",
+    "details": "Namangan, samarqat tumani, guzarti;l - hokim: bobur",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T22:11:55.076810",
+    "time_display": "22:11",
+    "date_display": "02.10.2025"
+  },
+  {
+    "action": "Xodim o'chirildi",
+    "details": "Namangan, samarqat tumani, guzarti;l - hokim5: SHUKURULLOH",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T22:12:33.290402",
+    "time_display": "22:12",
+    "date_display": "02.10.2025"
+  },
+  {
+    "action": "Viloyat o'chirildi",
+    "details": "Samarqant4 viloyati o'chirildi",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T22:12:53.570366",
+    "time_display": "22:12",
+    "date_display": "02.10.2025"
+  },
+  {
+    "action": "Yangi tuman/shahar qo'shildi",
+    "details": "Namangan, nurovshon (tuman) qo'shildi",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T22:13:28.812385",
+    "time_display": "22:13",
+    "date_display": "02.10.2025"
+  },
+  {
+    "action": "Yangi MFY qo'shildi",
+    "details": "Namangan, nurovshon, Guzar mfy MFYsi qo'shildi",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T22:14:42.675622",
+    "time_display": "22:14",
+    "date_display": "02.10.2025"
+  },
+  {
+    "action": "Xodim qo'shildi",
+    "details": "Namangan, nurovshon, Guzar mfy - hokim5: humoyun",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T22:15:11.370559",
+    "time_display": "22:15",
+    "date_display": "02.10.2025"
+  },
+  {
+    "action": "Xodim tahrirlandi",
+    "details": "Namangan, samarqat tumani, guzarti;l - dsdds: diyorbek akadsad",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T22:17:59.826716",
+    "time_display": "22:17",
+    "date_display": "02.10.2025"
   },
   {
     "action": "Tizimdan chiqish",
     "details": "HUMOYUN tizimdan chiqdi",
     "username": "HUMOYUN",
-    "timestamp": "2025-10-01T20:23:27.602157",
-    "time_display": "20:23",
-    "date_display": "01.10.2025"
+    "timestamp": "2025-10-02T22:19:55.093676",
+    "time_display": "22:19",
+    "date_display": "02.10.2025"
   },
   {
     "action": "Tizimga kirish",
     "details": "HUMOYUN tizimga kirdi",
     "username": "HUMOYUN",
-    "timestamp": "2025-10-01T20:23:51.974106",
-    "time_display": "20:23",
-    "date_display": "01.10.2025"
+    "timestamp": "2025-10-02T22:20:55.283721",
+    "time_display": "22:20",
+    "date_display": "02.10.2025"
+  },
+  {
+    "action": "Tuman o'chirildi",
+    "details": "Namangan, samarqat tumani tumani o'chirildi",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-02T23:39:51.564149",
+    "time_display": "23:39",
+    "date_display": "02.10.2025"
+  },
+  {
+    "action": "Til o'zgartirildi",
+    "details": "Til en ga o'zgartirildi",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-03T00:05:13.955243",
+    "time_display": "00:05",
+    "date_display": "03.10.2025"
+  },
+  {
+    "action": "Til o'zgartirildi",
+    "details": "Til uz ga o'zgartirildi",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-03T00:05:16.991923",
+    "time_display": "00:05",
+    "date_display": "03.10.2025"
+  },
+  {
+    "action": "Tuman o'chirildi",
+    "details": "TOSHKENTA, DS tumani o'chirildi",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-03T00:53:03.454250",
+    "time_display": "00:53",
+    "date_display": "03.10.2025"
   },
   {
     "action": "Yangi viloyat qo'shildi",
-    "details": "andijon qo'shildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T22:01:35.376790",
-    "time_display": "22:01",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Yangi viloyat qo'shildi",
-    "details": "fargona qo'shildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T22:01:50.627760",
-    "time_display": "22:01",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Yangi tuman/shahar qo'shildi",
-    "details": "andijon, izboskan (shahar) qo'shildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T22:02:39.082985",
-    "time_display": "22:02",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Yangi MFY qo'shildi",
-    "details": "andijon, izboskan, guzar mfy MFYsi qo'shildi",
-    "username": "admin",
-    "timestamp": "2025-10-01T22:03:05.115752",
-    "time_display": "22:03",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Xodim qo'shildi",
-    "details": "andijon, izboskan, guzar mfy - Mashalla rais: Gopirov Zokirjon",
-    "username": "admin",
-    "timestamp": "2025-10-01T22:04:01.842352",
-    "time_display": "22:04",
-    "date_display": "01.10.2025"
+    "details": "Namangdsaan qo'shildi",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-03T00:53:23.875643",
+    "time_display": "00:53",
+    "date_display": "03.10.2025"
   },
   {
     "action": "Xodim tahrirlandi",
-    "details": "andijon, izboskan, guzar mfy - Mashalla rais: Gopirov Zokirjon",
-    "username": "admin",
-    "timestamp": "2025-10-01T22:04:59.704764",
-    "time_display": "22:04",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Xodim qo'shildi",
-    "details": "andijon, izboskan, guzar mfy - Hokim orin bosari: abbos kenjayev",
-    "username": "admin",
-    "timestamp": "2025-10-01T22:06:07.206553",
-    "time_display": "22:06",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Xodim o'chirildi",
-    "details": "andijon, izboskan, guzar mfy - Hokim orin bosari: abbos kenjayev",
-    "username": "admin",
-    "timestamp": "2025-10-01T22:06:44.897167",
-    "time_display": "22:06",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Tizimdan chiqish",
-    "details": "admin tizimdan chiqdi",
-    "username": "admin",
-    "timestamp": "2025-10-01T22:07:41.404760",
-    "time_display": "22:07",
-    "date_display": "01.10.2025"
-  },
-  {
-    "action": "Tizimga kirish",
-    "details": "HUMOYUN tizimga kirdi",
+    "details": "Namangan, nurovshon, Guzar mfy - hokim5: humoyundsad",
     "username": "HUMOYUN",
-    "timestamp": "2025-10-01T22:15:21.197679",
-    "time_display": "22:15",
-    "date_display": "01.10.2025"
+    "timestamp": "2025-10-03T01:23:57.486158",
+    "time_display": "01:23",
+    "date_display": "03.10.2025"
   },
   {
-    "action": "Tizimga kirish",
-    "details": "HUMOYUN tizimga kirdi",
+    "action": "Tuman yangilandi",
+    "details": "Namangan, ds -> Namangan, dsdsa (tuman)",
     "username": "HUMOYUN",
-    "timestamp": "2025-10-02T07:33:14.392497",
-    "time_display": "07:33",
-    "date_display": "02.10.2025"
+    "timestamp": "2025-10-03T01:24:15.190994",
+    "time_display": "01:24",
+    "date_display": "03.10.2025"
   },
   {
-    "action": "Xodim tahrirlandi",
-    "details": "Namangan, samarqat tumani, guzarti;l - ish boshqaruvchi: humoyun",
+    "action": "Tuman yangilandi",
+    "details": "Namangan, nurovshon -> Namangan, nurovshondsa (tuman)",
     "username": "HUMOYUN",
-    "timestamp": "2025-10-02T07:58:54.728498",
-    "time_display": "07:58",
-    "date_display": "02.10.2025"
+    "timestamp": "2025-10-03T01:24:25.043301",
+    "time_display": "01:24",
+    "date_display": "03.10.2025"
   },
   {
-    "action": "Xodim tahrirlandi",
-    "details": "Namangan, samarqat tumani, guzarti;l - hokimssa: humoyun",
+    "action": "Tuman o'chirildi",
+    "details": "Namangan, dsdsa (0 ta MFY bilan)",
     "username": "HUMOYUN",
-    "timestamp": "2025-10-02T07:59:18.478420",
-    "time_display": "07:59",
-    "date_display": "02.10.2025"
+    "timestamp": "2025-10-03T01:25:04.367935",
+    "time_display": "01:25",
+    "date_display": "03.10.2025"
+  },
+  {
+    "action": "Tuman o'chirildi",
+    "details": "Namangan, nurovshondsa (1 ta MFY bilan)",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-03T01:25:08.670138",
+    "time_display": "01:25",
+    "date_display": "03.10.2025"
+  },
+  {
+    "action": "Tuman o'chirildi",
+    "details": "TOSHKENTA, DSDS (1 ta MFY bilan)",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-03T01:25:17.876716",
+    "time_display": "01:25",
+    "date_display": "03.10.2025"
+  },
+  {
+    "action": "Tuman o'chirildi",
+    "details": "andijon, izboskan (1 ta MFY bilan)",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-03T01:25:22.887503",
+    "time_display": "01:25",
+    "date_display": "03.10.2025"
+  },
+  {
+    "action": "Tuman o'chirildi",
+    "details": "TOSHKENT, frdavis aby (1 ta MFY bilan)",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-03T01:26:08.196842",
+    "time_display": "01:26",
+    "date_display": "03.10.2025"
+  },
+  {
+    "action": "Tuman o'chirildi",
+    "details": "TOSHKENT, humoyun taur (1 ta MFY bilan)",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-03T01:26:14.691492",
+    "time_display": "01:26",
+    "date_display": "03.10.2025"
   }
 ]

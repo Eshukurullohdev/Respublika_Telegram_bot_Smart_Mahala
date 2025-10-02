@@ -1,236 +1,33 @@
 {
   "Namangan": {
     "type": "viloyat",
-    "tumanlar": {
-      "samarqat tumani": {
-        "type": "tuman",
-        "mfylar": {
-          "guzarti;l": {
-            "xodimlar": {
-              "hokim": {
-                "ism": "humoyun",
-                "telefon": "9998",
-                "email": "",
-                "holat": "faol"
-              },
-              "2-sektor_rahbari": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "mfy_raisi": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "iib_inspektori": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "hokim_yordamchisi": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "yoshlar_yetakchisi": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "ish boshqaruvchi": {
-                "ism": "humoyun",
-                "telefon": "9998",
-                "email": "",
-                "holat": "faol"
-              },
-              "hokimssa": {
-                "ism": "humoyun",
-                "telefon": "9998",
-                "email": "",
-                "holat": "faol"
-              }
-            },
-            "foydalanuvchilar_soni": "0",
-            "yaratilgan_vaqt": "2025-10-01T18:49:48.838597",
-            "holat": "faol"
-          }
-        }
-      }
-    }
+    "tumanlar": {}
   },
   "TOSHKENT": {
     "type": "viloyat",
-    "tumanlar": {
-      "frdavis aby": {
-        "type": "shahar",
-        "mfylar": {
-          "Guzar mfy": {
-            "xodimlar": {
-              "hokim": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "2-sektor_rahbari": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "mfy_raisi": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "iib_inspektori": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "hokim_yordamchisi": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "yoshlar_yetakchisi": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "hokim YO=RDAMCHI": {
-                "ism": "sa",
-                "telefon": "555555555",
-                "email": "",
-                "holat": "faol"
-              }
-            },
-            "foydalanuvchilar_soni": "0",
-            "yaratilgan_vaqt": "2025-10-01T19:16:11.340473",
-            "holat": "faol"
-          }
-        }
-      },
-      "humoyun taur": {
-        "type": "shahar",
-        "mfylar": {
-          "izboskan": {
-            "xodimlar": {
-              "hokim": {
-                "ism": "Humoyun Mamasodiqov",
-                "telefon": "+998 93 332 03 35",
-                "email": "",
-                "holat": "faol"
-              },
-              "2-sektor_rahbari": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "mfy_raisi": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "iib_inspektori": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "hokim_yordamchisi": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "yoshlar_yetakchisi": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              }
-            },
-            "foydalanuvchilar_soni": "0",
-            "yaratilgan_vaqt": "2025-10-01T19:17:11.933350",
-            "holat": "faol"
-          }
-        }
-      }
-    }
+    "tumanlar": {}
   },
   "andijon": {
     "type": "viloyat",
-    "tumanlar": {
-      "izboskan": {
-        "type": "shahar",
-        "mfylar": {
-          "guzar mfy": {
-            "xodimlar": {
-              "hokim": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "2-sektor_rahbari": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "mfy_raisi": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "iib_inspektori": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "hokim_yordamchisi": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "yoshlar_yetakchisi": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "Mashalla rais": {
-                "ism": "Gopirov Zokirjon",
-                "telefon": "+998 93 332 03 55",
-                "email": "",
-                "holat": "faol"
-              }
-            },
-            "foydalanuvchilar_soni": "0",
-            "yaratilgan_vaqt": "2025-10-01T22:03:05.088527",
-            "holat": "faol"
-          }
-        }
-      }
-    }
+    "tumanlar": {}
   },
-  "fargona": {
+  "TOSHKENTA": {
+    "type": "viloyat",
+    "tumanlar": {}
+  },
+  "dfargona": {
+    "type": "viloyat",
+    "tumanlar": {}
+  },
+  "buxoro": {
+    "type": "viloyat",
+    "tumanlar": {}
+  },
+  "Samarqant": {
+    "type": "",
+    "tumanlar": {}
+  },
+  "Namangdsaan": {
     "type": "viloyat",
     "tumanlar": {}
   }

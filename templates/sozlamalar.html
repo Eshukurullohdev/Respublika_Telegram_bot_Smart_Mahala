@@ -236,6 +236,12 @@
             font-weight: bold;
             font-size: 18px;
         }
+        
+        .login-change-section {
+            border-left: 4px solid var(--info-color);
+            padding-left: 20px;
+            margin-top: 30px;
+        }
     </style>
 </head>
 <body>
@@ -433,6 +439,26 @@
                                             </li>
                                         </ul>
                                     </div>
+                                    
+                                    <!-- Login o'zgartirish bo'limi -->
+                                    <div class="login-change-section">
+                                        <h6 class="fw-bold text-info mb-3">
+                                            <i class="fas fa-user-edit me-2"></i>
+                                            Login o'zgartirish
+                                        </h6>
+                                        <div class="mb-3">
+                                            <label class="form-label fw-bold">Yangi login</label>
+                                            <input type="text" class="form-control" name="new_username" id="newUsername" placeholder="Yangi login kiriting">
+                                        </div>
+                                        <div class="mb-3">
+                                            <label class="form-label fw-bold">Login o'zgartirish uchun parol</label>
+                                            <input type="password" class="form-control" name="username_change_password" placeholder="Parolingizni kiriting">
+                                        </div>
+                                        <button type="button" class="btn btn-info" onclick="updateUsername()">
+                                            <i class="fas fa-user-edit me-2"></i>
+                                            Loginni yangilash
+                                        </button>
+                                    </div>
                                 </div>
                             </div>
                         </form>
@@ -513,6 +539,7 @@
                                         <th>Telefon</th>
                                         <th>Oxirgi kirish</th>
                                         <th>Holat</th>
+                                        <th>Amallar</th>
                                     </tr>
                                 </thead>
                                 <tbody>
@@ -574,6 +601,13 @@
                                                 <i class="fas fa-pause-circle me-1"></i> Nofaol
                                                 {% endif %}
                                             </span>
+                                        </td>
+                                        <td>
+                                            {% if login != username %}
+                                            <button class="btn btn-sm btn-outline-danger" onclick="deleteAdmin('{{ login }}')">
+                                                <i class="fas fa-trash-alt"></i>
+                                            </button>
+                                            {% endif %}
                                         </td>
                                     </tr>
                                     {% endfor %}
@@ -853,7 +887,11 @@
                     headers: {
                         'Content-Type': 'application/json',
                     },
-                    body: JSON.stringify(data)
+                    body: JSON.stringify({
+                        current_password: data.current_password,
+                        new_password: data.new_password,
+                        confirm_password: data.confirm_password
+                    })
                 });
                 
                 const result = await response.json();
@@ -863,6 +901,50 @@
                     form.reset();
                     document.getElementById('passwordStrength').className = 'password-strength';
                     document.getElementById('passwordMatch').style.display = 'none';
+                } else {
+                    showNotification(result.message, 'danger');
+                }
+            } catch (error) {
+                showNotification('Xatolik yuz berdi', 'danger');
+            }
+        }
+
+        // Update username function
+        async function updateUsername() {
+            const newUsername = document.getElementById('newUsername').value;
+            const password = document.querySelector('input[name="username_change_password"]').value;
+            
+            if (!newUsername || !password) {
+                showNotification('Yangi login va parol kiritilishi shart', 'warning');
+                return;
+            }
+            
+            if (newUsername.length < 3) {
+                showNotification('Login kamida 3 belgidan iborat bo\'lishi kerak', 'warning');
+                return;
+            }
+            
+            try {
+                const response = await fetch('/admin/update_username', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        new_username: newUsername,
+                        password: password
+                    })
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    showNotification(result.message, 'success');
+                    document.getElementById('newUsername').value = '';
+                    document.querySelector('input[name="username_change_password"]').value = '';
+                    setTimeout(() => {
+                        window.location.reload();
+                    }, 2000);
                 } else {
                     showNotification(result.message, 'danger');
                 }
@@ -916,6 +998,34 @@
                     showNotification(result.message, 'success');
                     bootstrap.Modal.getInstance(document.getElementById('addAdminModal')).hide();
                     form.reset();
+                    setTimeout(() => location.reload(), 1000);
+                } else {
+                    showNotification(result.message, 'danger');
+                }
+            } catch (error) {
+                showNotification('Xatolik yuz berdi', 'danger');
+            }
+        }
+
+        // Delete admin function
+        async function deleteAdmin(login) {
+            if (!confirm(`"${login}" adminini o'chirishni tasdiqlaysizmi?`)) {
+                return;
+            }
+            
+            try {
+                const response = await fetch('/admin/delete_admin', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({ login: login })
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    showNotification(result.message, 'success');
                     setTimeout(() => location.reload(), 1000);
                 } else {
                     showNotification(result.message, 'danger');
