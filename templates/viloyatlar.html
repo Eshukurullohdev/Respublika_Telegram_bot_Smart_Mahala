@@ -690,7 +690,7 @@
                                             <th>Viloyat / Shahar</th>
                                             <th width="120">Turi</th>
                                             <th width="120">Tumanlar</th>
-                                            <th width="120">MFYlar</th>
+                                            
                                             <th width="120" class="text-center">Harakatlar</th>
                                         </tr>
                                     </thead>
@@ -720,7 +720,7 @@
                                                     <div>
                                                         <strong class="d-block">{{ viloyat_nomi }}</strong>
                                                         <small class="text-muted">
-                                                            {{ viloyat.tumanlar|length }} ta tuman, {{ total_staff }} ta xodim
+                                                            {{ viloyat.tumanlar|length }} ta tuman
                                                         </small>
                                                     </div>
                                                 </div>
@@ -741,16 +741,7 @@
                                                     </div>
                                                 </div>
                                             </td>
-                                            <td>
-                                                <div class="text-center">
-                                                    <span class="fw-bold text-success fs-5">{{ total_mfylar }}</span>
-                                                    <div class="progress progress-thin mt-1">
-                                                        <div class="progress-bar bg-success" 
-                                                             style="width: {{ (total_mfylar / stats.total_neighborhoods * 100)|round(1) if stats.total_neighborhoods > 0 else 0 }}%">
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </td>
+                                        
                                             <td>
                                                 <div class="action-buttons">
                                                     <button class="btn btn-sm btn-outline-primary" 
@@ -928,20 +919,12 @@
                         <input type="hidden" id="addXodimMfy" name="mahalla_nomi">
                         <div class="mb-3">
                             <label for="xodimIsm" class="form-label fw-semibold">Xodim ismi</label>
-                            <input type="text" class="form-control" id="xodimIsm" name="ism" required>
+                            <input type="text" class="form-control" id="xodimIsm" name="ism" required placeholder="Masalan: Ali Valiyev">
                         </div>
                         <div class="mb-3">
                             <label for="xodimLavozim" class="form-label fw-semibold">Lavozim</label>
-                            <select class="form-select" id="xodimLavozim" name="lavozim" required>
-                                <option value="">Tanlang...</option>
-                                <option value="hokim">Hokim</option>
-                                <option value="2-sektor_rahbari">2-sektor rahbari</option>
-                                <option value="mfy_raisi">MFY raisi</option>
-                                <option value="iib_inspektori">IIB inspektori</option>
-                                <option value="hokim_yordamchisi">Hokim yordamchisi</option>
-                                <option value="yoshlar_yetakchisi">Yoshlar yetakchisi</option>
-                                <option value="boshqa">Boshqa lavozim</option>
-                            </select>
+                            <input type="text" class="form-control" id="xodimLavozim" name="lavozim" required placeholder="Masalan: Hokim, MFY raisi, IIB inspektori">
+                            <div class="form-text">Istalgan lavozim nomini kiriting</div>
                         </div>
                         <div class="mb-3">
                             <label for="xodimTelefon" class="form-label fw-semibold">Telefon raqam</label>
@@ -984,16 +967,7 @@
                         </div>
                         <div class="mb-3">
                             <label for="editXodimLavozim" class="form-label fw-semibold">Lavozim</label>
-                            <select class="form-select" id="editXodimLavozim" name="lavozim" required>
-                                <option value="">Tanlang...</option>
-                                <option value="hokim">Hokim</option>
-                                <option value="2-sektor_rahbari">2-sektor rahbari</option>
-                                <option value="mfy_raisi">MFY raisi</option>
-                                <option value="iib_inspektori">IIB inspektori</option>
-                                <option value="hokim_yordamchisi">Hokim yordamchisi</option>
-                                <option value="yoshlar_yetakchisi">Yoshlar yetakchisi</option>
-                                <option value="boshqa">Boshqa lavozim</option>
-                            </select>
+                            <input type="text" class="form-control" id="editXodimLavozim" name="lavozim" required>
                         </div>
                         <div class="mb-3">
                             <label for="editXodimTelefon" class="form-label fw-semibold">Telefon raqam</label>
@@ -1078,9 +1052,6 @@
                         });
                     });
                 }
-
-                // Ma'lumotlarni yangilash
-                updateRegionsTable();
 
             } catch (error) {
                 console.error('DOM ready error:', error);
@@ -1851,46 +1822,6 @@
             return total;
         }
 
-        // Jadval ma'lumotlarini yangilash
-        function updateRegionsTable() {
-            const rows = document.querySelectorAll('#regionsTable tbody tr');
-            rows.forEach(row => {
-                const viloyatNomi = row.querySelector('strong').textContent;
-                const region = regionsData[viloyatNomi];
-                
-                if (region) {
-                    // MFYlar sonini to'g'ri hisoblash
-                    let totalMfylar = 0;
-                    let totalStaff = 0;
-                    
-                    Object.values(region.tumanlar || {}).forEach(tuman => {
-                        totalMfylar += Object.keys(tuman.mfylar || {}).length;
-                        Object.values(tuman.mfylar || {}).forEach(mfy => {
-                            if (mfy.xodimlar) {
-                                Object.values(mfy.xodimlar).forEach(xodim => {
-                                    if (xodim.ism && xodim.ism.trim() !== '') {
-                                        totalStaff++;
-                                    }
-                                });
-                            }
-                        });
-                    });
-                    
-                    // MFYlar sonini yangilash
-                    const mfyCell = row.querySelector('td:nth-child(5) .fw-bold');
-                    if (mfyCell) {
-                        mfyCell.textContent = totalMfylar;
-                    }
-                    
-                    // Xodimlar sonini yangilash
-                    const staffInfo = row.querySelector('small.text-muted');
-                    if (staffInfo) {
-                        staffInfo.textContent = `${region.tumanlar ? Object.keys(region.tumanlar).length : 0} ta tuman, ${totalStaff} ta xodim`;
-                    }
-                }
-            });
-        }
-
         // Search funksiyalari
         function setupDistrictSearch() {
             const searchInput = document.getElementById('districtSearchInput');
@@ -2097,14 +2028,7 @@
                     const district = region.tumanlar[data.tuman_nomi];
                     if (!district.mfylar) district.mfylar = {};
                     district.mfylar[data.mahalla_nomi] = {
-                        xodimlar: {
-                            "hokim": {"ism": "", "telefon": "", "email": "", "holat": "faol"},
-                            "2-sektor_rahbari": {"ism": "", "telefon": "", "email": "", "holat": "faol"},
-                            "mfy_raisi": {"ism": "", "telefon": "", "email": "", "holat": "faol"},
-                            "iib_inspektori": {"ism": "", "telefon": "", "email": "", "holat": "faol"},
-                            "hokim_yordamchisi": {"ism": "", "telefon": "", "email": "", "holat": "faol"},
-                            "yoshlar_yetakchisi": {"ism": "", "telefon": "", "email": "", "holat": "faol"}
-                        },
+                        xodimlar: {},
                         foydalanuvchilar_soni: "0",
                         yaratilgan_vaqt: new Date().toISOString(),
                         holat: "faol"
@@ -2192,7 +2116,7 @@
             }
             
             if (!data.lavozim.trim()) {
-                showNotification('Lavozimni tanlang', 'warning');
+                showNotification('Lavozimni kiriting', 'warning');
                 return;
             }
             
@@ -2309,7 +2233,7 @@
             }
             
             if (!data.lavozim.trim()) {
-                showNotification('Lavozimni tanlang', 'warning');
+                showNotification('Lavozimni kiriting', 'warning');
                 return;
             }
             
@@ -2558,7 +2482,6 @@
                 .then(response => response.json())
                 .then(newData => {
                     regionsData = newData;
-                    updateRegionsTable();
                     hideLoading();
                     showNotification('Ma\'lumotlar yangilandi', 'success');
                 })
