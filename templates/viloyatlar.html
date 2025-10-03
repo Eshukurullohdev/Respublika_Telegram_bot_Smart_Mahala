@@ -16,11 +16,19 @@
             --info-color: #17a2b8;
         }
         
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+        }
+        
         .sidebar {
             background: var(--primary-color);
             min-height: 100vh;
             color: white;
             box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 250px;
+            z-index: 100;
         }
         
         .sidebar .nav-link {
@@ -102,6 +110,8 @@
         .main-content {
             background-color: #f8f9fa;
             min-height: 100vh;
+            margin-left: 250px;
+            padding: 20px;
         }
         
         .card {
@@ -320,6 +330,19 @@
             font-size: 14px;
         }
 
+        .mfy-avatar {
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            background: var(--warning-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 12px;
+        }
+
         .staff-avatar {
             width: 32px;
             height: 32px;
@@ -359,6 +382,69 @@
             font-size: 1.2rem;
         }
 
+        .page-container {
+            min-height: calc(100vh - 100px);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .page-content {
+            flex: 1;
+            overflow-y: auto;
+        }
+
+        .navigation-history {
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .navigation-history .breadcrumb {
+            margin-bottom: 0;
+            background: transparent;
+            padding: 0;
+        }
+
+        .navigation-history .breadcrumb-item a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .navigation-history .breadcrumb-item.active {
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+
+        .staff-table-container {
+            max-height: 500px;
+            overflow-y: auto;
+            border-radius: 10px;
+            border: 1px solid #e9ecef;
+        }
+
+        /* Responsive dizayn */
+        @media (max-width: 992px) {
+            .sidebar {
+                width: 70px;
+                overflow: hidden;
+            }
+            
+            .sidebar .nav-link span {
+                display: none;
+            }
+            
+            .sidebar .text-center .text-light {
+                display: none;
+            }
+            
+            .main-content {
+                margin-left: 70px;
+            }
+        }
+
         @media (max-width: 768px) {
             .stats-grid {
                 grid-template-columns: 1fr;
@@ -375,6 +461,25 @@
             
             .details-grid {
                 grid-template-columns: 1fr;
+            }
+
+            .page-content {
+                max-height: none;
+            }
+
+            .staff-table-container {
+                max-height: 400px;
+            }
+            
+            .sidebar {
+                width: 100%;
+                height: auto;
+                min-height: auto;
+                position: relative;
+            }
+            
+            .main-content {
+                margin-left: 0;
             }
         }
     </style>
@@ -399,43 +504,43 @@
                         <li class="nav-item">
                             <a href="/admin" class="nav-link">
                                 <i class="fas fa-tachometer-alt me-3"></i>
-                                {{ texts.dashboard }}
+                                <span>{{ texts.dashboard }}</span>
                             </a>
                         </li>
                         <li class="nav-item">
                             <a href="/admin/viloyatlar" class="nav-link active">
                                 <i class="fas fa-map-marker-alt me-3"></i>
-                                {{ texts.regions }}
+                                <span>{{ texts.regions }}</span>
                             </a>
                         </li>
                         <li class="nav-item">
                             <a href="/admin/tumanlar" class="nav-link">
                                 <i class="fas fa-map me-3"></i>
-                                {{ texts.districts }}
+                                <span>{{ texts.districts }}</span>
                             </a>
                         </li>
                         <li class="nav-item">
                             <a href="/admin/mfylar" class="nav-link">
                                 <i class="fas fa-home me-3"></i>
-                                {{ texts.neighborhoods }}
+                                <span>{{ texts.neighborhoods }}</span>
                             </a>
                         </li>
                         <li class="nav-item">
                             <a href="/admin/lavozimlar" class="nav-link">
                                 <i class="fas fa-users me-3"></i>
-                                {{ texts.positions }}
+                                <span>{{ texts.positions }}</span>
                             </a>
                         </li>
                         <li class="nav-item">
                             <a href="/admin/xodimlar" class="nav-link">
                                 <i class="fas fa-user-tie me-3"></i>
-                                {{ texts.staff_list }}
+                                <span>{{ texts.staff_list }}</span>
                             </a>
                         </li>
                         <li class="nav-item">
                             <a href="/admin/sozlamalar" class="nav-link">
                                 <i class="fas fa-cogs me-3"></i>
-                                {{ texts.settings }}
+                                <span>{{ texts.settings }}</span>
                             </a>
                         </li>
                     </ul>
@@ -481,9 +586,18 @@
             </div>
 
             <!-- Main Content -->
-            <div class="col-md-9 col-lg-10 ms-sm-auto px-4 py-4 main-content">
+            <div class="col-md-9 col-lg-10 ms-sm-auto main-content">
+                <!-- Navigation History -->
+                <div id="navigationHistory" class="navigation-history" style="display: none;">
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb" id="breadcrumbList">
+                            <!-- Breadcrumblar JavaScript orqali to'ldiriladi -->
+                        </ol>
+                    </nav>
+                </div>
+
                 <!-- Viloyatlar ro'yxati sahifasi -->
-                <div id="regionsPage">
+                <div id="regionsPage" class="page-container">
                     <!-- Header -->
                     <div class="d-flex justify-content-between align-items-center mb-4 fade-in">
                         <div>
@@ -582,10 +696,18 @@
                                     </thead>
                                     <tbody>
                                         {% for viloyat_nomi, viloyat in data.items() %}
-                                        {% set total_mfylar = namespace(value=0) %}
+                                        {% set total_mfylar = 0 %}
+                                        {% set total_staff = 0 %}
                                         
                                         {% for tuman in viloyat.tumanlar.values() %}
-                                            {% set total_mfylar.value = total_mfylar.value + tuman.mfylar|length %}
+                                            {% set total_mfylar = total_mfylar + (tuman.mfylar|length) %}
+                                            {% for mfy in tuman.mfylar.values() %}
+                                                {% for xodim in mfy.xodimlar.values() %}
+                                                    {% if xodim.ism and xodim.ism.strip() %}
+                                                        {% set total_staff = total_staff + 1 %}
+                                                    {% endif %}
+                                                {% endfor %}
+                                            {% endfor %}
                                         {% endfor %}
                                         
                                         <tr>
@@ -598,7 +720,7 @@
                                                     <div>
                                                         <strong class="d-block">{{ viloyat_nomi }}</strong>
                                                         <small class="text-muted">
-                                                            {{ viloyat.tumanlar|length }} ta tuman
+                                                            {{ viloyat.tumanlar|length }} ta tuman, {{ total_staff }} ta xodim
                                                         </small>
                                                     </div>
                                                 </div>
@@ -621,10 +743,10 @@
                                             </td>
                                             <td>
                                                 <div class="text-center">
-                                                    <span class="fw-bold text-success fs-5">{{ total_mfylar.value }}</span>
+                                                    <span class="fw-bold text-success fs-5">{{ total_mfylar }}</span>
                                                     <div class="progress progress-thin mt-1">
                                                         <div class="progress-bar bg-success" 
-                                                             style="width: {{ (total_mfylar.value / stats.total_neighborhoods * 100)|round(1) if stats.total_neighborhoods > 0 else 0 }}%">
+                                                             style="width: {{ (total_mfylar / stats.total_neighborhoods * 100)|round(1) if stats.total_neighborhoods > 0 else 0 }}%">
                                                         </div>
                                                     </div>
                                                 </div>
@@ -676,10 +798,13 @@
                 </div>
 
                 <!-- Viloyat tafsilotlari sahifasi -->
-                <div id="regionDetailsPage" style="display: none;"></div>
+                <div id="regionDetailsPage" class="page-container" style="display: none;"></div>
 
                 <!-- Tuman tafsilotlari sahifasi -->
-                <div id="districtDetailsPage" style="display: none;"></div>
+                <div id="districtDetailsPage" class="page-container" style="display: none;"></div>
+
+                <!-- MFY tafsilotlari sahifasi -->
+                <div id="mfyDetailsPage" class="page-container" style="display: none;"></div>
             </div>
         </div>
     </div>
@@ -715,41 +840,6 @@
                 <div class="modal-footer">
                     <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Bekor qilish</button>
                     <button type="button" class="btn btn-primary" onclick="addViloyat()">Qo'shish</button>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Viloyat tahrirlash modal -->
-    <div class="modal fade" id="editRegionModal" tabindex="-1" aria-labelledby="editRegionModalLabel" aria-hidden="true">
-        <div class="modal-dialog modal-dialog-centered">
-            <div class="modal-content">
-                <div class="modal-header">
-                    <h5 class="modal-title fw-bold" id="editRegionModalLabel">
-                        <i class="fas fa-edit me-2"></i>
-                        Viloyatni tahrirlash
-                    </h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                </div>
-                <div class="modal-body">
-                    <form id="editRegionForm">
-                        <input type="hidden" id="editOldViloyatNomi" name="old_viloyat_nomi">
-                        <div class="mb-3">
-                            <label for="editViloyatNomi" class="form-label fw-semibold">Viloyat nomi</label>
-                            <input type="text" class="form-control" id="editViloyatNomi" name="viloyat_nomi" required>
-                        </div>
-                        <div class="mb-3">
-                            <label for="editViloyatTuri" class="form-label fw-semibold">Viloyat turi</label>
-                            <select class="form-select" id="editViloyatTuri" name="viloyat_turi" required>
-                                <option value="viloyat">Viloyat</option>
-                                <option value="shahar">Shahar</option>
-                            </select>
-                        </div>
-                    </form>
-                </div>
-                <div class="modal-footer">
-                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Bekor qilish</button>
-                    <button type="button" class="btn btn-primary" onclick="updateViloyat()">Saqlash</button>
                 </div>
             </div>
         </div>
@@ -791,37 +881,30 @@
         </div>
     </div>
 
-    <!-- Tuman tahrirlash modal -->
-    <div class="modal fade" id="editTumanModal" tabindex="-1" aria-labelledby="editTumanModalLabel" aria-hidden="true">
+    <!-- MFY qo'shish modal -->
+    <div class="modal fade" id="addMfyModal" tabindex="-1" aria-labelledby="addMfyModalLabel" aria-hidden="true">
         <div class="modal-dialog modal-dialog-centered">
             <div class="modal-content">
                 <div class="modal-header">
-                    <h5 class="modal-title fw-bold" id="editTumanModalLabel">
-                        <i class="fas fa-edit me-2"></i>
-                        Tuman tahrirlash
+                    <h5 class="modal-title fw-bold" id="addMfyModalLabel">
+                        <i class="fas fa-plus me-2"></i>
+                        Yangi MFY qo'shish
                     </h5>
                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
                 <div class="modal-body">
-                    <form id="editTumanForm">
-                        <input type="hidden" id="editTumanViloyat" name="viloyat_nomi">
-                        <input type="hidden" id="editTumanOldNomi" name="old_tuman_nomi">
+                    <form id="addMfyForm">
+                        <input type="hidden" id="addMfyViloyat" name="viloyat_nomi">
+                        <input type="hidden" id="addMfyTuman" name="tuman_nomi">
                         <div class="mb-3">
-                            <label for="editTumanNomi" class="form-label fw-semibold">Tuman nomi</label>
-                            <input type="text" class="form-control" id="editTumanNomi" name="tuman_nomi" required>
-                        </div>
-                        <div class="mb-3">
-                            <label for="editTumanTuri" class="form-label fw-semibold">Tuman turi</label>
-                            <select class="form-select" id="editTumanTuri" name="tuman_turi" required>
-                                <option value="tuman">Tuman</option>
-                                <option value="shahar">Shahar</option>
-                            </select>
+                            <label for="mfyNomi" class="form-label fw-semibold">MFY nomi</label>
+                            <input type="text" class="form-control" id="mfyNomi" name="mahalla_nomi" required>
                         </div>
                     </form>
                 </div>
                 <div class="modal-footer">
                     <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Bekor qilish</button>
-                    <button type="button" class="btn btn-primary" onclick="updateTuman()">Saqlash</button>
+                    <button type="button" class="btn btn-primary" onclick="addMfy()">Qo'shish</button>
                 </div>
             </div>
         </div>
@@ -842,23 +925,31 @@
                     <form id="addXodimForm">
                         <input type="hidden" id="addXodimViloyat" name="viloyat_nomi">
                         <input type="hidden" id="addXodimTuman" name="tuman_nomi">
+                        <input type="hidden" id="addXodimMfy" name="mahalla_nomi">
                         <div class="mb-3">
                             <label for="xodimIsm" class="form-label fw-semibold">Xodim ismi</label>
                             <input type="text" class="form-control" id="xodimIsm" name="ism" required>
                         </div>
                         <div class="mb-3">
                             <label for="xodimLavozim" class="form-label fw-semibold">Lavozim</label>
-                            <input type="text" class="form-control" id="xodimLavozim" name="lavozim" required>
+                            <select class="form-select" id="xodimLavozim" name="lavozim" required>
+                                <option value="">Tanlang...</option>
+                                <option value="hokim">Hokim</option>
+                                <option value="2-sektor_rahbari">2-sektor rahbari</option>
+                                <option value="mfy_raisi">MFY raisi</option>
+                                <option value="iib_inspektori">IIB inspektori</option>
+                                <option value="hokim_yordamchisi">Hokim yordamchisi</option>
+                                <option value="yoshlar_yetakchisi">Yoshlar yetakchisi</option>
+                                <option value="boshqa">Boshqa lavozim</option>
+                            </select>
                         </div>
                         <div class="mb-3">
                             <label for="xodimTelefon" class="form-label fw-semibold">Telefon raqam</label>
-                            <input type="text" class="form-control" id="xodimTelefon" name="telefon">
+                            <input type="text" class="form-control" id="xodimTelefon" name="telefon" placeholder="+998-90-123-45-67">
                         </div>
                         <div class="mb-3">
-                            <label for="xodimMfySelect" class="form-label fw-semibold">MFY</label>
-                            <select class="form-select" id="xodimMfySelect" name="mahalla_nomi" required>
-                                <option value="">Tanlang...</option>
-                            </select>
+                            <label for="xodimEmail" class="form-label fw-semibold">Email</label>
+                            <input type="email" class="form-control" id="xodimEmail" name="email" placeholder="example@mail.uz">
                         </div>
                     </form>
                 </div>
@@ -885,7 +976,7 @@
                     <form id="editXodimForm">
                         <input type="hidden" id="editXodimViloyat" name="viloyat_nomi">
                         <input type="hidden" id="editXodimTuman" name="tuman_nomi">
-                        <input type="hidden" id="editXodimOldLavozim" name="old_lavozim">
+                        <input type="hidden" id="editXodimOldLavozim" name="lavozim_old">
                         <input type="hidden" id="editXodimOldMahalla" name="old_mahalla_nomi">
                         <div class="mb-3">
                             <label for="editXodimIsm" class="form-label fw-semibold">Xodim ismi</label>
@@ -893,11 +984,24 @@
                         </div>
                         <div class="mb-3">
                             <label for="editXodimLavozim" class="form-label fw-semibold">Lavozim</label>
-                            <input type="text" class="form-control" id="editXodimLavozim" name="lavozim" required>
+                            <select class="form-select" id="editXodimLavozim" name="lavozim" required>
+                                <option value="">Tanlang...</option>
+                                <option value="hokim">Hokim</option>
+                                <option value="2-sektor_rahbari">2-sektor rahbari</option>
+                                <option value="mfy_raisi">MFY raisi</option>
+                                <option value="iib_inspektori">IIB inspektori</option>
+                                <option value="hokim_yordamchisi">Hokim yordamchisi</option>
+                                <option value="yoshlar_yetakchisi">Yoshlar yetakchisi</option>
+                                <option value="boshqa">Boshqa lavozim</option>
+                            </select>
                         </div>
                         <div class="mb-3">
                             <label for="editXodimTelefon" class="form-label fw-semibold">Telefon raqam</label>
                             <input type="text" class="form-control" id="editXodimTelefon" name="telefon">
+                        </div>
+                        <div class="mb-3">
+                            <label for="editXodimEmail" class="form-label fw-semibold">Email</label>
+                            <input type="email" class="form-control" id="editXodimEmail" name="email">
                         </div>
                         <div class="mb-3">
                             <label for="editXodimHolat" class="form-label fw-semibold">Holat</label>
@@ -927,8 +1031,104 @@
         // Global o'zgaruvchilar
         let currentRegion = '';
         let currentDistrict = '';
-        let regionsData = {{ data|tojson|safe }};
+        let currentMfy = '';
+        let regionsData = {};
         let currentEditingXodim = null;
+        let navigationHistory = [];
+
+        // DOM ready funksiyasi
+        document.addEventListener('DOMContentLoaded', function() {
+            try {
+                // Ma'lumotlarni yuklash
+                regionsData = JSON.parse('{{ data|tojson|safe }}');
+                
+                // Navigation history ni boshlash
+                navigationHistory = [{
+                    type: 'regions',
+                    title: 'Viloyatlar',
+                    action: showRegionsList
+                }];
+                updateBreadcrumb();
+                
+                // Animation delays
+                const elements = document.querySelectorAll('.fade-in');
+                elements.forEach((element, index) => {
+                    element.style.animationDelay = `${index * 0.1}s`;
+                });
+
+                // Tooltip initialization
+                const tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+                tooltipTriggerList.forEach(function (tooltipTriggerEl) {
+                    new bootstrap.Tooltip(tooltipTriggerEl);
+                });
+
+                // Modal cleanup setup
+                setupModalCleanup();
+
+                // Search functionality for regions
+                const searchInput = document.getElementById('searchInput');
+                if (searchInput) {
+                    searchInput.addEventListener('input', function(e) {
+                        const searchTerm = e.target.value.toLowerCase();
+                        const rows = document.querySelectorAll('#regionsTable tbody tr');
+                        
+                        rows.forEach(row => {
+                            const text = row.textContent.toLowerCase();
+                            row.style.display = text.includes(searchTerm) ? '' : 'none';
+                        });
+                    });
+                }
+
+                // Ma'lumotlarni yangilash
+                updateRegionsTable();
+
+            } catch (error) {
+                console.error('DOM ready error:', error);
+            }
+        });
+
+        // Navigation history funksiyalari
+        function updateBreadcrumb() {
+            const breadcrumbList = document.getElementById('breadcrumbList');
+            const navigationHistoryEl = document.getElementById('navigationHistory');
+            
+            if (navigationHistory.length > 1) {
+                navigationHistoryEl.style.display = 'block';
+                breadcrumbList.innerHTML = '';
+                
+                navigationHistory.forEach((item, index) => {
+                    const li = document.createElement('li');
+                    li.className = index === navigationHistory.length - 1 ? 'breadcrumb-item active' : 'breadcrumb-item';
+                    
+                    if (index === navigationHistory.length - 1) {
+                        li.textContent = item.title;
+                        li.setAttribute('aria-current', 'page');
+                    } else {
+                        const a = document.createElement('a');
+                        a.href = '#';
+                        a.textContent = item.title;
+                        a.onclick = function(e) {
+                            e.preventDefault();
+                            // Navigate to this level
+                            navigationHistory = navigationHistory.slice(0, index + 1);
+                            item.action();
+                        };
+                        li.appendChild(a);
+                    }
+                    
+                    breadcrumbList.appendChild(li);
+                });
+            } else {
+                navigationHistoryEl.style.display = 'none';
+            }
+        }
+
+        function addToNavigationHistory(type, title, action) {
+            // Remove any existing items of the same type
+            navigationHistory = navigationHistory.filter(item => item.type !== type);
+            navigationHistory.push({ type, title, action });
+            updateBreadcrumb();
+        }
 
         // Loading overlay funksiyasi
         function showLoading(message = 'Yuklanmoqda...') {
@@ -1007,9 +1207,9 @@
             }
         }
 
-        // Modal yopilganda formlarni tozalash
+        // Modal cleanup setup
         function setupModalCleanup() {
-            const modals = ['addRegionModal', 'editRegionModal', 'addTumanModal', 'editTumanModal', 'addXodimModal', 'editXodimModal'];
+            const modals = ['addRegionModal', 'addTumanModal', 'addMfyModal', 'addXodimModal', 'editXodimModal'];
             modals.forEach(modalId => {
                 const modal = document.getElementById(modalId);
                 if (modal) {
@@ -1026,128 +1226,169 @@
             });
         }
 
-        // Sahifa navigatsiyasi
+        // ========== SAHIFA NAVIGATSIYASI ==========
+
         function showRegionsList() {
             document.getElementById('regionsPage').style.display = 'block';
             document.getElementById('regionDetailsPage').style.display = 'none';
             document.getElementById('districtDetailsPage').style.display = 'none';
+            document.getElementById('mfyDetailsPage').style.display = 'none';
+            
             currentRegion = '';
             currentDistrict = '';
+            currentMfy = '';
+            
+            // Navigation history ni yangilash
+            navigationHistory = [{
+                type: 'regions',
+                title: 'Viloyatlar',
+                action: showRegionsList
+            }];
+            updateBreadcrumb();
         }
 
         function showRegionDetails(regionName) {
             showLoading('Viloyat ma\'lumotlari yuklanmoqda...');
             
             setTimeout(() => {
-                currentRegion = regionName;
-                const region = regionsData[regionName];
-                
-                if (!region) {
-                    showNotification('Viloyat ma\'lumotlari topilmadi', 'danger');
-                    hideLoading();
-                    return;
-                }
+                try {
+                    currentRegion = regionName;
+                    const region = regionsData[regionName];
+                    
+                    if (!region) {
+                        showNotification('Viloyat ma\'lumotlari topilmadi', 'danger');
+                        hideLoading();
+                        return;
+                    }
 
-                // Sahifa kontentini yaratish
-                const regionDetailsPage = document.getElementById('regionDetailsPage');
-                regionDetailsPage.innerHTML = `
-                    <div class="d-flex justify-content-between align-items-center mb-4 fade-in">
-                        <div class="d-flex align-items-center">
-                            <button class="btn back-button me-3" onclick="showRegionsList()">
-                                <i class="fas fa-arrow-left me-2"></i>
-                                Orqaga
-                            </button>
-                            <div>
-                                <h2 class="fw-bold text-dark mb-1">
-                                    <i class="fas fa-map-marker-alt me-2"></i>
-                                    ${regionName}
-                                </h2>
-                                <p class="text-muted mb-0">${region.type === 'shahar' ? 'Shahar' : 'Viloyat'} ma'lumotlari</p>
-                            </div>
-                        </div>
-                        <div>
-                            <button class="btn btn-primary" onclick="addTumanToRegion()">
-                                <i class="fas fa-plus me-2"></i>
-                                Tuman qo'shish
-                            </button>
-                        </div>
-                    </div>
+                    // MFYlar sonini to'g'ri hisoblash
+                    let totalMfylar = 0;
+                    let totalStaff = 0;
+                    
+                    Object.values(region.tumanlar || {}).forEach(tuman => {
+                        totalMfylar += Object.keys(tuman.mfylar || {}).length;
+                        Object.values(tuman.mfylar || {}).forEach(mfy => {
+                            if (mfy.xodimlar) {
+                                Object.values(mfy.xodimlar).forEach(xodim => {
+                                    if (xodim.ism && xodim.ism.trim() !== '') {
+                                        totalStaff++;
+                                    }
+                                });
+                            }
+                        });
+                    });
 
-                    <!-- Region Details Card -->
-                    <div class="region-details fade-in">
-                        <div class="d-flex justify-content-between align-items-start">
-                            <div>
-                                <h3 class="fw-bold mb-2">${regionName}</h3>
-                                <p class="mb-0 opacity-90">${region.type === 'shahar' ? 'Shahar' : 'Viloyat'}</p>
-                            </div>
-                            <div class="region-avatar" style="width: 70px; height: 70px; font-size: 24px;">
-                                ${regionName[0].toUpperCase()}
-                            </div>
-                        </div>
-                        
-                        <div class="details-grid">
-                            <div class="detail-item">
-                                <div class="detail-value" id="districtsCount">${Object.keys(region.tumanlar).length}</div>
-                                <div class="detail-label">Tumanlar</div>
-                            </div>
-                            <div class="detail-item">
-                                <div class="detail-value" id="neighborhoodsCount">${calculateTotalMfylar(region)}</div>
-                                <div class="detail-label">MFYlar</div>
-                            </div>
-                            <div class="detail-item">
-                                <div class="detail-value" id="staffCount">${calculateTotalStaff(region)}</div>
-                                <div class="detail-label">Xodimlar</div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Tumanlar Table -->
-                    <div class="card fade-in">
-                        <div class="card-header bg-white d-flex justify-content-between align-items-center">
-                            <h5 class="card-title mb-0 fw-bold">
-                                <i class="fas fa-city me-2"></i>
-                                Tumanlar ro'yxati
-                            </h5>
-                            <div class="d-flex gap-2">
-                                <div class="input-group search-box">
-                                    <input type="text" class="form-control" placeholder="Tuman nomi bo'yicha qidirish..." id="districtSearchInput">
-                                    <button class="btn btn-outline-secondary" type="button">
-                                        <i class="fas fa-search"></i>
+                    // Sahifa kontentini yaratish
+                    const regionDetailsPage = document.getElementById('regionDetailsPage');
+                    regionDetailsPage.innerHTML = `
+                        <div class="page-content">
+                            <div class="d-flex justify-content-between align-items-center mb-4 fade-in">
+                                <div class="d-flex align-items-center">
+                                    <button class="btn back-button me-3" onclick="showRegionsList()">
+                                        <i class="fas fa-arrow-left me-2"></i>
+                                        Orqaga
+                                    </button>
+                                    <div>
+                                        <h2 class="fw-bold text-dark mb-1">
+                                            <i class="fas fa-map-marker-alt me-2"></i>
+                                            ${regionName}
+                                        </h2>
+                                        <p class="text-muted mb-0">${region.type === 'shahar' ? 'Shahar' : 'Viloyat'} ma'lumotlari</p>
+                                    </div>
+                                </div>
+                                <div>
+                                    <button class="btn btn-primary" onclick="addTumanToRegion()">
+                                        <i class="fas fa-plus me-2"></i>
+                                        Tuman qo'shish
                                     </button>
                                 </div>
                             </div>
-                        </div>
-                        <div class="card-body">
-                            <div class="table-responsive">
-                                <table class="table table-hover" id="districtsTable">
-                                    <thead>
-                                        <tr>
-                                            <th width="50">#</th>
-                                            <th>Tuman nomi</th>
-                                            <th width="120">Turi</th>
-                                            <th width="120">MFYlar soni</th>
-                                            <th width="120">Xodimlar</th>
-                                            <th width="150" class="text-center">Harakatlar</th>
-                                        </tr>
-                                    </thead>
-                                    <tbody id="districtsTableBody">
-                                        ${generateDistrictsTable(region, regionName)}
-                                    </tbody>
-                                </table>
+
+                            <!-- Region Details Card -->
+                            <div class="region-details fade-in">
+                                <div class="d-flex justify-content-between align-items-start">
+                                    <div>
+                                        <h3 class="fw-bold mb-2">${regionName}</h3>
+                                        <p class="mb-0 opacity-90">${region.type === 'shahar' ? 'Shahar' : 'Viloyat'}</p>
+                                    </div>
+                                    <div class="region-avatar" style="width: 70px; height: 70px; font-size: 24px;">
+                                        ${regionName[0].toUpperCase()}
+                                    </div>
+                                </div>
+                                
+                                <div class="details-grid">
+                                    <div class="detail-item">
+                                        <div class="detail-value">${Object.keys(region.tumanlar || {}).length}</div>
+                                        <div class="detail-label">Tumanlar</div>
+                                    </div>
+                                    <div class="detail-item">
+                                        <div class="detail-value">${totalMfylar}</div>
+                                        <div class="detail-label">MFYlar</div>
+                                    </div>
+                                    <div class="detail-item">
+                                        <div class="detail-value">${totalStaff}</div>
+                                        <div class="detail-label">Xodimlar</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Tumanlar Table -->
+                            <div class="card fade-in">
+                                <div class="card-header bg-white d-flex justify-content-between align-items-center">
+                                    <h5 class="card-title mb-0 fw-bold">
+                                        <i class="fas fa-city me-2"></i>
+                                        Tumanlar ro'yxati
+                                    </h5>
+                                    <div class="d-flex gap-2">
+                                        <div class="input-group search-box">
+                                            <input type="text" class="form-control" placeholder="Tuman nomi bo'yicha qidirish..." id="districtSearchInput">
+                                            <button class="btn btn-outline-secondary" type="button">
+                                                <i class="fas fa-search"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <div class="table-responsive">
+                                        <table class="table table-hover" id="districtsTable">
+                                            <thead>
+                                                <tr>
+                                                    <th width="50">#</th>
+                                                    <th>Tuman nomi</th>
+                                                    <th width="120">Turi</th>
+                                                    <th width="120">MFYlar soni</th>
+                                                    <th width="120">Xodimlar</th>
+                                                    <th width="150" class="text-center">Harakatlar</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                ${generateDistrictsTable(region, regionName)}
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
                             </div>
                         </div>
-                    </div>
-                `;
+                    `;
 
-                // Sahifalarni ko'rsatish
-                document.getElementById('regionsPage').style.display = 'none';
-                document.getElementById('regionDetailsPage').style.display = 'block';
-                document.getElementById('districtDetailsPage').style.display = 'none';
-                
-                // Search funksiyasini qayta ishga tushirish
-                setupDistrictSearch();
-                
-                hideLoading();
+                    // Sahifalarni ko'rsatish
+                    document.getElementById('regionsPage').style.display = 'none';
+                    document.getElementById('regionDetailsPage').style.display = 'block';
+                    document.getElementById('districtDetailsPage').style.display = 'none';
+                    document.getElementById('mfyDetailsPage').style.display = 'none';
+                    
+                    // Navigation history ni yangilash
+                    addToNavigationHistory('region', regionName, () => showRegionDetails(regionName));
+                    
+                    // Search funksiyasini qayta ishga tushirish
+                    setupDistrictSearch();
+                    
+                } catch (error) {
+                    console.error('Region details error:', error);
+                    showNotification('Viloyat ma\'lumotlarini yuklashda xatolik', 'danger');
+                } finally {
+                    hideLoading();
+                }
             }, 500);
         }
 
@@ -1155,163 +1396,278 @@
             showLoading('Tuman ma\'lumotlari yuklanmoqda...');
             
             setTimeout(() => {
-                currentRegion = regionName;
-                currentDistrict = districtName;
-                const region = regionsData[regionName];
-                const district = region.tumanlar[districtName];
-                
-                if (!district) {
-                    showNotification('Tuman ma\'lumotlari topilmadi', 'danger');
-                    hideLoading();
-                    return;
-                }
+                try {
+                    currentRegion = regionName;
+                    currentDistrict = districtName;
+                    const region = regionsData[regionName];
+                    const district = region.tumanlar[districtName];
+                    
+                    if (!district) {
+                        showNotification('Tuman ma\'lumotlari topilmadi', 'danger');
+                        hideLoading();
+                        return;
+                    }
 
-                // Sahifa kontentini yaratish
-                const districtDetailsPage = document.getElementById('districtDetailsPage');
-                districtDetailsPage.innerHTML = `
-                    <div class="d-flex justify-content-between align-items-center mb-4 fade-in">
-                        <div class="d-flex align-items-center">
-                            <button class="btn back-button me-3" onclick="showRegionDetails('${regionName}')">
-                                <i class="fas fa-arrow-left me-2"></i>
-                                Orqaga
-                            </button>
-                            <div>
-                                <h2 class="fw-bold text-dark mb-1">
-                                    <i class="fas fa-city me-2"></i>
-                                    ${districtName}
-                                </h2>
-                                <p class="text-muted mb-0">${district.type === 'shahar' ? 'Shahar' : 'Tuman'} ma'lumotlari</p>
-                            </div>
-                        </div>
-                        <div>
-                            <button class="btn btn-primary" onclick="addXodimToDistrict()">
-                                <i class="fas fa-plus me-2"></i>
-                                Xodim qo'shish
-                            </button>
-                        </div>
-                    </div>
+                    // Xodimlar sonini to'g'ri hisoblash
+                    let districtStaff = 0;
+                    Object.values(district.mfylar || {}).forEach(mfy => {
+                        if (mfy.xodimlar) {
+                            Object.values(mfy.xodimlar).forEach(xodim => {
+                                if (xodim.ism && xodim.ism.trim() !== '') {
+                                    districtStaff++;
+                                }
+                            });
+                        }
+                    });
 
-                    <!-- District Details Card -->
-                    <div class="region-details fade-in" style="background: linear-gradient(135deg, #27ae60, #229954);">
-                        <div class="d-flex justify-content-between align-items-start">
-                            <div>
-                                <h3 class="fw-bold mb-2">${districtName}</h3>
-                                <p class="mb-0 opacity-90">${district.type === 'shahar' ? 'Shahar' : 'Tuman'}</p>
-                                <small class="opacity-75">Viloyat: ${regionName}</small>
-                            </div>
-                            <div class="district-avatar" style="width: 70px; height: 70px; font-size: 24px;">
-                                ${districtName[0].toUpperCase()}
-                            </div>
-                        </div>
-                        
-                        <div class="details-grid">
-                            <div class="detail-item">
-                                <div class="detail-value" id="districtMfylarCount">${Object.keys(district.mfylar).length}</div>
-                                <div class="detail-label">MFYlar</div>
-                            </div>
-                            <div class="detail-item">
-                                <div class="detail-value" id="districtStaffCount">${calculateDistrictStaff(district)}</div>
-                                <div class="detail-label">Xodimlar</div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Xodimlar Table -->
-                    <div class="card fade-in">
-                        <div class="card-header bg-white d-flex justify-content-between align-items-center">
-                            <h5 class="card-title mb-0 fw-bold">
-                                <i class="fas fa-user-tie me-2"></i>
-                                Xodimlar ro'yxati
-                            </h5>
-                            <div class="d-flex gap-2">
-                                <div class="input-group search-box">
-                                    <input type="text" class="form-control" placeholder="Xodim ismi bo'yicha qidirish..." id="staffSearchInput">
-                                    <button class="btn btn-outline-secondary" type="button">
-                                        <i class="fas fa-search"></i>
+                    // Sahifa kontentini yaratish
+                    const districtDetailsPage = document.getElementById('districtDetailsPage');
+                    districtDetailsPage.innerHTML = `
+                        <div class="page-content">
+                            <div class="d-flex justify-content-between align-items-center mb-4 fade-in">
+                                <div class="d-flex align-items-center">
+                                    <button class="btn back-button me-3" onclick="showRegionDetails('${regionName}')">
+                                        <i class="fas fa-arrow-left me-2"></i>
+                                        Orqaga
+                                    </button>
+                                    <div>
+                                        <h2 class="fw-bold text-dark mb-1">
+                                            <i class="fas fa-city me-2"></i>
+                                            ${districtName}
+                                        </h2>
+                                        <p class="text-muted mb-0">${district.type === 'shahar' ? 'Shahar' : 'Tuman'} ma'lumotlari</p>
+                                    </div>
+                                </div>
+                                <div>
+                                    <button class="btn btn-primary" onclick="addMfyToDistrict()">
+                                        <i class="fas fa-plus me-2"></i>
+                                        MFY qo'shish
                                     </button>
                                 </div>
                             </div>
-                        </div>
-                        <div class="card-body">
-                            <div class="table-responsive">
-                                <table class="table table-hover" id="staffTable">
-                                    <thead>
-                                        <tr>
-                                            <th width="50">#</th>
-                                            <th>Xodim</th>
-                                            <th width="150">Lavozim</th>
-                                            <th width="150">MFY</th>
-                                            <th width="120">Telefon</th>
-                                            <th width="100">Holat</th>
-                                            <th width="120" class="text-center">Harakatlar</th>
-                                        </tr>
-                                    </thead>
-                                    <tbody id="staffTableBody">
-                                        ${generateStaffTable(district, regionName, districtName)}
-                                    </tbody>
-                                </table>
+
+                            <!-- District Details Card -->
+                            <div class="region-details fade-in" style="background: linear-gradient(135deg, #27ae60, #229954);">
+                                <div class="d-flex justify-content-between align-items-start">
+                                    <div>
+                                        <h3 class="fw-bold mb-2">${districtName}</h3>
+                                        <p class="mb-0 opacity-90">${district.type === 'shahar' ? 'Shahar' : 'Tuman'}</p>
+                                        <small class="opacity-75">Viloyat: ${regionName}</small>
+                                    </div>
+                                    <div class="district-avatar" style="width: 70px; height: 70px; font-size: 24px;">
+                                        ${districtName[0].toUpperCase()}
+                                    </div>
+                                </div>
+                                
+                                <div class="details-grid">
+                                    <div class="detail-item">
+                                        <div class="detail-value">${Object.keys(district.mfylar || {}).length}</div>
+                                        <div class="detail-label">MFYlar</div>
+                                    </div>
+                                    <div class="detail-item">
+                                        <div class="detail-value">${districtStaff}</div>
+                                        <div class="detail-label">Xodimlar</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- MFYlar Table -->
+                            <div class="card fade-in">
+                                <div class="card-header bg-white d-flex justify-content-between align-items-center">
+                                    <h5 class="card-title mb-0 fw-bold">
+                                        <i class="fas fa-home me-2"></i>
+                                        MFYlar ro'yxati
+                                    </h5>
+                                    <div class="d-flex gap-2">
+                                        <div class="input-group search-box">
+                                            <input type="text" class="form-control" placeholder="MFY nomi bo'yicha qidirish..." id="mfySearchInput">
+                                            <button class="btn btn-outline-secondary" type="button">
+                                                <i class="fas fa-search"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <div class="table-responsive">
+                                        <table class="table table-hover" id="mfyTable">
+                                            <thead>
+                                                <tr>
+                                                    <th width="50">#</th>
+                                                    <th>MFY nomi</th>
+                                                    <th width="120">Xodimlar soni</th>
+                                                    <th width="150" class="text-center">Harakatlar</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                ${generateMfyTable(district, regionName, districtName)}
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
                             </div>
                         </div>
-                    </div>
-                `;
+                    `;
 
-                // Sahifalarni ko'rsatish
-                document.getElementById('regionsPage').style.display = 'none';
-                document.getElementById('regionDetailsPage').style.display = 'none';
-                document.getElementById('districtDetailsPage').style.display = 'block';
-                
-                // Search funksiyasini qayta ishga tushirish
-                setupStaffSearch();
-                
-                hideLoading();
+                    // Sahifalarni ko'rsatish
+                    document.getElementById('regionsPage').style.display = 'none';
+                    document.getElementById('regionDetailsPage').style.display = 'none';
+                    document.getElementById('districtDetailsPage').style.display = 'block';
+                    document.getElementById('mfyDetailsPage').style.display = 'none';
+                    
+                    // Navigation history ni yangilash
+                    addToNavigationHistory('district', districtName, () => showDistrictDetails(regionName, districtName));
+                    
+                    // Search funksiyasini qayta ishga tushirish
+                    setupMfySearch();
+                    
+                } catch (error) {
+                    console.error('District details error:', error);
+                    showNotification('Tuman ma\'lumotlarini yuklashda xatolik', 'danger');
+                } finally {
+                    hideLoading();
+                }
             }, 500);
         }
 
-        // Yordamchi funksiyalar
-        function calculateTotalMfylar(region) {
-            let total = 0;
-            Object.values(region.tumanlar).forEach(tuman => {
-                total += Object.keys(tuman.mfylar).length;
-            });
-            return total;
-        }
-
-        function calculateTotalStaff(region) {
-            let total = 0;
-            Object.values(region.tumanlar).forEach(tuman => {
-                Object.values(tuman.mfylar).forEach(mfy => {
-                    if (mfy.xodimlar) {
-                        Object.values(mfy.xodimlar).forEach(xodim => {
-                            if (xodim.ism && xodim.ism.trim()) {
-                                total++;
-                            }
-                        });
+        function showMfyDetails(regionName, districtName, mfyName) {
+            showLoading('MFY ma\'lumotlari yuklanmoqda...');
+            
+            setTimeout(() => {
+                try {
+                    currentRegion = regionName;
+                    currentDistrict = districtName;
+                    currentMfy = mfyName;
+                    const region = regionsData[regionName];
+                    const district = region.tumanlar[districtName];
+                    const mfy = district.mfylar[mfyName];
+                    
+                    if (!mfy) {
+                        showNotification('MFY ma\'lumotlari topilmadi', 'danger');
+                        hideLoading();
+                        return;
                     }
-                });
-            });
-            return total;
+
+                    // Sahifa kontentini yaratish
+                    const mfyDetailsPage = document.getElementById('mfyDetailsPage');
+                    mfyDetailsPage.innerHTML = `
+                        <div class="page-content">
+                            <div class="d-flex justify-content-between align-items-center mb-4 fade-in">
+                                <div class="d-flex align-items-center">
+                                    <button class="btn back-button me-3" onclick="showDistrictDetails('${regionName}', '${districtName}')">
+                                        <i class="fas fa-arrow-left me-2"></i>
+                                        Orqaga
+                                    </button>
+                                    <div>
+                                        <h2 class="fw-bold text-dark mb-1">
+                                            <i class="fas fa-home me-2"></i>
+                                            ${mfyName}
+                                        </h2>
+                                        <p class="text-muted mb-0">MFY ma'lumotlari</p>
+                                    </div>
+                                </div>
+                                <div>
+                                    <button class="btn btn-primary" onclick="addXodimToMfy()">
+                                        <i class="fas fa-plus me-2"></i>
+                                        Xodim qo'shish
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- MFY Details Card -->
+                            <div class="region-details fade-in" style="background: linear-gradient(135deg, #f39c12, #e67e22);">
+                                <div class="d-flex justify-content-between align-items-start">
+                                    <div>
+                                        <h3 class="fw-bold mb-2">${mfyName}</h3>
+                                        <p class="mb-0 opacity-90">Mahalla Fuqarolar Yig'ini</p>
+                                        <small class="opacity-75">${districtName} tumani, ${regionName} viloyati</small>
+                                    </div>
+                                    <div class="mfy-avatar" style="width: 70px; height: 70px; font-size: 24px;">
+                                        ${mfyName[0].toUpperCase()}
+                                    </div>
+                                </div>
+                                
+                                <div class="details-grid">
+                                    <div class="detail-item">
+                                        <div class="detail-value">${mfy.xodimlar ? Object.values(mfy.xodimlar).filter(x => x.ism && x.ism.trim() !== '').length : 0}</div>
+                                        <div class="detail-label">Xodimlar</div>
+                                    </div>
+                                    <div class="detail-item">
+                                        <div class="detail-value">${mfy.foydalanuvchilar_soni || '0'}</div>
+                                        <div class="detail-label">Foydalanuvchilar</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Xodimlar Table -->
+                            <div class="card fade-in">
+                                <div class="card-header bg-white d-flex justify-content-between align-items-center">
+                                    <h5 class="card-title mb-0 fw-bold">
+                                        <i class="fas fa-user-tie me-2"></i>
+                                        Xodimlar ro'yxati
+                                    </h5>
+                                    <div class="d-flex gap-2">
+                                        <div class="input-group search-box">
+                                            <input type="text" class="form-control" placeholder="Xodim ismi bo'yicha qidirish..." id="staffSearchInput">
+                                            <button class="btn btn-outline-secondary" type="button">
+                                                <i class="fas fa-search"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-body p-0">
+                                    <div class="staff-table-container">
+                                        <table class="table table-hover mb-0" id="staffTable">
+                                            <thead>
+                                                <tr>
+                                                    <th width="50">#</th>
+                                                    <th>Xodim</th>
+                                                    <th width="150">Lavozim</th>
+                                                    <th width="120">Telefon</th>
+                                                    <th width="100">Holat</th>
+                                                    <th width="120" class="text-center">Harakatlar</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                ${generateStaffTable(mfy, regionName, districtName, mfyName)}
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+
+                    // Sahifalarni ko'rsatish
+                    document.getElementById('regionsPage').style.display = 'none';
+                    document.getElementById('regionDetailsPage').style.display = 'none';
+                    document.getElementById('districtDetailsPage').style.display = 'none';
+                    document.getElementById('mfyDetailsPage').style.display = 'block';
+                    
+                    // Navigation history ni yangilash
+                    addToNavigationHistory('mfy', mfyName, () => showMfyDetails(regionName, districtName, mfyName));
+                    
+                    // Search funksiyasini qayta ishga tushirish
+                    setupStaffSearch();
+                    
+                } catch (error) {
+                    console.error('MFY details error:', error);
+                    showNotification('MFY ma\'lumotlarini yuklashda xatolik', 'danger');
+                } finally {
+                    hideLoading();
+                }
+            }, 500);
         }
 
-        function calculateDistrictStaff(district) {
-            let total = 0;
-            Object.values(district.mfylar).forEach(mfy => {
-                if (mfy.xodimlar) {
-                    Object.values(mfy.xodimlar).forEach(xodim => {
-                        if (xodim.ism && xodim.ism.trim()) {
-                            total++;
-                        }
-                    });
-                }
-            });
-            return total;
-        }
+        // ========== YORDAMCHI FUNKSIYALAR ==========
 
         function generateDistrictsTable(region, regionName) {
             let html = '';
             let index = 1;
             
-            Object.entries(region.tumanlar).forEach(([tumanNomi, tuman]) => {
-                const mfylarCount = Object.keys(tuman.mfylar).length;
+            Object.entries(region.tumanlar || {}).forEach(([tumanNomi, tuman]) => {
+                // MFYlar sonini to'g'ri hisoblash
+                const mfylarCount = Object.keys(tuman.mfylar || {}).length;
+                // Xodimlar sonini to'g'ri hisoblash
                 const staffCount = calculateDistrictStaff(tuman);
                 
                 html += `
@@ -1324,7 +1680,7 @@
                                 </div>
                                 <div>
                                     <strong class="d-block">${tumanNomi}</strong>
-                                    <small class="text-muted">${mfylarCount} ta MFY</small>
+                                    <small class="text-muted">${mfylarCount} ta MFY, ${staffCount} ta xodim</small>
                                 </div>
                             </div>
                         </td>
@@ -1341,7 +1697,6 @@
                         </td>
                         <td>
                             <div class="action-buttons">
-                           
                                 <button class="btn btn-sm btn-outline-danger" 
                                         onclick="event.stopPropagation(); deleteTuman('${regionName}', '${tumanNomi}')"
                                         title="O'chirish">
@@ -1357,68 +1712,183 @@
             return html;
         }
 
-        function generateStaffTable(district, regionName, districtName) {
+        function generateMfyTable(district, regionName, districtName) {
             let html = '';
-            let staffIndex = 1;
+            let index = 1;
             
-            Object.entries(district.mfylar).forEach(([mfyNomi, mfy]) => {
+            Object.entries(district.mfylar || {}).forEach(([mfyNomi, mfy]) => {
+                // Xodimlar sonini to'g'ri hisoblash - faqat ismi bo'lgan xodimlarni hisoblash
+                const staffCount = mfy.xodimlar ? Object.values(mfy.xodimlar).filter(xodim => 
+                    xodim.ism && xodim.ism.trim() !== ''
+                ).length : 0;
+                
+                html += `
+                    <tr class="clickable-row">
+                        <td class="fw-bold text-muted">${index}</td>
+                        <td onclick="showMfyDetails('${regionName}', '${districtName}', '${mfyNomi}')">
+                            <div class="d-flex align-items-center">
+                                <div class="mfy-avatar me-3">
+                                    ${mfyNomi[0].toUpperCase()}
+                                </div>
+                                <div>
+                                    <strong class="d-block">${mfyNomi}</strong>
+                                    <small class="text-muted">${staffCount} ta xodim</small>
+                                </div>
+                            </div>
+                        </td>
+                        <td onclick="showMfyDetails('${regionName}', '${districtName}', '${mfyNomi}')">
+                            <span class="fw-bold text-warning">${staffCount}</span>
+                        </td>
+                        <td>
+                            <div class="action-buttons">
+                                <button class="btn btn-sm btn-outline-danger" 
+                                        onclick="event.stopPropagation(); deleteMfy('${regionName}', '${districtName}', '${mfyNomi}')"
+                                        title="O'chirish">
+                                    <i class="fas fa-trash"></i>
+                                </button>
+                            </div>
+                        </td>
+                    </tr>
+                `;
+                index++;
+            });
+            
+            return html;
+        }
+
+        function generateStaffTable(mfy, regionName, districtName, mfyName) {
+            let html = '';
+            let index = 1;
+            
+            if (mfy.xodimlar) {
+                Object.entries(mfy.xodimlar).forEach(([lavozim, xodim]) => {
+                    // Faqat ismi bo'lgan xodimlarni ko'rsatish
+                    if (xodim.ism && xodim.ism.trim() !== '') {
+                        const lavozimNomi = lavozim.replace('_', ' ').replace(/\b\w/g, l => l.toUpperCase());
+                        
+                        html += `
+                            <tr>
+                                <td class="fw-bold text-muted">${index}</td>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <div class="staff-avatar me-3">
+                                            ${xodim.ism[0].toUpperCase()}
+                                        </div>
+                                        <div>
+                                            <strong class="d-block">${xodim.ism}</strong>
+                                            ${xodim.email ? `<small class="text-muted">${xodim.email}</small>` : ''}
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <span class="badge bg-primary">${lavozimNomi}</span>
+                                </td>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <i class="fas fa-phone text-success me-2"></i>
+                                        <small>${xodim.telefon || 'Mavjud emas'}</small>
+                                    </div>
+                                </td>
+                                <td>
+                                    <span class="badge ${xodim.holat === 'faol' ? 'bg-success' : 'bg-secondary'}">
+                                        ${xodim.holat === 'faol' ? 'Faol' : 'Nofaol'}
+                                    </span>
+                                </td>
+                                <td class="text-center">
+                                    <div class="action-buttons">
+                                        <button class="btn btn-sm btn-outline-warning" 
+                                                onclick="editXodim('${regionName}', '${districtName}', '${mfyName}', '${lavozim}')"
+                                                title="Tahrirlash">
+                                            <i class="fas fa-edit"></i>
+                                        </button>
+                                        <button class="btn btn-sm btn-outline-danger" 
+                                                onclick="deleteXodim('${regionName}', '${districtName}', '${mfyName}', '${lavozim}')"
+                                                title="O'chirish">
+                                            <i class="fas fa-trash"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                        `;
+                        index++;
+                    }
+                });
+            }
+            
+            if (html === '') {
+                html = `
+                    <tr>
+                        <td colspan="6" class="text-center py-4">
+                            <div class="empty-state">
+                                <i class="fas fa-user-tie text-muted"></i>
+                                <h5 class="text-muted">Hech qanday xodim topilmadi</h5>
+                                <p class="text-muted mb-4">Birinchi xodimni qo'shish uchun quyidagi tugmani bosing</p>
+                                <button class="btn btn-primary" onclick="addXodimToMfy()">
+                                    <i class="fas fa-plus me-2"></i>
+                                    Xodim qo'shish
+                                </button>
+                            </div>
+                        </td>
+                    </tr>
+                `;
+            }
+            
+            return html;
+        }
+
+        function calculateDistrictStaff(district) {
+            let total = 0;
+            Object.values(district.mfylar || {}).forEach(mfy => {
                 if (mfy.xodimlar) {
-                    Object.entries(mfy.xodimlar).forEach(([lavozim, xodim]) => {
-                        if (xodim.ism && xodim.ism.trim()) {
-                            html += `
-                                <tr>
-                                    <td class="fw-bold text-muted">${staffIndex}</td>
-                                    <td>
-                                        <div class="d-flex align-items-center">
-                                            <div class="staff-avatar me-3">
-                                                ${xodim.ism[0].toUpperCase()}
-                                            </div>
-                                            <div>
-                                                <strong class="d-block">${xodim.ism}</strong>
-                                                ${xodim.email ? `<small class="text-muted">${xodim.email}</small>` : ''}
-                                            </div>
-                                        </div>
-                                    </td>
-                                    <td>
-                                        <span class="badge bg-primary">${lavozim}</span>
-                                    </td>
-                                    <td>
-                                        <span class="fw-bold text-success">${mfyNomi}</span>
-                                    </td>
-                                    <td>
-                                        <div class="d-flex align-items-center">
-                                            <i class="fas fa-phone text-success me-2"></i>
-                                            <small>${xodim.telefon || 'Mavjud emas'}</small>
-                                        </div>
-                                    </td>
-                                    <td>
-                                        <span class="badge ${xodim.holat === 'faol' ? 'bg-success' : 'bg-secondary'}">
-                                            ${xodim.holat === 'faol' ? 'Faol' : 'Nofaol'}
-                                        </span>
-                                    </td>
-                                    <td class="text-center">
-                                        <div class="action-buttons">
-                                            <button class="btn btn-sm btn-outline-warning" 
-                                                    onclick="editXodim('${regionName}', '${districtName}', '${mfyNomi}', '${lavozim}')"
-                                                    title="Tahrirlash">
-                                                <i class="fas fa-edit"></i>
-                                            </button>
-                                            <button class="btn btn-sm btn-outline-danger" 
-                                                    onclick="deleteXodim('${regionName}', '${districtName}', '${mfyNomi}', '${lavozim}')"
-                                                    title="O'chirish">
-                                                <i class="fas fa-trash"></i>
-                                            </button>
-                                        </div>
-                                    </td>
-                                </tr>
-                            `;
-                            staffIndex++;
+                    Object.values(mfy.xodimlar).forEach(xodim => {
+                        // Faqat ismi bo'lgan xodimlarni hisoblash
+                        if (xodim.ism && xodim.ism.trim() !== '') {
+                            total++;
                         }
                     });
                 }
             });
-            
-            return html;
+            return total;
+        }
+
+        // Jadval ma'lumotlarini yangilash
+        function updateRegionsTable() {
+            const rows = document.querySelectorAll('#regionsTable tbody tr');
+            rows.forEach(row => {
+                const viloyatNomi = row.querySelector('strong').textContent;
+                const region = regionsData[viloyatNomi];
+                
+                if (region) {
+                    // MFYlar sonini to'g'ri hisoblash
+                    let totalMfylar = 0;
+                    let totalStaff = 0;
+                    
+                    Object.values(region.tumanlar || {}).forEach(tuman => {
+                        totalMfylar += Object.keys(tuman.mfylar || {}).length;
+                        Object.values(tuman.mfylar || {}).forEach(mfy => {
+                            if (mfy.xodimlar) {
+                                Object.values(mfy.xodimlar).forEach(xodim => {
+                                    if (xodim.ism && xodim.ism.trim() !== '') {
+                                        totalStaff++;
+                                    }
+                                });
+                            }
+                        });
+                    });
+                    
+                    // MFYlar sonini yangilash
+                    const mfyCell = row.querySelector('td:nth-child(5) .fw-bold');
+                    if (mfyCell) {
+                        mfyCell.textContent = totalMfylar;
+                    }
+                    
+                    // Xodimlar sonini yangilash
+                    const staffInfo = row.querySelector('small.text-muted');
+                    if (staffInfo) {
+                        staffInfo.textContent = `${region.tumanlar ? Object.keys(region.tumanlar).length : 0} ta tuman, ${totalStaff} ta xodim`;
+                    }
+                }
+            });
         }
 
         // Search funksiyalari
@@ -1431,11 +1901,22 @@
                     
                     rows.forEach(row => {
                         const text = row.textContent.toLowerCase();
-                        if (text.includes(searchTerm)) {
-                            row.style.display = '';
-                        } else {
-                            row.style.display = 'none';
-                        }
+                        row.style.display = text.includes(searchTerm) ? '' : 'none';
+                    });
+                });
+            }
+        }
+
+        function setupMfySearch() {
+            const searchInput = document.getElementById('mfySearchInput');
+            if (searchInput) {
+                searchInput.addEventListener('input', function(e) {
+                    const searchTerm = e.target.value.toLowerCase();
+                    const rows = document.querySelectorAll('#mfyTable tbody tr');
+                    
+                    rows.forEach(row => {
+                        const text = row.textContent.toLowerCase();
+                        row.style.display = text.includes(searchTerm) ? '' : 'none';
                     });
                 });
             }
@@ -1450,11 +1931,7 @@
                     
                     rows.forEach(row => {
                         const text = row.textContent.toLowerCase();
-                        if (text.includes(searchTerm)) {
-                            row.style.display = '';
-                        } else {
-                            row.style.display = 'none';
-                        }
+                        row.style.display = text.includes(searchTerm) ? '' : 'none';
                     });
                 });
             }
@@ -1475,7 +1952,6 @@
             const formData = new FormData(form);
             const data = Object.fromEntries(formData);
             
-            // Validatsiya
             if (!data.tuman_nomi.trim()) {
                 showNotification('Tuman nomini kiriting', 'warning');
                 return;
@@ -1496,87 +1972,26 @@
                 
                 if (result.success) {
                     showNotification(result.message, 'success');
-                    bootstrap.Modal.getInstance(document.getElementById('addTumanModal')).hide();
+                    
+                    // Modalni yopish
+                    const modal = bootstrap.Modal.getInstance(document.getElementById('addTumanModal'));
+                    if (modal) {
+                        modal.hide();
+                    }
+                    
                     resetForm('addTumanForm');
                     
                     // Ma'lumotlarni yangilash
-                    const region = regionsData[data.viloyat_nomi];
-                    if (!region.tumanlar) region.tumanlar = {};
-                    region.tumanlar[data.tuman_nomi] = {
+                    if (!regionsData[data.viloyat_nomi].tumanlar) {
+                        regionsData[data.viloyat_nomi].tumanlar = {};
+                    }
+                    regionsData[data.viloyat_nomi].tumanlar[data.tuman_nomi] = {
                         type: data.tuman_turi,
                         mfylar: {}
                     };
                     
                     // Sahifani yangilash
                     showRegionDetails(currentRegion);
-                    
-                } else {
-                    showNotification(result.message, 'danger');
-                }
-            } catch (error) {
-                console.error('Xatolik yuz berdi:', error);
-                showNotification('Xatolik yuz berdi', 'danger');
-            } finally {
-                hideLoading();
-            }
-        }
-
-        // Tuman tahrirlash
-        function editTuman(viloyatNomi, tumanNomi) {
-            const region = regionsData[viloyatNomi];
-            const tuman = region.tumanlar[tumanNomi];
-            
-            // Formni to'ldirish
-            document.getElementById('editTumanViloyat').value = viloyatNomi;
-            document.getElementById('editTumanOldNomi').value = tumanNomi;
-            document.getElementById('editTumanNomi').value = tumanNomi;
-            document.getElementById('editTumanTuri').value = tuman.type;
-            
-            const editTumanModal = new bootstrap.Modal(document.getElementById('editTumanModal'));
-            editTumanModal.show();
-        }
-
-        // Tuman yangilash
-        async function updateTuman() {
-            const form = document.getElementById('editTumanForm');
-            const formData = new FormData(form);
-            const data = Object.fromEntries(formData);
-            
-            // Validatsiya
-            if (!data.tuman_nomi.trim()) {
-                showNotification('Tuman nomini kiriting', 'warning');
-                return;
-            }
-            
-            showLoading('Tuman yangilanmoqda...');
-            
-            try {
-                const response = await fetch('/admin/update_tuman', {
-                    method: 'POST',
-                    headers: {
-                        'Content-Type': 'application/json',
-                    },
-                    body: JSON.stringify(data)
-                });
-                
-                const result = await response.json();
-                
-                if (result.success) {
-                    showNotification(result.message, 'success');
-                    bootstrap.Modal.getInstance(document.getElementById('editTumanModal')).hide();
-                    
-                    // Ma'lumotlarni yangilash
-                    const region = regionsData[data.viloyat_nomi];
-                    if (region.tumanlar && region.tumanlar[data.old_tuman_nomi]) {
-                        // Eski tuman nomini o'chirib, yangi nom bilan qo'shamiz
-                        const tumanData = region.tumanlar[data.old_tuman_nomi];
-                        delete region.tumanlar[data.old_tuman_nomi];
-                        region.tumanlar[data.tuman_nomi] = tumanData;
-                        region.tumanlar[data.tuman_nomi].type = data.tuman_turi;
-                    }
-                    
-                    // Sahifani yangilash
-                    showRegionDetails(data.viloyat_nomi);
                     
                 } else {
                     showNotification(result.message, 'danger');
@@ -1632,32 +2047,204 @@
             }
         }
 
+        // ========== MFY FUNKSIYALARI ==========
+
+        // MFY qo'shish modalini ochish
+        function addMfyToDistrict() {
+            document.getElementById('addMfyViloyat').value = currentRegion;
+            document.getElementById('addMfyTuman').value = currentDistrict;
+            const addMfyModal = new bootstrap.Modal(document.getElementById('addMfyModal'));
+            addMfyModal.show();
+        }
+
+        // MFY qo'shish
+        async function addMfy() {
+            const form = document.getElementById('addMfyForm');
+            const formData = new FormData(form);
+            const data = Object.fromEntries(formData);
+            
+            if (!data.mahalla_nomi.trim()) {
+                showNotification('MFY nomini kiriting', 'warning');
+                return;
+            }
+            
+            showLoading('MFY qo\'shilmoqda...');
+            
+            try {
+                const response = await fetch('/admin/add_mahalla', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(data)
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    showNotification(result.message, 'success');
+                    
+                    // Modalni yopish
+                    const modal = bootstrap.Modal.getInstance(document.getElementById('addMfyModal'));
+                    if (modal) {
+                        modal.hide();
+                    }
+                    
+                    resetForm('addMfyForm');
+                    
+                    // Ma'lumotlarni yangilash
+                    const region = regionsData[data.viloyat_nomi];
+                    const district = region.tumanlar[data.tuman_nomi];
+                    if (!district.mfylar) district.mfylar = {};
+                    district.mfylar[data.mahalla_nomi] = {
+                        xodimlar: {
+                            "hokim": {"ism": "", "telefon": "", "email": "", "holat": "faol"},
+                            "2-sektor_rahbari": {"ism": "", "telefon": "", "email": "", "holat": "faol"},
+                            "mfy_raisi": {"ism": "", "telefon": "", "email": "", "holat": "faol"},
+                            "iib_inspektori": {"ism": "", "telefon": "", "email": "", "holat": "faol"},
+                            "hokim_yordamchisi": {"ism": "", "telefon": "", "email": "", "holat": "faol"},
+                            "yoshlar_yetakchisi": {"ism": "", "telefon": "", "email": "", "holat": "faol"}
+                        },
+                        foydalanuvchilar_soni: "0",
+                        yaratilgan_vaqt: new Date().toISOString(),
+                        holat: "faol"
+                    };
+                    
+                    // Sahifani yangilash
+                    showDistrictDetails(currentRegion, currentDistrict);
+                    
+                } else {
+                    showNotification(result.message, 'danger');
+                }
+            } catch (error) {
+                console.error('Xatolik yuz berdi:', error);
+                showNotification('Xatolik yuz berdi', 'danger');
+            } finally {
+                hideLoading();
+            }
+        }
+
+        // MFY o'chirish
+        function deleteMfy(viloyatNomi, tumanNomi, mfyNomi) {
+            if (confirm("'" + mfyNomi + "' MFYni o'chirishni tasdiqlaysizmi? Bu bilan bog'liq barcha xodimlar ham o'chiriladi.")) {
+                showLoading('MFY o\'chirilmoqda...');
+                
+                fetch('/admin/delete_mahalla', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({ 
+                        viloyat_nomi: viloyatNomi,
+                        tuman_nomi: tumanNomi,
+                        mahalla_nomi: mfyNomi
+                    })
+                })
+                .then(response => response.json())
+                .then(result => {
+                    if (result.success) {
+                        showNotification(result.message, 'success');
+                        
+                        // Ma'lumotlarni yangilash
+                        const region = regionsData[viloyatNomi];
+                        const district = region.tumanlar[tumanNomi];
+                        if (district.mfylar && district.mfylar[mfyNomi]) {
+                            delete district.mfylar[mfyNomi];
+                        }
+                        
+                        // Sahifani yangilash
+                        showDistrictDetails(viloyatNomi, tumanNomi);
+                        
+                    } else {
+                        showNotification(result.message, 'danger');
+                    }
+                })
+                .catch(error => {
+                    console.error('Xatolik yuz berdi:', error);
+                    showNotification('Xatolik yuz berdi', 'danger');
+                })
+                .finally(() => {
+                    hideLoading();
+                });
+            }
+        }
+
         // ========== XODIM FUNKSIYALARI ==========
 
         // Xodim qo'shish modalini ochish
-        function addXodimToDistrict() {
-            const region = regionsData[currentRegion];
-            const district = region.tumanlar[currentDistrict];
-            
-            // Formni to'ldirish
+        function addXodimToMfy() {
             document.getElementById('addXodimViloyat').value = currentRegion;
             document.getElementById('addXodimTuman').value = currentDistrict;
-            
-            // MFYlarni yuklash
-            const mfySelect = document.getElementById('xodimMfySelect');
-            if (mfySelect) {
-                mfySelect.innerHTML = '<option value="">Tanlang...</option>';
-                
-                Object.keys(district.mfylar).forEach(mfy => {
-                    const option = document.createElement('option');
-                    option.value = mfy;
-                    option.textContent = mfy;
-                    mfySelect.appendChild(option);
-                });
-            }
-            
+            document.getElementById('addXodimMfy').value = currentMfy;
             const addXodimModal = new bootstrap.Modal(document.getElementById('addXodimModal'));
             addXodimModal.show();
+        }
+
+        // Xodim qo'shish
+        async function addXodim() {
+            const form = document.getElementById('addXodimForm');
+            const formData = new FormData(form);
+            const data = Object.fromEntries(formData);
+            
+            if (!data.ism.trim()) {
+                showNotification('Xodim ismini kiriting', 'warning');
+                return;
+            }
+            
+            if (!data.lavozim.trim()) {
+                showNotification('Lavozimni tanlang', 'warning');
+                return;
+            }
+            
+            showLoading('Xodim qo\'shilmoqda...');
+            
+            try {
+                const response = await fetch('/admin/add_xodim', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(data)
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    showNotification(result.message, 'success');
+                    
+                    // Modalni yopish
+                    const modal = bootstrap.Modal.getInstance(document.getElementById('addXodimModal'));
+                    if (modal) {
+                        modal.hide();
+                    }
+                    
+                    resetForm('addXodimForm');
+                    
+                    // Ma'lumotlarni yangilash
+                    const region = regionsData[data.viloyat_nomi];
+                    const district = region.tumanlar[data.tuman_nomi];
+                    const mfy = district.mfylar[data.mahalla_nomi];
+                    
+                    if (!mfy.xodimlar) mfy.xodimlar = {};
+                    mfy.xodimlar[data.lavozim] = {
+                        ism: data.ism,
+                        telefon: data.telefon || '',
+                        email: data.email || '',
+                        holat: 'faol'
+                    };
+                    
+                    // Sahifani yangilash
+                    showMfyDetails(data.viloyat_nomi, data.tuman_nomi, data.mahalla_nomi);
+                    
+                } else {
+                    showNotification(result.message, 'danger');
+                }
+            } catch (error) {
+                console.error('Xatolik yuz berdi:', error);
+                showNotification('Xatolik yuz berdi', 'danger');
+            } finally {
+                hideLoading();
+            }
         }
 
         // Xodimni tahrirlash funksiyalari
@@ -1666,6 +2253,11 @@
             const district = region.tumanlar[tumanNomi];
             const mfy = district.mfylar[mahallaNomi];
             const xodim = mfy.xodimlar[lavozim];
+            
+            if (!xodim) {
+                showNotification('Xodim ma\'lumotlari topilmadi', 'danger');
+                return;
+            }
             
             // Joriy tahrirlanayotgan xodimni saqlash
             currentEditingXodim = {
@@ -1683,6 +2275,7 @@
             document.getElementById('editXodimIsm').value = xodim.ism || '';
             document.getElementById('editXodimLavozim').value = lavozim;
             document.getElementById('editXodimTelefon').value = xodim.telefon || '';
+            document.getElementById('editXodimEmail').value = xodim.email || '';
             document.getElementById('editXodimHolat').value = xodim.holat || 'faol';
             
             // MFYlarni yuklash
@@ -1710,14 +2303,13 @@
             const formData = new FormData(form);
             const data = Object.fromEntries(formData);
             
-            // Validatsiya
             if (!data.ism.trim()) {
                 showNotification('Xodim ismini kiriting', 'warning');
                 return;
             }
             
             if (!data.lavozim.trim()) {
-                showNotification('Lavozimni kiriting', 'warning');
+                showNotification('Lavozimni tanlang', 'warning');
                 return;
             }
             
@@ -1741,99 +2333,67 @@
                 
                 if (result.success) {
                     showNotification(result.message, 'success');
-                    bootstrap.Modal.getInstance(document.getElementById('editXodimModal')).hide();
+                    
+                    // Modalni yopish
+                    const modal = bootstrap.Modal.getInstance(document.getElementById('editXodimModal'));
+                    if (modal) {
+                        modal.hide();
+                    }
                     
                     // Ma'lumotlarni yangilash
                     if (currentEditingXodim) {
                         const region = regionsData[currentEditingXodim.viloyatNomi];
                         const district = region.tumanlar[currentEditingXodim.tumanNomi];
                         
-                        // Eski ma'lumotlarni o'chirish
-                        const oldMfy = district.mfylar[currentEditingXodim.mahallaNomi];
-                        if (oldMfy.xodimlar && oldMfy.xodimlar[currentEditingXodim.lavozim]) {
-                            delete oldMfy.xodimlar[currentEditingXodim.lavozim];
+                        // Agar MFY o'zgartirilgan bo'lsa
+                        if (currentEditingXodim.mahallaNomi !== data.mahalla_nomi) {
+                            // Eski MFYdan o'chirish
+                            const oldMfy = district.mfylar[currentEditingXodim.mahallaNomi];
+                            if (oldMfy.xodimlar && oldMfy.xodimlar[currentEditingXodim.lavozim]) {
+                                delete oldMfy.xodimlar[currentEditingXodim.lavozim];
+                            }
+                            
+                            // Yangi MFYga qo'shish
+                            const newMfy = district.mfylar[data.mahalla_nomi];
+                            if (!newMfy.xodimlar) newMfy.xodimlar = {};
+                            newMfy.xodimlar[data.lavozim] = {
+                                ism: data.ism,
+                                telefon: data.telefon,
+                                email: data.email,
+                                holat: data.holat
+                            };
+                        } else {
+                            // Xuddi shu MFYda tahrirlash
+                            const mfy = district.mfylar[data.mahalla_nomi];
+                            
+                            // Agar lavozim nomi o'zgartirilgan bo'lsa
+                            if (currentEditingXodim.lavozim !== data.lavozim) {
+                                // Eski lavozimni o'chirib, yangisi bilan qo'shamiz
+                                if (mfy.xodimlar && mfy.xodimlar[currentEditingXodim.lavozim]) {
+                                    delete mfy.xodimlar[currentEditingXodim.lavozim];
+                                }
+                                mfy.xodimlar[data.lavozim] = {
+                                    ism: data.ism,
+                                    telefon: data.telefon,
+                                    email: data.email,
+                                    holat: data.holat
+                                };
+                            } else {
+                                // Xuddi shu lavozimda yangilash
+                                mfy.xodimlar[data.lavozim] = {
+                                    ism: data.ism,
+                                    telefon: data.telefon,
+                                    email: data.email,
+                                    holat: data.holat
+                                };
+                            }
                         }
                         
-                        // Yangi ma'lumotlarni qo'shish
-                        const newMfy = district.mfylar[data.mahalla_nomi];
-                        if (!newMfy.xodimlar) newMfy.xodimlar = {};
-                        newMfy.xodimlar[data.lavozim] = {
-                            ism: data.ism,
-                            telefon: data.telefon,
-                            holat: data.holat
-                        };
-                        
                         // Jadvalni yangilash
-                        showDistrictDetails(currentEditingXodim.viloyatNomi, currentEditingXodim.tumanNomi);
+                        showMfyDetails(currentEditingXodim.viloyatNomi, currentEditingXodim.tumanNomi, data.mahalla_nomi);
                     }
                     
                     currentEditingXodim = null;
-                } else {
-                    showNotification(result.message, 'danger');
-                }
-            } catch (error) {
-                console.error('Xatolik yuz berdi:', error);
-                showNotification('Xatolik yuz berdi', 'danger');
-            } finally {
-                hideLoading();
-            }
-        }
-
-        // Xodim qo'shish funksiyalari
-        async function addXodim() {
-            const form = document.getElementById('addXodimForm');
-            const formData = new FormData(form);
-            const data = Object.fromEntries(formData);
-            
-            // Validatsiya
-            if (!data.ism.trim()) {
-                showNotification('Xodim ismini kiriting', 'warning');
-                return;
-            }
-            
-            if (!data.lavozim.trim()) {
-                showNotification('Lavozimni kiriting', 'warning');
-                return;
-            }
-            
-            if (!data.mahalla_nomi.trim()) {
-                showNotification('MFYni tanlang', 'warning');
-                return;
-            }
-            
-            showLoading('Xodim qo\'shilmoqda...');
-            
-            try {
-                const response = await fetch('/admin/add_xodim', {
-                    method: 'POST',
-                    headers: {
-                        'Content-Type': 'application/json',
-                    },
-                    body: JSON.stringify(data)
-                });
-                
-                const result = await response.json();
-                
-                if (result.success) {
-                    showNotification(result.message, 'success');
-                    bootstrap.Modal.getInstance(document.getElementById('addXodimModal')).hide();
-                    resetForm('addXodimForm');
-                    
-                    // Ma'lumotlarni yangilash
-                    const region = regionsData[data.viloyat_nomi];
-                    const district = region.tumanlar[data.tuman_nomi];
-                    const mfy = district.mfylar[data.mahalla_nomi];
-                    
-                    if (!mfy.xodimlar) mfy.xodimlar = {};
-                    mfy.xodimlar[data.lavozim] = {
-                        ism: data.ism,
-                        telefon: data.telefon,
-                        holat: 'faol'
-                    };
-                    
-                    // Sahifani yangilash
-                    showDistrictDetails(data.viloyat_nomi, data.tuman_nomi);
-                    
                 } else {
                     showNotification(result.message, 'danger');
                 }
@@ -1877,7 +2437,7 @@
                         }
                         
                         // Sahifani yangilash
-                        showDistrictDetails(viloyatNomi, tumanNomi);
+                        showMfyDetails(viloyatNomi, tumanNomi, mahallaNomi);
                         
                     } else {
                         showNotification(result.message, 'danger');
@@ -1901,7 +2461,6 @@
             const formData = new FormData(form);
             const data = Object.fromEntries(formData);
             
-            // Validatsiya
             if (!data.viloyat_nomi.trim()) {
                 showNotification('Viloyat nomini kiriting', 'warning');
                 return;
@@ -1922,7 +2481,13 @@
                 
                 if (result.success) {
                     showNotification(result.message, 'success');
-                    bootstrap.Modal.getInstance(document.getElementById('addRegionModal')).hide();
+                    
+                    // Modalni yopish
+                    const modal = bootstrap.Modal.getInstance(document.getElementById('addRegionModal'));
+                    if (modal) {
+                        modal.hide();
+                    }
+                    
                     resetForm('addRegionForm');
                     
                     // Sahifani yangilash
@@ -1939,74 +2504,7 @@
             }
         }
 
-        // Viloyatni tahrirlash
-        function editViloyat(viloyatNomi) {
-            const region = regionsData[viloyatNomi];
-            
-            // Formni to'ldirish
-            document.getElementById('editOldViloyatNomi').value = viloyatNomi;
-            document.getElementById('editViloyatNomi').value = viloyatNomi;
-            document.getElementById('editViloyatTuri').value = region.type;
-            
-            const editRegionModal = new bootstrap.Modal(document.getElementById('editRegionModal'));
-            editRegionModal.show();
-        }
-
-        async function updateViloyat() {
-            const form = document.getElementById('editRegionForm');
-            const formData = new FormData(form);
-            const data = Object.fromEntries(formData);
-            
-            // Validatsiya
-            if (!data.viloyat_nomi.trim()) {
-                showNotification('Viloyat nomini kiriting', 'warning');
-                return;
-            }
-            
-            showLoading('Viloyat yangilanmoqda...');
-            
-            try {
-                const response = await fetch('/admin/update_viloyat', {
-                    method: 'POST',
-                    headers: {
-                        'Content-Type': 'application/json',
-                    },
-                    body: JSON.stringify(data)
-                });
-                
-                const result = await response.json();
-                
-                if (result.success) {
-                    showNotification(result.message, 'success');
-                    bootstrap.Modal.getInstance(document.getElementById('editRegionModal')).hide();
-                    
-                    // Ma'lumotlarni yangilash
-                    if (regionsData[data.old_viloyat_nomi]) {
-                        const regionData = regionsData[data.old_viloyat_nomi];
-                        delete regionsData[data.old_viloyat_nomi];
-                        regionsData[data.viloyat_nomi] = regionData;
-                        regionsData[data.viloyat_nomi].type = data.viloyat_turi;
-                    }
-                    
-                    // Sahifani yangilash
-                    showRegionsList();
-                    // Jadvalni yangilash uchun sahifani qayta yuklash
-                    setTimeout(() => {
-                        location.reload();
-                    }, 1000);
-                    
-                } else {
-                    showNotification(result.message, 'danger');
-                }
-            } catch (error) {
-                console.error('Xatolik yuz berdi:', error);
-                showNotification('Xatolik yuz berdi', 'danger');
-            } finally {
-                hideLoading();
-            }
-        }
-
-        // Viloyatni o'chirish
+        // Viloyat o'chirish
         function deleteViloyat(viloyatNomi) {
             if (confirm("'" + viloyatNomi + "' viloyatini o'chirishni tasdiqlaysizmi? Bu bilan bog'liq barcha tumanlar va MFYlar ham o'chiriladi.")) {
                 showLoading('Viloyat o\'chirilmoqda...');
@@ -2039,42 +2537,6 @@
             }
         }
 
-        // DOM ready
-        document.addEventListener('DOMContentLoaded', function() {
-            // Add animation delays
-            const elements = document.querySelectorAll('.fade-in');
-            elements.forEach((element, index) => {
-                element.style.animationDelay = `${index * 0.1}s`;
-            });
-
-            // Initialize tooltips
-            const tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
-            const tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
-                return new bootstrap.Tooltip(tooltipTriggerEl);
-            });
-
-            // Modal cleanup setup
-            setupModalCleanup();
-
-            // Search functionality for regions
-            const searchInput = document.getElementById('searchInput');
-            if (searchInput) {
-                searchInput.addEventListener('input', function(e) {
-                    const searchTerm = e.target.value.toLowerCase();
-                    const rows = document.querySelectorAll('#regionsTable tbody tr');
-                    
-                    rows.forEach(row => {
-                        const text = row.textContent.toLowerCase();
-                        if (text.includes(searchTerm)) {
-                            row.style.display = '';
-                        } else {
-                            row.style.display = 'none';
-                        }
-                    });
-                });
-            }
-        });
-
         // Global error handler
         window.addEventListener('error', function(e) {
             console.error('Global error:', e.error);
@@ -2082,12 +2544,33 @@
             hideLoading();
         });
 
-        // Fetch error handler
         window.addEventListener('unhandledrejection', function(e) {
             console.error('Unhandled promise rejection:', e.reason);
             showNotification('Tarmoq xatosi yuz berdi', 'danger');
             hideLoading();
         });
+
+        // Ma'lumotlarni yangilash funksiyasi
+        function refreshData() {
+            showLoading('Ma\'lumotlar yangilanmoqda...');
+            
+            fetch('/admin/get_data')
+                .then(response => response.json())
+                .then(newData => {
+                    regionsData = newData;
+                    updateRegionsTable();
+                    hideLoading();
+                    showNotification('Ma\'lumotlar yangilandi', 'success');
+                })
+                .catch(error => {
+                    console.error('Yangilash xatosi:', error);
+                    hideLoading();
+                    showNotification('Yangilashda xatolik', 'danger');
+                });
+        }
+
+        // Har 30 soniyada avtomatik yangilash
+        setInterval(refreshData, 30000);
     </script>
 </body>
 </html>
