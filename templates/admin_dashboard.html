@@ -18,8 +18,10 @@
         
         .sidebar {
             background: var(--primary-color);
-            min-height: 100vh;
+            min-height: auto;
+         
             color: white;
+            
             box-shadow: 2px 0 10px rgba(0,0,0,0.1);
         }
         
@@ -255,8 +257,8 @@
     <div class="container-fluid">
         <div class="row">
             <!-- Sidebar -->
-            <div class="col-md-3 col-lg-2 sidebar p-0">
-                <div class="d-flex flex-column p-3 h-100">
+            <div class="col-md-3 col-lg-2 sidebar p-0 ">
+                <div class="p-3 ">
                     <!-- Logo -->
                     <div class="text-center mb-4 py-3">
                         <div class="bg-white rounded-circle d-inline-flex align-items-center justify-content-center mb-2" style="width: 60px; height: 60px;">
@@ -298,12 +300,7 @@
                                 {{ texts.positions }}
                             </a>
                         </li>
-                        <li class="nav-item">
-                            <a href="/admin/xodimlar" class="nav-link">
-                                <i class="fas fa-user-tie me-3"></i>
-                                {{ texts.staff_list }}
-                            </a>
-                        </li>
+                       
                         <li class="nav-item">
                             <a href="/admin/faoliyat" class="nav-link">
                                 <i class="fas fa-history me-3"></i>

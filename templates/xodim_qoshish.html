@@ -126,48 +126,101 @@
     <div class="container-fluid">
         <div class="row">
             <!-- Sidebar -->
-            <div class="col-md-2 sidebar p-0">
-                <div class="p-3">
-                    <!-- Brand -->
-                    <div class="text-center mb-4">
-                        <div class="d-flex align-items-center justify-content-center gap-2">
-                            <div class="rounded-circle bg-primary text-white p-2">
-                                <i class="fas fa-home fa-lg"></i>
-                            </div>
-                            <div>
-                                <h4 class="mb-0 fw-bold">Smart Mahallah</h4>
-                                <small class="text-muted">Admin Panel</small>
-                            </div>
+            <div class="col-md-3 col-lg-2 sidebar p-0 ">
+                <div class="p-3 ">
+                    <!-- Logo -->
+                    <div class="text-center mb-4 py-3">
+                        <div class="bg-white rounded-circle d-inline-flex align-items-center justify-content-center mb-2" style="width: 60px; height: 60px;">
+                            <i class="fas fa-city fa-2x text-primary"></i>
                         </div>
+                        <h5 class="mb-0 fw-bold">Smart Mahallah</h5>
+                        <small class="text-light opacity-75">Admin Panel</small>
                     </div>
-
-                    <!-- Navigation -->
-                    <nav class="nav flex-column">
-                        <a class="nav-link" href="/admin">
-                            <i class="fas fa-home"></i> Asosiy sahifa
+                    
+                    <!-- Navigation Menu -->
+                    <ul class="nav nav-pills flex-column mb-auto">
+                        <li class="nav-item">
+                            <a href="/admin" class="nav-link ">
+                                <i class="fas fa-tachometer-alt me-3"></i>
+                                {{ texts.dashboard }}
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/admin/viloyatlar" class="nav-link">
+                                <i class="fas fa-map-marker-alt me-3"></i>
+                                {{ texts.regions }}
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/admin/tumanlar" class="nav-link ">
+                                <i class="fas fa-map me-3"></i>
+                                {{ texts.districts }}
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/admin/mfylar" class="nav-link">
+                                <i class="fas fa-home me-3"></i>
+                                {{ texts.neighborhoods }}
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/admin/lavozimlar" class="nav-link">
+                                <i class="fas fa-users me-3"></i>
+                                {{ texts.positions }}
+                            </a>
+                        </li>
+                       
+                        <li class="nav-item">
+                            <a href="/admin/faoliyat" class="nav-link ">
+                                <i class="fas fa-history me-3"></i>
+                                {{ texts.activity }}
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/admin/sozlamalar" class="nav-link">
+                                <i class="fas fa-cogs me-3"></i>
+                                {{ texts.settings }}
+                            </a>
+                        </li>
+                    </ul>
+                    
+                    <hr class="my-4 bg-light opacity-25">
+                    
+                    <!-- User Profile -->
+                    <div class="dropdown">
+                        <a href="#" class="d-flex align-items-center text-white text-decoration-none dropdown-toggle p-2 rounded" 
+                           data-bs-toggle="dropdown" style="background: rgba(255,255,255,0.1);">
+                            <div class="bg-light rounded-circle d-flex align-items-center justify-content-center me-3" 
+                                 style="width: 40px; height: 40px;">
+                                <i class="fas fa-user text-primary"></i>
+                            </div>
+                            <div class="flex-grow-1">
+                                <strong class="d-block">{{ username }}</strong>
+                                <small class="opacity-75">
+                                    {% if session.role %}
+                                        {{ session.role|replace('_', ' ')|title }}
+                                    {% else %}
+                                        Admin
+                                    {% endif %}
+                                </small>
+                            </div>
                         </a>
-                        <a class="nav-link" href="/admin/viloyatlar">
-                            <i class="fas fa-map-marker-alt"></i> Viloyatlar boshqaruvi
-                        </a>
-                        <a class="nav-link" href="/admin/tumanlar">
-                            <i class="fas fa-city"></i> Tumanlar boshqaruvi
-                        </a>
-                        <a class="nav-link" href="/admin/mfylar">
-                            <i class="fas fa-home"></i> MFYlar boshqaruvi
-                        </a>
-                        <a class="nav-link active" href="/admin/lavozimlar">
-                            <i class="fas fa-users"></i> Lavozimlar tizimi
-                        </a>
-                        <a class="nav-link" href="/admin/foydalanuvchilar">
-                            <i class="fas fa-user-friends"></i> Foydalanuvchilar
-                        </a>
-                        <a class="nav-link" href="/admin/sozlamalar">
-                            <i class="fas fa-cogs"></i> Sozlamalar
-                        </a>
-                        <a class="nav-link" href="/admin/hisobotlar">
-                            <i class="fas fa-chart-bar"></i> Hisobotlar
-                        </a>
-                    </nav>
+                        <ul class="dropdown-menu dropdown-menu-dark shadow">
+                            <li>
+                                <a class="dropdown-item" href="/admin/sozlamalar">
+                                    <i class="fas fa-user-cog me-2"></i>
+                                    {{ texts.profile_settings }}
+                                </a>
+                            </li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li>
+                                <a class="dropdown-item text-warning" href="/admin/logout">
+                                    <i class="fas fa-sign-out-alt me-2"></i>
+                                    {{ texts.logout }}
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
                 </div>
             </div>
 

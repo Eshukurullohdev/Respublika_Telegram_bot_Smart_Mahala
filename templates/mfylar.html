@@ -13,14 +13,12 @@
             --success-color: #27ae60;
             --warning-color: #f39c12;
             --danger-color: #e74c3c;
-            --info-color: #17a2b8;
         }
         
         .sidebar {
             background: var(--primary-color);
             min-height: 100vh;
             color: white;
-            box-shadow: 2px 0 10px rgba(0,0,0,0.1);
         }
         
         .sidebar .nav-link {
@@ -29,18 +27,15 @@
             border-radius: 8px;
             margin: 5px 0;
             transition: all 0.3s ease;
-            border: none;
         }
         
         .sidebar .nav-link:hover {
             background: rgba(255,255,255,0.1);
-            transform: translateX(5px);
         }
         
         .sidebar .nav-link.active {
             background: var(--secondary-color);
             color: white;
-            box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
         }
         
         .stat-card {
@@ -51,25 +46,10 @@
             transition: all 0.3s ease;
             border: none;
             box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-            position: relative;
-            overflow: hidden;
-        }
-        
-        .stat-card::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            right: 0;
-            width: 100px;
-            height: 100px;
-            background: rgba(255,255,255,0.1);
-            border-radius: 50%;
-            transform: translate(30px, -30px);
         }
         
         .stat-card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            transform: translateY(-5px);
         }
         
         .stat-card.neighborhoods { 
@@ -91,11 +71,6 @@
         .table-actions .btn {
             margin: 0 2px;
             border-radius: 8px;
-            transition: all 0.3s ease;
-        }
-        
-        .table-actions .btn:hover {
-            transform: translateY(-2px);
         }
         
         .main-content {
@@ -107,11 +82,6 @@
             border: none;
             border-radius: 15px;
             box-shadow: 0 5px 15px rgba(0,0,0,0.08);
-            transition: all 0.3s ease;
-        }
-        
-        .card:hover {
-            box-shadow: 0 8px 25px rgba(0,0,0,0.12);
         }
         
         .card-header {
@@ -145,19 +115,11 @@
             padding: 12px 25px;
             border-radius: 8px;
             font-weight: 600;
-            transition: all 0.3s ease;
-        }
-        
-        .btn-primary:hover {
-            background: #2980b9;
-            transform: translateY(-2px);
-            box-shadow: 0 5px 15px rgba(52, 152, 219, 0.3);
         }
         
         .modal-content {
             border-radius: 15px;
             border: none;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
         }
         
         .form-control:focus {
@@ -168,30 +130,6 @@
         .form-select:focus {
             border-color: var(--secondary-color);
             box-shadow: 0 0 0 0.3rem rgba(52, 152, 219, 0.15);
-        }
-        
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        
-        .fade-in {
-            animation: fadeIn 0.6s ease-out;
-        }
-        
-        .custom-notification {
-            animation: slideInRight 0.5s ease-out;
-        }
-        
-        @keyframes slideInRight {
-            from {
-                transform: translateX(100%);
-                opacity: 0;
-            }
-            to {
-                transform: translateX(0);
-                opacity: 1;
-            }
         }
         
         .search-box {
@@ -205,26 +143,11 @@
         
         .filter-badge {
             cursor: pointer;
-            transition: all 0.3s ease;
-        }
-        
-        .filter-badge:hover {
-            transform: scale(1.05);
         }
         
         .viloyat-badge {
             background: var(--primary-color);
             color: white;
-        }
-        
-        .mfy-card {
-            border-left: 4px solid var(--secondary-color);
-            transition: all 0.3s ease;
-        }
-        
-        .mfy-card:hover {
-            border-left-color: var(--success-color);
-            transform: translateX(5px);
         }
         
         .user-count {
@@ -238,8 +161,8 @@
     <div class="container-fluid">
         <div class="row">
             <!-- Sidebar -->
-            <div class="col-md-3 col-lg-2 sidebar p-0">
-                <div class="d-flex flex-column p-3 h-100">
+            <div class="col-md-3 col-lg-2 sidebar p-0 ">
+                <div class="p-3 ">
                     <!-- Logo -->
                     <div class="text-center mb-4 py-3">
                         <div class="bg-white rounded-circle d-inline-flex align-items-center justify-content-center mb-2" style="width: 60px; height: 60px;">
@@ -252,7 +175,7 @@
                     <!-- Navigation Menu -->
                     <ul class="nav nav-pills flex-column mb-auto">
                         <li class="nav-item">
-                            <a href="/admin" class="nav-link">
+                            <a href="/admin" class="nav-link ">
                                 <i class="fas fa-tachometer-alt me-3"></i>
                                 {{ texts.dashboard }}
                             </a>
@@ -281,14 +204,9 @@
                                 {{ texts.positions }}
                             </a>
                         </li>
+                       
                         <li class="nav-item">
-                            <a href="/admin/xodimlar" class="nav-link">
-                                <i class="fas fa-user-tie me-3"></i>
-                                {{ texts.staff_list }}
-                            </a>
-                        </li>
-                        <li class="nav-item">
-                            <a href="/admin/faoliyat" class="nav-link">
+                            <a href="/admin/faoliyat" class="nav-link ">
                                 <i class="fas fa-history me-3"></i>
                                 {{ texts.activity }}
                             </a>
@@ -344,7 +262,7 @@
             <!-- Main Content -->
             <div class="col-md-9 col-lg-10 ms-sm-auto px-4 py-4 main-content">
                 <!-- Header -->
-                <div class="d-flex justify-content-between align-items-center mb-4 fade-in">
+                <div class="d-flex justify-content-between align-items-center mb-4">
                     <div>
                         <h2 class="fw-bold text-dark mb-1">
                             <i class="fas fa-home me-2"></i>
@@ -361,7 +279,7 @@
                 </div>
 
                 <!-- Statistics Cards -->
-                <div class="row mb-4 fade-in">
+                <div class="row mb-4">
                     <div class="col-xl-3 col-md-6">
                         <div class="stat-card neighborhoods">
                             <div class="d-flex justify-content-between align-items-start">
@@ -371,31 +289,9 @@
                                 </div>
                                 <i class="fas fa-home fa-2x opacity-50"></i>
                             </div>
-                            <div class="mt-3">
-                                <small class="opacity-75">
-                                    <i class="fas fa-building me-1"></i>
-                                    Jami MFYlar soni
-                                </small>
-                            </div>
                         </div>
                     </div>
-                    <div class="col-xl-3 col-md-6">
-                        <div class="stat-card users">
-                            <div class="d-flex justify-content-between align-items-start">
-                                <div>
-                                    <h3 class="fw-bold display-6">{{ "{:,}".format(stats.total_users) }}</h3>
-                                    <p class="mb-0 opacity-90">{{ texts.total_users }}</p>
-                                </div>
-                                <i class="fas fa-users fa-2x opacity-50"></i>
-                            </div>
-                            <div class="mt-3">
-                                <small class="opacity-75">
-                                    <i class="fas fa-user-plus me-1"></i>
-                                    Jami foydalanuvchilar
-                                </small>
-                            </div>
-                        </div>
-                    </div>
+             
                     <div class="col-xl-3 col-md-6">
                         <div class="stat-card staff">
                             <div class="d-flex justify-content-between align-items-start">
@@ -404,12 +300,6 @@
                                     <p class="mb-0 opacity-90">Xodimlar</p>
                                 </div>
                                 <i class="fas fa-user-tie fa-2x opacity-50"></i>
-                            </div>
-                            <div class="mt-3">
-                                <small class="opacity-75">
-                                    <i class="fas fa-users-cog me-1"></i>
-                                    Jami xodimlar
-                                </small>
                             </div>
                         </div>
                     </div>
@@ -422,18 +312,12 @@
                                 </div>
                                 <i class="fas fa-list fa-2x opacity-50"></i>
                             </div>
-                            <div class="mt-3">
-                                <small class="opacity-75">
-                                    <i class="fas fa-chart-bar me-1"></i>
-                                    Ro'yxatdagi MFYlar
-                                </small>
-                            </div>
                         </div>
                     </div>
                 </div>
 
                 <!-- Filters -->
-                <div class="card mb-4 fade-in">
+                <div class="card mb-4">
                     <div class="card-body">
                         <div class="row align-items-center">
                             <div class="col-md-4">
@@ -476,7 +360,7 @@
                 </div>
 
                 <!-- MFYlar Table -->
-                <div class="card fade-in">
+                <div class="card">
                     <div class="card-header bg-white d-flex justify-content-between align-items-center">
                         <h5 class="card-title mb-0 fw-bold">
                             <i class="fas fa-list me-2"></i>
@@ -527,18 +411,12 @@
                                         <td>
                                             <div class="text-center">
                                                 <span class="user-count">{{ mfy.foydalanuvchilar }}</span>
-                                                <div class="progress mt-1" style="height: 4px;">
-                                                    <div class="progress-bar bg-success" style="width: {{ (mfy.foydalanuvchilar|int / stats.total_users * 100) if stats.total_users > 0 else 0 }}%"></div>
-                                                </div>
                                                 <small class="text-muted">kishi</small>
                                             </div>
                                         </td>
                                         <td>
                                             <div class="text-center">
                                                 <span class="fw-bold text-warning">{{ mfy.xodim_soni }}</span>
-                                                <div class="progress mt-1" style="height: 4px;">
-                                                    <div class="progress-bar bg-warning" style="width: {{ (mfy.xodim_soni / stats.total_staff * 100) if stats.total_staff > 0 else 0 }}%"></div>
-                                                </div>
                                                 <small class="text-muted">xodim</small>
                                             </div>
                                         </td>
@@ -549,10 +427,11 @@
                                             </span>
                                         </td>
                                         <td class="table-actions text-center">
-                                            <button class="btn btn-sm btn-outline-info" 
-                                                    onclick="viewXodimlar('{{ mfy.viloyat }}', '{{ mfy.tuman }}', '{{ mfy.mfy }}')"
-                                                    title="Xodimlarni ko'rish">
-                                                <i class="fas fa-users"></i>
+                                            <!-- Xodim qo'shish tugmasi -->
+                                            <button class="btn btn-sm btn-outline-success" 
+                                                    onclick="addXodimToMfy('{{ mfy.viloyat }}', '{{ mfy.tuman }}', '{{ mfy.mfy }}')"
+                                                    title="Xodim qo'shish">
+                                                <i class="fas fa-user-plus"></i>
                                             </button>
                                             <button class="btn btn-sm btn-outline-primary" 
                                                     onclick="editMahalla('{{ mfy.viloyat }}', '{{ mfy.tuman }}', '{{ mfy.mfy }}')"
@@ -593,10 +472,6 @@
                             <div class="text-muted">
                                 Jami: <strong>{{ mfylar|length }}</strong> ta MFY
                             </div>
-                            <div class="text-muted">
-                                <i class="fas fa-info-circle me-1"></i>
-                                MFY - Mahalla Fuqarolar Yig'ini
-                            </div>
                         </div>
                     </div>
                 </div>
@@ -625,28 +500,19 @@
                                 <option value="{{ viloyat }}">{{ viloyat }}</option>
                                 {% endfor %}
                             </select>
-                            <div class="form-text">MFY qo'shmoqchi bo'lgan viloyatni tanlang</div>
                         </div>
                         <div class="mb-3">
                             <label class="form-label fw-bold">Tuman/Shahar</label>
                             <select class="form-select" name="tuman_nomi" id="mahallaTumanSelect" required>
                                 <option value="">Avval viloyat tanlang</option>
                             </select>
-                            <div class="form-text">MFY joylashgan tumanni tanlang</div>
                         </div>
                         <div class="mb-3">
                             <label class="form-label fw-bold">MFY nomi</label>
                             <input type="text" class="form-control" name="mahalla_nomi" 
-                                   placeholder="Masalan: Traktorsozlar MFY" required
-                                   oninput="validateMahallaName(this)">
-                            <div class="form-text">Yangi MFY nomini kiriting</div>
-                            <div class="invalid-feedback" id="nameError">Iltimos, MFY nomini kiriting</div>
+                                   placeholder="Masalan: Traktorsozlar MFY" required>
                         </div>
-                        <div class="mb-3">
-                            <label class="form-label fw-bold">Boshlang'ich foydalanuvchilar soni</label>
-                            <input type="number" class="form-control" name="foydalanuvchilar_soni" value="0" min="0">
-                            <div class="form-text">MFYdagi boshlang'ich foydalanuvchilar soni</div>
-                        </div>
+                        
                     </form>
                 </div>
                 <div class="modal-footer">
@@ -690,7 +556,6 @@
                         <div class="mb-3">
                             <label class="form-label fw-bold">Tuman/Shahar</label>
                             <select class="form-select" name="tuman_nomi" id="editTumanSelect" required>
-                                <!-- Tumanlar dinamik ravishda to'ldiriladi -->
                             </select>
                         </div>
                         <div class="mb-3">
@@ -698,11 +563,7 @@
                             <input type="text" class="form-control" name="new_mahalla_nomi" 
                                    id="newMahallaNomi" required>
                         </div>
-                        <div class="mb-3">
-                            <label class="form-label fw-bold">Foydalanuvchilar soni</label>
-                            <input type="number" class="form-control" name="foydalanuvchilar_soni" 
-                                   id="editFoydalanuvchilarSoni" min="0" required>
-                        </div>
+                  
                     </form>
                 </div>
                 <div class="modal-footer">
@@ -719,22 +580,60 @@
         </div>
     </div>
 
+    <!-- Xodim qo'shish modal -->
+    <div class="modal fade" id="addXodimModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold">
+                        <i class="fas fa-user-plus me-2"></i>
+                        Yangi xodim qo'shish
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="addXodimForm">
+                        <input type="hidden" name="viloyat_nomi" id="addXodimViloyat">
+                        <input type="hidden" name="tuman_nomi" id="addXodimTuman">
+                        <input type="hidden" name="mahalla_nomi" id="addXodimMfy">
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Xodim ismi</label>
+                            <input type="text" class="form-control" name="ism" required placeholder="Masalan: Ali Valiyev">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Lavozim</label>
+                            <input type="text" class="form-control" name="lavozim" required placeholder="Masalan: Hokim, MFY raisi">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Telefon raqam</label>
+                            <input type="text" class="form-control" name="telefon" placeholder="+998-90-123-45-67">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">Email</label>
+                            <input type="email" class="form-control" name="email" placeholder="example@mail.uz">
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Bekor qilish</button>
+                    <button type="button" class="btn btn-primary" onclick="addXodim()">Qo'shish</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
     <script>
         // Notification system
         function showNotification(message, type = 'success') {
-            const existingNotifications = document.querySelectorAll('.custom-notification');
-            existingNotifications.forEach(notif => notif.remove());
-
             const notification = document.createElement('div');
-            notification.className = `custom-notification alert alert-${type} alert-dismissible fade show`;
+            notification.className = `alert alert-${type} alert-dismissible fade show`;
             notification.style.cssText = `
                 position: fixed;
                 top: 20px;
                 right: 20px;
                 z-index: 9999;
                 min-width: 300px;
-                animation: slideInRight 0.5s ease-out;
             `;
             
             const icons = {
@@ -818,7 +717,6 @@
 
         function filterByViloyat(viloyat) {
             const rows = document.querySelectorAll('#mfyTable tbody tr');
-            const filterInfo = document.getElementById('filterInfo');
             
             rows.forEach(row => {
                 if (viloyat === 'all') {
@@ -846,7 +744,6 @@
 
         function filterByStatus(status) {
             const rows = document.querySelectorAll('#mfyTable tbody tr');
-            const filterInfo = document.getElementById('filterInfo');
             
             rows.forEach(row => {
                 if (status === 'all') {
@@ -867,30 +764,11 @@
             filterInfo.textContent = `${visibleRows.length} ta MFY topildi`;
         }
 
-        // Form validation
-        function validateMahallaName(input) {
-            const value = input.value.trim();
-            const errorDiv = document.getElementById('nameError');
-            
-            if (value.length < 2) {
-                input.classList.add('is-invalid');
-                errorDiv.textContent = "MFY nomi kamida 2 ta belgidan iborat bo'lishi kerak";
-                return false;
-            }
-            
-            input.classList.remove('is-invalid');
-            return true;
-        }
-
         // Add mahalla function
         async function addMahalla() {
             const form = document.getElementById('addMahallaForm');
             const formData = new FormData(form);
             const data = Object.fromEntries(formData);
-            
-            if (!validateMahallaName(form.querySelector('input[name="mahalla_nomi"]'))) {
-                return;
-            }
             
             try {
                 const response = await fetch('/admin/add_mahalla', {
@@ -929,10 +807,8 @@
             await loadTumanlar(viloyatNomi, 'editTumanSelect');
             document.getElementById('editTumanSelect').value = tumanNomi;
             
-            // Get current foydalanuvchilar soni (you need to implement this in backend)
-            const foydalanuvchilarSoni = 0; // Default value
-            document.getElementById('editFoydalanuvchilarSoni').value = foydalanuvchilarSoni;
-            
+            // Get current foydalanuvchilar soni
+           
             const editModal = new bootstrap.Modal(document.getElementById('editMahallaModal'));
             editModal.show();
         }
@@ -942,11 +818,6 @@
             const form = document.getElementById('editMahallaForm');
             const formData = new FormData(form);
             const data = Object.fromEntries(formData);
-            
-            if (!data.new_mahalla_nomi.trim()) {
-                showNotification('Yangi nomni kiriting', 'warning');
-                return;
-            }
             
             try {
                 const response = await fetch('/admin/update_mahalla', {
@@ -1037,42 +908,65 @@
             }
         }
 
-        // View xodimlar function
-        function viewXodimlar(viloyatNomi, tumanNomi, mahallaNomi) {
-            showNotification(`"${mahallaNomi}" xodimlari ko'rsatilmoqda...`, 'info');
-            // Real implementation would redirect to xodimlar page with filter
-            window.location.href = `/admin/xodimlar?viloyat=${encodeURIComponent(viloyatNomi)}&tuman=${encodeURIComponent(tumanNomi)}&mahalla=${encodeURIComponent(mahallaNomi)}`;
+        // Xodim qo'shish modalini ochish
+        function addXodimToMfy(viloyatNomi, tumanNomi, mahallaNomi) {
+            document.getElementById('addXodimViloyat').value = viloyatNomi;
+            document.getElementById('addXodimTuman').value = tumanNomi;
+            document.getElementById('addXodimMfy').value = mahallaNomi;
+            
+            const addXodimModal = new bootstrap.Modal(document.getElementById('addXodimModal'));
+            addXodimModal.show();
         }
 
-        // DOM ready
-        document.addEventListener('DOMContentLoaded', function() {
-            // Add animation delays
-            const elements = document.querySelectorAll('.fade-in');
-            elements.forEach((element, index) => {
-                element.style.animationDelay = `${index * 0.1}s`;
-            });
-
-            // Modal cleanup
-            const modals = ['addMahallaModal', 'editMahallaModal'];
-            modals.forEach(modalId => {
-                const modal = document.getElementById(modalId);
-                modal.addEventListener('hidden.bs.modal', function() {
-                    const form = this.querySelector('form');
-                    if (form) {
-                        form.reset();
-                        form.querySelectorAll('.is-invalid').forEach(el => {
-                            el.classList.remove('is-invalid');
-                        });
-                    }
+        // Xodim qo'shish
+        async function addXodim() {
+            const form = document.getElementById('addXodimForm');
+            const formData = new FormData(form);
+            const data = Object.fromEntries(formData);
+            
+            if (!data.ism.trim()) {
+                showNotification('Xodim ismini kiriting', 'warning');
+                return;
+            }
+            
+            if (!data.lavozim.trim()) {
+                showNotification('Lavozimni kiriting', 'warning');
+                return;
+            }
+            
+            try {
+                const response = await fetch('/admin/add_xodim', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(data)
                 });
-            });
-        });
-
-        // Global error handler
-        window.addEventListener('error', function(e) {
-            console.error('Global error:', e.error);
-            showNotification('Kutilmagan xatolik yuz berdi', 'danger');
-        });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    showNotification(result.message, 'success');
+                    
+                    // Modalni yopish
+                    const modal = bootstrap.Modal.getInstance(document.getElementById('addXodimModal'));
+                    if (modal) {
+                        modal.hide();
+                    }
+                    
+                    // Formni tozalash
+                    form.reset();
+                    
+                    // Sahifani yangilash
+                    setTimeout(() => location.reload(), 1500);
+                } else {
+                    showNotification(result.message, 'danger');
+                }
+            } catch (error) {
+                console.error('Xatolik yuz berdi:', error);
+                showNotification('Xatolik yuz berdi', 'danger');
+            }
+        }
     </script>
 </body>
 </html>

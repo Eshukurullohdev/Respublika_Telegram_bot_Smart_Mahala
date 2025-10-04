@@ -25,10 +25,7 @@
             background: var(--primary-color);
             min-height: 100vh;
             color: white;
-            box-shadow: 2px 0 10px rgba(0,0,0,0.1);
-            position: fixed;
-            width: 250px;
-            z-index: 100;
+          
         }
         
         .sidebar .nav-link {
@@ -488,8 +485,8 @@
     <div class="container-fluid">
         <div class="row">
             <!-- Sidebar -->
-            <div class="col-md-3 col-lg-2 sidebar p-0">
-                <div class="d-flex flex-column p-3 h-100">
+            <div class="col-md-3 col-lg-2 sidebar p-0 ">
+                <div class="p-3 ">
                     <!-- Logo -->
                     <div class="text-center mb-4 py-3">
                         <div class="bg-white rounded-circle d-inline-flex align-items-center justify-content-center mb-2" style="width: 60px; height: 60px;">
@@ -502,45 +499,46 @@
                     <!-- Navigation Menu -->
                     <ul class="nav nav-pills flex-column mb-auto">
                         <li class="nav-item">
-                            <a href="/admin" class="nav-link">
+                            <a href="/admin" class="nav-link ">
                                 <i class="fas fa-tachometer-alt me-3"></i>
-                                <span>{{ texts.dashboard }}</span>
+                                {{ texts.dashboard }}
                             </a>
                         </li>
                         <li class="nav-item">
                             <a href="/admin/viloyatlar" class="nav-link active">
                                 <i class="fas fa-map-marker-alt me-3"></i>
-                                <span>{{ texts.regions }}</span>
+                                {{ texts.regions }}
                             </a>
                         </li>
                         <li class="nav-item">
-                            <a href="/admin/tumanlar" class="nav-link">
+                            <a href="/admin/tumanlar" class="nav-link ">
                                 <i class="fas fa-map me-3"></i>
-                                <span>{{ texts.districts }}</span>
+                                {{ texts.districts }}
                             </a>
                         </li>
                         <li class="nav-item">
                             <a href="/admin/mfylar" class="nav-link">
                                 <i class="fas fa-home me-3"></i>
-                                <span>{{ texts.neighborhoods }}</span>
+                                {{ texts.neighborhoods }}
                             </a>
                         </li>
                         <li class="nav-item">
                             <a href="/admin/lavozimlar" class="nav-link">
                                 <i class="fas fa-users me-3"></i>
-                                <span>{{ texts.positions }}</span>
+                                {{ texts.positions }}
                             </a>
                         </li>
+                       
                         <li class="nav-item">
-                            <a href="/admin/xodimlar" class="nav-link">
-                                <i class="fas fa-user-tie me-3"></i>
-                                <span>{{ texts.staff_list }}</span>
+                            <a href="/admin/faoliyat" class="nav-link ">
+                                <i class="fas fa-history me-3"></i>
+                                {{ texts.activity }}
                             </a>
                         </li>
                         <li class="nav-item">
                             <a href="/admin/sozlamalar" class="nav-link">
                                 <i class="fas fa-cogs me-3"></i>
-                                <span>{{ texts.settings }}</span>
+                                {{ texts.settings }}
                             </a>
                         </li>
                     </ul>
@@ -1562,10 +1560,7 @@
                                         <div class="detail-value">${mfy.xodimlar ? Object.values(mfy.xodimlar).filter(x => x.ism && x.ism.trim() !== '').length : 0}</div>
                                         <div class="detail-label">Xodimlar</div>
                                     </div>
-                                    <div class="detail-item">
-                                        <div class="detail-value">${mfy.foydalanuvchilar_soni || '0'}</div>
-                                        <div class="detail-label">Foydalanuvchilar</div>
-                                    </div>
+                                
                                 </div>
                             </div>
 

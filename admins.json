@@ -1,20 +1,11 @@
 {
   "admin": {
-    "password": "scrypt:32768:8:1$0sGa364FezdVLY1P$0e8973e6d08d30685feb07ec9e4cc0cc99a7de8e2a7f74fb852fb7443e50ba033358901d6b0056faa1dd581d683f6ede409fe747b2a70980842b93052a413e43",
+    "password": "scrypt:32768:8:1$8X9mvE946Az2nEPi$4a7466a454cba88640dd9f4a7b1d8f00144e9ac4978deb654d1d2cc45c279c3e78b381fc468670e59f5f86ba86a6dade1be3a52367d6f112165c5c332f6cd888",
     "role": "super_admin",
     "email": "admin@mahallah.uz",
     "phone": "+998901234567",
-    "created_at": "2025-09-30T20:18:56.178032",
-    "last_login": "2025-10-01T14:34:02.839258",
-    "is_active": true
-  },
-  "HUMOYUN": {
-    "password": "scrypt:32768:8:1$cAPpfy0pI824umBC$e08eb243f554140958e58525e921ab7e43f0ec43a23d11266746f9c796c31c9d4d070122d3d64736e4cff51ad73ff76be46dea723bb619ccfe02bc194c6962bf",
-    "role": "admin",
-    "email": "humoyun2009uzb@gmail.com",
-    "phone": "99 833 33 20",
-    "created_at": "2025-10-01T16:55:51.669360",
-    "last_login": "2025-10-03T23:17:49.060308",
+    "created_at": "2025-10-04T13:08:28.569609",
+    "last_login": "2025-10-04T13:14:14.502791",
     "is_active": true
   }
 }

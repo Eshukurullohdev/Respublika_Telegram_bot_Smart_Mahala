@@ -146,7 +146,7 @@
         
         .info-item {
             display: flex;
-            justify-content: between;
+            justify-content: space-between;
             align-items: center;
             padding: 10px 0;
             border-bottom: 1px solid rgba(255,255,255,0.2);
@@ -242,6 +242,23 @@
             padding-left: 20px;
             margin-top: 30px;
         }
+        
+        .btn-info {
+            background: var(--info-color);
+            border: none;
+            padding: 12px 25px;
+            border-radius: 10px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            color: white;
+        }
+        
+        .btn-info:hover {
+            background: #138496;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(23, 162, 184, 0.3);
+            color: white;
+        }
     </style>
 </head>
 <body>
@@ -249,7 +266,7 @@
         <div class="row">
             <!-- Sidebar -->
             <div class="col-md-3 col-lg-2 sidebar p-0">
-                <div class="d-flex flex-column p-3 h-100">
+                <div class="p-3">
                     <!-- Logo -->
                     <div class="text-center mb-4 py-3">
                         <div class="bg-white rounded-circle d-inline-flex align-items-center justify-content-center mb-2" style="width: 60px; height: 60px;">
@@ -291,12 +308,7 @@
                                 {{ texts.positions }}
                             </a>
                         </li>
-                        <li class="nav-item">
-                            <a href="/admin/xodimlar" class="nav-link">
-                                <i class="fas fa-user-tie me-3"></i>
-                                {{ texts.staff_list }}
-                            </a>
-                        </li>
+                       
                         <li class="nav-item">
                             <a href="/admin/faoliyat" class="nav-link">
                                 <i class="fas fa-history me-3"></i>
@@ -317,8 +329,9 @@
                     <div class="dropdown">
                         <a href="#" class="d-flex align-items-center text-white text-decoration-none dropdown-toggle p-2 rounded" 
                            data-bs-toggle="dropdown" style="background: rgba(255,255,255,0.1);">
-                            <div class="user-avatar me-3">
-                                {{ username[0]|upper if username else 'A' }}
+                            <div class="bg-light rounded-circle d-flex align-items-center justify-content-center me-3" 
+                                 style="width: 40px; height: 40px;">
+                                <i class="fas fa-user text-primary"></i>
                             </div>
                             <div class="flex-grow-1">
                                 <strong class="d-block">{{ username }}</strong>
@@ -481,13 +494,13 @@
                                     <label class="form-label fw-bold">Tilni tanlang</label>
                                     <select class="form-select" id="languageSelect" onchange="changeLanguage(this.value)">
                                         <option value="uz" {% if language == 'uz' %}selected{% endif %}>
-                                            <i class="fas fa-flag me-2"></i> O'zbekcha
+                                            O'zbekcha
                                         </option>
                                         <option value="ru" {% if language == 'ru' %}selected{% endif %}>
-                                            <i class="fas fa-flag me-2"></i> Русский
+                                            Русский
                                         </option>
                                         <option value="en" {% if language == 'en' %}selected{% endif %}>
-                                            <i class="fas fa-flag me-2"></i> English
+                                            English
                                         </option>
                                     </select>
                                 </div>
@@ -996,7 +1009,8 @@
                 
                 if (result.success) {
                     showNotification(result.message, 'success');
-                    bootstrap.Modal.getInstance(document.getElementById('addAdminModal')).hide();
+                    const modal = bootstrap.Modal.getInstance(document.getElementById('addAdminModal'));
+                    modal.hide();
                     form.reset();
                     setTimeout(() => location.reload(), 1000);
                 } else {

@@ -1,149 +1,5 @@
 [
   {
-    "action": "MFY o'chirildi",
-    "details": "TOSHKENT, SASASA, FSDFSDFSDFSDFSD MFYsi o'chirildi",
-    "username": "HUMOYUN",
-    "timestamp": "2025-10-03T22:40:41.269605",
-    "time_display": "22:40",
-    "date_display": "03.10.2025"
-  },
-  {
-    "action": "Yangi MFY qo'shildi",
-    "details": "TOSHKENT, SASASA, sad MFYsi qo'shildi",
-    "username": "HUMOYUN",
-    "timestamp": "2025-10-03T22:40:47.191096",
-    "time_display": "22:40",
-    "date_display": "03.10.2025"
-  },
-  {
-    "action": "Xodim qo'shildi",
-    "details": "TOSHKENT, SASASA, sad - fasd: fdas",
-    "username": "HUMOYUN",
-    "timestamp": "2025-10-03T22:40:55.377008",
-    "time_display": "22:40",
-    "date_display": "03.10.2025"
-  },
-  {
-    "action": "Xodim tahrirlandi",
-    "details": "TOSHKENT, SASASA, sad - hokim: humoyun",
-    "username": "HUMOYUN",
-    "timestamp": "2025-10-03T22:48:28.655724",
-    "time_display": "22:48",
-    "date_display": "03.10.2025"
-  },
-  {
-    "action": "Xodim tahrirlandi",
-    "details": "TOSHKENT, SASASA, sad - hokim: humoyun",
-    "username": "HUMOYUN",
-    "timestamp": "2025-10-03T22:48:42.831001",
-    "time_display": "22:48",
-    "date_display": "03.10.2025"
-  },
-  {
-    "action": "Yangi viloyat qo'shildi",
-    "details": "andijon qo'shildi",
-    "username": "HUMOYUN",
-    "timestamp": "2025-10-03T22:49:03.821574",
-    "time_display": "22:49",
-    "date_display": "03.10.2025"
-  },
-  {
-    "action": "Yangi tuman/shahar qo'shildi",
-    "details": "andijon, asaka (tuman) qo'shildi",
-    "username": "HUMOYUN",
-    "timestamp": "2025-10-03T22:49:26.268311",
-    "time_display": "22:49",
-    "date_display": "03.10.2025"
-  },
-  {
-    "action": "Yangi MFY qo'shildi",
-    "details": "andijon, asaka, iskandar mfy MFYsi qo'shildi",
-    "username": "HUMOYUN",
-    "timestamp": "2025-10-03T22:49:49.938964",
-    "time_display": "22:49",
-    "date_display": "03.10.2025"
-  },
-  {
-    "action": "Xodim qo'shildi",
-    "details": "andijon, asaka, iskandar mfy - hokim: Gopirov Zokirjon",
-    "username": "HUMOYUN",
-    "timestamp": "2025-10-03T22:50:32.123240",
-    "time_display": "22:50",
-    "date_display": "03.10.2025"
-  },
-  {
-    "action": "Tuman yangilandi",
-    "details": "TOSHKENT, SASASA -> TOSHKENT, yaka saroy (tuman)",
-    "username": "HUMOYUN",
-    "timestamp": "2025-10-03T22:51:23.249844",
-    "time_display": "22:51",
-    "date_display": "03.10.2025"
-  },
-  {
-    "action": "Yangi tuman/shahar qo'shildi",
-    "details": "andijon, ixzboskan (tuman) qo'shildi",
-    "username": "HUMOYUN",
-    "timestamp": "2025-10-03T22:51:53.470855",
-    "time_display": "22:51",
-    "date_display": "03.10.2025"
-  },
-  {
-    "action": "Yangi viloyat qo'shildi",
-    "details": "Namangan qo'shildi",
-    "username": "HUMOYUN",
-    "timestamp": "2025-10-03T22:52:09.703030",
-    "time_display": "22:52",
-    "date_display": "03.10.2025"
-  },
-  {
-    "action": "MFY yangilandi",
-    "details": "andijon, asaka, iskandar mfy -> andijon, asaka, lola",
-    "username": "HUMOYUN",
-    "timestamp": "2025-10-03T22:53:10.225321",
-    "time_display": "22:53",
-    "date_display": "03.10.2025"
-  },
-  {
-    "action": "MFY yangilandi",
-    "details": "TOSHKENT, yaka saroy, sad -> TOSHKENT, yaka saroy, guzar",
-    "username": "HUMOYUN",
-    "timestamp": "2025-10-03T22:53:33.160433",
-    "time_display": "22:53",
-    "date_display": "03.10.2025"
-  },
-  {
-    "action": "MFY o'chirildi",
-    "details": "TOSHKENT, yaka saroy, guzar MFYsi o'chirildi",
-    "username": "HUMOYUN",
-    "timestamp": "2025-10-03T22:54:00.118772",
-    "time_display": "22:54",
-    "date_display": "03.10.2025"
-  },
-  {
-    "action": "Til o'zgartirildi",
-    "details": "Til ru ga o'zgartirildi",
-    "username": "HUMOYUN",
-    "timestamp": "2025-10-03T22:56:11.326003",
-    "time_display": "22:56",
-    "date_display": "03.10.2025"
-  },
-  {
-    "action": "Til o'zgartirildi",
-    "details": "Til uz ga o'zgartirildi",
-    "username": "HUMOYUN",
-    "timestamp": "2025-10-03T22:56:24.598419",
-    "time_display": "22:56",
-    "date_display": "03.10.2025"
-  },
-  {
-    "action": "Tizimdan chiqish",
-    "details": "HUMOYUN tizimdan chiqdi",
-    "username": "HUMOYUN",
-    "timestamp": "2025-10-03T22:58:16.764397",
-    "time_display": "22:58",
-    "date_display": "03.10.2025"
-  },
-  {
     "action": "Tizimga kirish",
     "details": "HUMOYUN tizimga kirdi",
     "username": "HUMOYUN",
@@ -397,6 +253,150 @@
     "username": "HUMOYUN",
     "timestamp": "2025-10-04T00:47:47.513425",
     "time_display": "00:47",
+    "date_display": "04.10.2025"
+  },
+  {
+    "action": "MFY yangilandi",
+    "details": "Andijon, poytug shaxri, Guzar mfy -> Andijon, poytug shaxri, Guzar mfyp",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-04T01:10:59.031526",
+    "time_display": "01:10",
+    "date_display": "04.10.2025"
+  },
+  {
+    "action": "Xodim qo'shildi",
+    "details": "Andijon, poytug shaxri, dostlik Mfy - HISOBCHI: DIYORBEK BAHORDIROB",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-04T01:33:18.714220",
+    "time_display": "01:33",
+    "date_display": "04.10.2025"
+  },
+  {
+    "action": "Xodim qo'shildi",
+    "details": "Andijon, poytug shaxri, dostlik Mfy - 2SEKTER ISPEKTIRI: ABDURAHIM",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-04T01:36:45.171467",
+    "time_display": "01:36",
+    "date_display": "04.10.2025"
+  },
+  {
+    "action": "MFY yangilandi",
+    "details": "Andijon, poytug shaxri, dostlik Mfy -> Andijon, poytug shaxri, dostlik MfP",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-04T01:37:01.805188",
+    "time_display": "01:37",
+    "date_display": "04.10.2025"
+  },
+  {
+    "action": "Xodim tahrirlandi",
+    "details": "Andijon, poytug shaxri, dostlik MfP - HISOBCHI: DIYORBEK BAHORDIROB",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-04T01:38:30.455655",
+    "time_display": "01:38",
+    "date_display": "04.10.2025"
+  },
+  {
+    "action": "Xodim qo'shildi",
+    "details": "Andijon, poytug shaxri, amir temur Mfy - sa: sa",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-04T07:05:44.883598",
+    "time_display": "07:05",
+    "date_display": "04.10.2025"
+  },
+  {
+    "action": "Xodim tahrirlandi",
+    "details": "Andijon, poytug shaxri, amir temur Mfy - jasur: sa",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-04T07:06:01.698454",
+    "time_display": "07:06",
+    "date_display": "04.10.2025"
+  },
+  {
+    "action": "Xodim tahrirlandi",
+    "details": "Andijon, poytug shaxri, amir temur Mfy - jasur: jasur akrom",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-04T07:07:23.722930",
+    "time_display": "07:07",
+    "date_display": "04.10.2025"
+  },
+  {
+    "action": "Xodim qo'shildi",
+    "details": "Andijon, poytug shaxri, amir temur Mfy - dsa: AKROM",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-04T07:26:56.990077",
+    "time_display": "07:26",
+    "date_display": "04.10.2025"
+  },
+  {
+    "action": "Tizimga kirish",
+    "details": "HUMOYUN tizimga kirdi",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-04T12:46:35.429794",
+    "time_display": "12:46",
+    "date_display": "04.10.2025"
+  },
+  {
+    "action": "Xodim tahrirlandi",
+    "details": "Andijon, poytug shaxri, amir temur Mfy - hokim: AKROM",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-04T12:48:42.050880",
+    "time_display": "12:48",
+    "date_display": "04.10.2025"
+  },
+  {
+    "action": "Xodim o'chirildi",
+    "details": "Andijon, poytug shaxri, dostlik MfP - 2SEKTER ISPEKTIRI: ABDURAHIM",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-04T12:49:07.815732",
+    "time_display": "12:49",
+    "date_display": "04.10.2025"
+  },
+  {
+    "action": "Xodim tahrirlandi",
+    "details": "Andijon, poytug shaxri, Guzar mfyp - hokimSA: Gopirov Zokirjon",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-04T12:53:18.726745",
+    "time_display": "12:53",
+    "date_display": "04.10.2025"
+  },
+  {
+    "action": "Til o'zgartirildi",
+    "details": "Til ru ga o'zgartirildi",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-04T13:04:58.948231",
+    "time_display": "13:04",
+    "date_display": "04.10.2025"
+  },
+  {
+    "action": "Til o'zgartirildi",
+    "details": "Til uz ga o'zgartirildi",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-04T13:05:01.635855",
+    "time_display": "13:05",
+    "date_display": "04.10.2025"
+  },
+  {
+    "action": "Tizimdan chiqish",
+    "details": "HUMOYUN tizimdan chiqdi",
+    "username": "HUMOYUN",
+    "timestamp": "2025-10-04T13:06:51.991862",
+    "time_display": "13:06",
+    "date_display": "04.10.2025"
+  },
+  {
+    "action": "Tizimga kirish",
+    "details": "admin tizimga kirdi",
+    "username": "admin",
+    "timestamp": "2025-10-04T13:08:28.725176",
+    "time_display": "13:08",
+    "date_display": "04.10.2025"
+  },
+  {
+    "action": "Tizimga kirish",
+    "details": "admin tizimga kirdi",
+    "username": "admin",
+    "timestamp": "2025-10-04T13:14:14.501824",
+    "time_display": "13:14",
     "date_display": "04.10.2025"
   }
 ]

@@ -5,14 +5,57 @@
       "poytug shaxri": {
         "type": "tuman",
         "mfylar": {
-          "Guzar mfy": {
+          "amir temur Mfy": {
             "xodimlar": {
               "hokim": {
-                "ism": "Gopirov Zokirjon",
-                "telefon": "+998 95 999 99 99",
+                "ism": "AKROM",
+                "telefon": "DSADS",
+                "email": "humsoyun200t9utzb@gmail.com",
+                "holat": "faol"
+              },
+              "2-sektor_rahbari": {
+                "ism": "",
+                "telefon": "",
                 "email": "",
                 "holat": "faol"
               },
+              "mfy_raisi": {
+                "ism": "",
+                "telefon": "",
+                "email": "",
+                "holat": "faol"
+              },
+              "iib_inspektori": {
+                "ism": "",
+                "telefon": "",
+                "email": "",
+                "holat": "faol"
+              },
+              "hokim_yordamchisi": {
+                "ism": "",
+                "telefon": "",
+                "email": "",
+                "holat": "faol"
+              },
+              "yoshlar_yetakchisi": {
+                "ism": "",
+                "telefon": "",
+                "email": "",
+                "holat": "faol"
+              },
+              "jasur": {
+                "ism": "jasur akrom",
+                "telefon": "sa",
+                "email": "sa",
+                "holat": "faol"
+              }
+            },
+            "foydalanuvchilar_soni": "0",
+            "yaratilgan_vaqt": "2025-10-04T00:44:56.527218",
+            "holat": "faol"
+          },
+          "Guzar mfyp": {
+            "xodimlar": {
               "2-sektor_rahbari": {
                 "ism": "",
                 "telefon": "",
@@ -48,13 +91,19 @@
                 "telefon": "+998 96 336 66 98",
                 "email": "",
                 "holat": "faol"
+              },
+              "hokimSA": {
+                "ism": "Gopirov Zokirjon",
+                "telefon": "+998 95 999 99 99",
+                "email": "",
+                "holat": "faol"
               }
             },
             "foydalanuvchilar_soni": "0",
             "yaratilgan_vaqt": "2025-10-04T00:44:32.772577",
             "holat": "faol"
           },
-          "dostlik Mfy": {
+          "dostlik MfP": {
             "xodimlar": {
               "hokim": {
                 "ism": "",
@@ -97,53 +146,16 @@
                 "telefon": "+998 93 332 03 45",
                 "email": "",
                 "holat": "faol"
-              }
-            },
-            "foydalanuvchilar_soni": "0",
-            "yaratilgan_vaqt": "2025-10-04T00:44:45.391253",
-            "holat": "faol"
-          },
-          "amir temur Mfy": {
-            "xodimlar": {
-              "hokim": {
-                "ism": "Humoyun Mamasodiqov",
-                "telefon": "+998 95 999 99 99",
-                "email": "",
-                "holat": "faol"
               },
-              "2-sektor_rahbari": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "mfy_raisi": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "iib_inspektori": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "hokim_yordamchisi": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "yoshlar_yetakchisi": {
-                "ism": "",
-                "telefon": "",
+              "HISOBCHI": {
+                "ism": "DIYORBEK BAHORDIROB",
+                "telefon": "+998 94 380 81 82",
                 "email": "",
                 "holat": "faol"
               }
             },
             "foydalanuvchilar_soni": "0",
-            "yaratilgan_vaqt": "2025-10-04T00:44:56.527218",
+            "yaratilgan_vaqt": "2025-10-04T00:44:45.391253",
             "holat": "faol"
           }
         }

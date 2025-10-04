@@ -131,10 +131,10 @@ def load_admins():
         else:
             default_admins = {
                 "admin": {
-                    "password": generate_password_hash("admin123"),
+                    "password": generate_password_hash("SmartMahalla1.0v"),
                     "role": "super_admin",
                     "email": "admin@mahallah.uz",
-                    "phone": "+998901234567",
+                    "phone": "+998933320335",
                     "created_at": datetime.now().isoformat(),
                     "last_login": None,
                     "is_active": True
