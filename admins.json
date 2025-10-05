@@ -1,11 +1,11 @@
 {
-  "admin": {
-    "password": "scrypt:32768:8:1$8X9mvE946Az2nEPi$4a7466a454cba88640dd9f4a7b1d8f00144e9ac4978deb654d1d2cc45c279c3e78b381fc468670e59f5f86ba86a6dade1be3a52367d6f112165c5c332f6cd888",
+  "smartmahalla": {
+    "password": "scrypt:32768:8:1$9MsUcITcsHYp7LiB$23aa6c88d18b57b63dedb6bdf368969d85aae31fa2c6c9423e530ee869aa0969c54949832234b931c60fee6efde4f41b68a8902e550bb8ad4c132784f9aaaa4e",
     "role": "super_admin",
     "email": "admin@mahallah.uz",
-    "phone": "+998901234567",
-    "created_at": "2025-10-04T13:08:28.569609",
-    "last_login": "2025-10-04T13:14:14.502791",
+    "phone": "+998933320335",
+    "created_at": "2025-10-05T09:39:17.092588",
+    "last_login": "2025-10-05T09:39:51.279665",
     "is_active": true
   }
 }

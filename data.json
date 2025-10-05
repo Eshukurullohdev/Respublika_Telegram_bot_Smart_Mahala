@@ -1,60 +1,15 @@
 {
-  "Andijon": {
+  "Andijon viloyati": {
     "type": "viloyat",
     "tumanlar": {
-      "poytug shaxri": {
+      "Shahrixon tumani": {
+        "type": "tuman",
+        "mfylar": {}
+      },
+      "Asakaa tumani": {
         "type": "tuman",
         "mfylar": {
-          "amir temur Mfy": {
-            "xodimlar": {
-              "hokim": {
-                "ism": "AKROM",
-                "telefon": "DSADS",
-                "email": "humsoyun200t9utzb@gmail.com",
-                "holat": "faol"
-              },
-              "2-sektor_rahbari": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "mfy_raisi": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "iib_inspektori": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "hokim_yordamchisi": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "yoshlar_yetakchisi": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "jasur": {
-                "ism": "jasur akrom",
-                "telefon": "sa",
-                "email": "sa",
-                "holat": "faol"
-              }
-            },
-            "foydalanuvchilar_soni": "0",
-            "yaratilgan_vaqt": "2025-10-04T00:44:56.527218",
-            "holat": "faol"
-          },
-          "Guzar mfyp": {
+          "Guzar mfy": {
             "xodimlar": {
               "2-sektor_rahbari": {
                 "ism": "",
@@ -86,103 +41,152 @@
                 "email": "",
                 "holat": "faol"
               },
-              "web dasturchi": {
-                "ism": "Humoyun Mamasodiqov",
-                "telefon": "+998 96 336 66 98",
-                "email": "",
-                "holat": "faol"
-              },
-              "hokimSA": {
+              "hokim5": {
                 "ism": "Gopirov Zokirjon",
-                "telefon": "+998 95 999 99 99",
+                "telefon": "+998 93 332 03 55",
+                "email": "",
+                "holat": "faol"
+              },
+              "o;/il.j fgdf": {
+                "ism": "ilku,jmyhntbgrefvcd",
+                "telefon": "e6dwc stgxyIU",
                 "email": "",
                 "holat": "faol"
               }
             },
             "foydalanuvchilar_soni": "0",
-            "yaratilgan_vaqt": "2025-10-04T00:44:32.772577",
-            "holat": "faol"
-          },
-          "dostlik MfP": {
-            "xodimlar": {
-              "hokim": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "2-sektor_rahbari": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "mfy_raisi": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "iib_inspektori": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "hokim_yordamchisi": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "yoshlar_yetakchisi": {
-                "ism": "",
-                "telefon": "",
-                "email": "",
-                "holat": "faol"
-              },
-              "hokim orin bosari": {
-                "ism": "Gopirov gulmira",
-                "telefon": "+998 93 332 03 45",
-                "email": "",
-                "holat": "faol"
-              },
-              "HISOBCHI": {
-                "ism": "DIYORBEK BAHORDIROB",
-                "telefon": "+998 94 380 81 82",
-                "email": "",
-                "holat": "faol"
-              }
-            },
-            "foydalanuvchilar_soni": "0",
-            "yaratilgan_vaqt": "2025-10-04T00:44:45.391253",
+            "yaratilgan_vaqt": "2025-10-04T22:32:43.400439",
             "holat": "faol"
           }
         }
       },
-      "izboskan tumani": {
-        "type": "",
-        "mfylar": {}
-      },
-      "yangi qishloq": {
-        "type": "tuman",
-        "mfylar": {}
-      },
-      "asaka tumani": {
+      "Paxtaob": {
         "type": "tuman",
         "mfylar": {}
       }
     }
   },
-  "Namangan": {
+  "Buxoro viloyati": {
+    "type": "viloyat",
+    "tumanlar": {
+      "G‘ijduvon tumani": {
+        "type": "tuman",
+        "mfylar": {
+          "SALOM": {
+            "xodimlar": {
+              "hokim": {
+                "ism": "",
+                "telefon": "",
+                "email": "",
+                "holat": "faol"
+              },
+              "2-sektor_rahbari": {
+                "ism": "",
+                "telefon": "",
+                "email": "",
+                "holat": "faol"
+              },
+              "mfy_raisi": {
+                "ism": "",
+                "telefon": "",
+                "email": "",
+                "holat": "faol"
+              },
+              "iib_inspektori": {
+                "ism": "",
+                "telefon": "",
+                "email": "",
+                "holat": "faol"
+              },
+              "hokim_yordamchisi": {
+                "ism": "",
+                "telefon": "",
+                "email": "",
+                "holat": "faol"
+              },
+              "yoshlar_yetakchisi": {
+                "ism": "",
+                "telefon": "",
+                "email": "",
+                "holat": "faol"
+              },
+              "SALOMDIUN": {
+                "ism": "HOKIM",
+                "telefon": "+998 98 988 88 89",
+                "email": "",
+                "holat": "faol"
+              }
+            },
+            "foydalanuvchilar_soni": "0",
+            "yaratilgan_vaqt": "2025-10-05T08:58:09.956240",
+            "holat": "faol"
+          }
+        }
+      },
+      "Vobkent tumani": {
+        "type": "tuman",
+        "mfylar": {}
+      },
+      "Qorako‘l tumani": {
+        "type": "tuman",
+        "mfylar": {}
+      }
+    }
+  },
+  "Farg‘ona viloyati": {
+    "type": "viloyat",
+    "tumanlar": {
+      "Qo‘qon": {
+        "type": "shahar",
+        "mfylar": {}
+      },
+      "Marg‘ilon tumani": {
+        "type": "tuman",
+        "mfylar": {}
+      },
+      "ja": {
+        "type": "tuman",
+        "mfylar": {}
+      }
+    }
+  },
+  "Jizzax viloyati": {
     "type": "viloyat",
     "tumanlar": {}
   },
-  "farg'ona": {
+  "Namangan viloyati": {
     "type": "viloyat",
     "tumanlar": {}
   },
-  "TOSHKENT": {
+  "Navoiy viloyati": {
+    "type": "viloyat",
+    "tumanlar": {}
+  },
+  "Qashqadaryo viloyati": {
+    "type": "viloyat",
+    "tumanlar": {}
+  },
+  "Samarqand viloyati": {
+    "type": "viloyat",
+    "tumanlar": {}
+  },
+  "Sirdaryo viloyati": {
+    "type": "viloyat",
+    "tumanlar": {}
+  },
+  "Surxondaryo viloyati": {
+    "type": "viloyat",
+    "tumanlar": {}
+  },
+  "Toshkent viloyati": {
+    "type": "viloyat",
+    "tumanlar": {}
+  },
+  "Xorazm viloyati": {
+    "type": "viloyat",
+    "tumanlar": {}
+  },
+  "humoyun": {
     "type": "viloyat",
     "tumanlar": {}
   }

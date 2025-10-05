@@ -14,26 +14,39 @@
             --warning-color: #f39c12;
             --danger-color: #e74c3c;
             --info-color: #17a2b8;
+            --light-bg: #f8f9fa;
+            --card-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            --hover-shadow: 0 8px 25px rgba(0,0,0,0.12);
+        }
+        
+        body {
+            background-color: var(--light-bg);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
         
         .sidebar {
-            background: var(--primary-color);
+            background: linear-gradient(180deg, var(--primary-color) 0%, #1a2530 100%);
             min-height: 100vh;
             color: white;
             box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 250px;
+            z-index: 100;
         }
         
         .sidebar .nav-link {
-            color: white;
-            padding: 15px 20px;
+            color: rgba(255,255,255,0.8);
+            padding: 12px 20px;
             border-radius: 8px;
-            margin: 5px 0;
+            margin: 3px 10px;
             transition: all 0.3s ease;
             border: none;
+            font-weight: 500;
         }
         
         .sidebar .nav-link:hover {
             background: rgba(255,255,255,0.1);
+            color: white;
             transform: translateX(5px);
         }
         
@@ -43,17 +56,30 @@
             box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
         }
         
+        .sidebar .nav-link i {
+            width: 20px;
+            text-align: center;
+            margin-right: 10px;
+        }
+        
+        .main-content {
+            margin-left: 250px;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
         .settings-card {
             border-radius: 15px;
             margin-bottom: 25px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            box-shadow: var(--card-shadow);
             border: none;
             transition: all 0.3s ease;
             overflow: hidden;
+            background: white;
         }
         
         .settings-card:hover {
-            box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+            box-shadow: var(--hover-shadow);
             transform: translateY(-3px);
         }
         
@@ -74,6 +100,7 @@
             padding: 12px 15px;
             border: 2px solid #e9ecef;
             transition: all 0.3s ease;
+            font-size: 14px;
         }
         
         .form-control:focus, .form-select:focus {
@@ -81,13 +108,16 @@
             box-shadow: 0 0 0 0.3rem rgba(52, 152, 219, 0.15);
         }
         
-        .btn-primary {
-            background: var(--secondary-color);
-            border: none;
-            padding: 12px 25px;
+        .btn {
             border-radius: 10px;
+            padding: 12px 25px;
             font-weight: 600;
             transition: all 0.3s ease;
+            border: none;
+        }
+        
+        .btn-primary {
+            background: var(--secondary-color);
         }
         
         .btn-primary:hover {
@@ -98,17 +128,22 @@
         
         .btn-success {
             background: var(--success-color);
-            border: none;
-            padding: 12px 25px;
-            border-radius: 10px;
-            font-weight: 600;
-            transition: all 0.3s ease;
         }
         
         .btn-success:hover {
             background: #229954;
             transform: translateY(-2px);
             box-shadow: 0 5px 15px rgba(39, 174, 96, 0.3);
+        }
+        
+        .btn-info {
+            background: var(--info-color);
+        }
+        
+        .btn-info:hover {
+            background: #138496;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(23, 162, 184, 0.3);
         }
         
         .admin-table {
@@ -210,20 +245,6 @@
             }
         }
         
-        .main-content {
-            background-color: #f8f9fa;
-            min-height: 100vh;
-        }
-        
-        .nav-link {
-            text-decoration: none;
-        }
-        
-        .dropdown-menu {
-            border-radius: 10px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-        }
-        
         .user-avatar {
             width: 45px;
             height: 45px;
@@ -243,29 +264,88 @@
             margin-top: 30px;
         }
         
-        .btn-info {
-            background: var(--info-color);
-            border: none;
-            padding: 12px 25px;
-            border-radius: 10px;
-            font-weight: 600;
-            transition: all 0.3s ease;
-            color: white;
+        .section-divider {
+            border-top: 2px dashed #e9ecef;
+            margin: 30px 0;
         }
         
-        .btn-info:hover {
-            background: #138496;
-            transform: translateY(-2px);
-            box-shadow: 0 5px 15px rgba(23, 162, 184, 0.3);
-            color: white;
+        .stats-card {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: var(--card-shadow);
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        
+        .stats-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--hover-shadow);
+        }
+        
+        .stats-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            color: var(--secondary-color);
+        }
+        
+        .stats-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+        
+        .stats-label {
+            color: #6c757d;
+            font-weight: 500;
+        }
+        
+        .page-header {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: var(--card-shadow);
+        }
+        
+        .security-tips {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            border-radius: 15px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+        
+        .tip-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 10px;
+        }
+        
+        .tip-item i {
+            color: var(--success-color);
+            margin-right: 10px;
+            margin-top: 3px;
+        }
+        
+        @media (max-width: 768px) {
+            .sidebar {
+                width: 100%;
+                height: auto;
+                position: relative;
+                min-height: auto;
+            }
+            
+            .main-content {
+                margin-left: 0;
+            }
         }
     </style>
 </head>
 <body>
-    <div class="container-fluid">
-        <div class="row">
+    <div class="container-fluid p-0">
+        <div class="row g-0">
             <!-- Sidebar -->
-            <div class="col-md-3 col-lg-2 sidebar p-0">
+            <div class="col-lg-2 sidebar">
                 <div class="p-3">
                     <!-- Logo -->
                     <div class="text-center mb-4 py-3">
@@ -280,44 +360,43 @@
                     <ul class="nav nav-pills flex-column mb-auto">
                         <li class="nav-item">
                             <a href="/admin" class="nav-link">
-                                <i class="fas fa-tachometer-alt me-3"></i>
+                                <i class="fas fa-tachometer-alt"></i>
                                 {{ texts.dashboard }}
                             </a>
                         </li>
                         <li class="nav-item">
                             <a href="/admin/viloyatlar" class="nav-link">
-                                <i class="fas fa-map-marker-alt me-3"></i>
+                                <i class="fas fa-map-marker-alt"></i>
                                 {{ texts.regions }}
                             </a>
                         </li>
                         <li class="nav-item">
                             <a href="/admin/tumanlar" class="nav-link">
-                                <i class="fas fa-map me-3"></i>
+                                <i class="fas fa-map"></i>
                                 {{ texts.districts }}
                             </a>
                         </li>
                         <li class="nav-item">
                             <a href="/admin/mfylar" class="nav-link">
-                                <i class="fas fa-home me-3"></i>
+                                <i class="fas fa-home"></i>
                                 {{ texts.neighborhoods }}
                             </a>
                         </li>
                         <li class="nav-item">
                             <a href="/admin/lavozimlar" class="nav-link">
-                                <i class="fas fa-users me-3"></i>
+                                <i class="fas fa-users"></i>
                                 {{ texts.positions }}
                             </a>
                         </li>
-                       
                         <li class="nav-item">
                             <a href="/admin/faoliyat" class="nav-link">
-                                <i class="fas fa-history me-3"></i>
+                                <i class="fas fa-history"></i>
                                 {{ texts.activity }}
                             </a>
                         </li>
                         <li class="nav-item">
                             <a href="/admin/sozlamalar" class="nav-link active">
-                                <i class="fas fa-cogs me-3"></i>
+                                <i class="fas fa-cogs"></i>
                                 {{ texts.settings }}
                             </a>
                         </li>
@@ -329,9 +408,8 @@
                     <div class="dropdown">
                         <a href="#" class="d-flex align-items-center text-white text-decoration-none dropdown-toggle p-2 rounded" 
                            data-bs-toggle="dropdown" style="background: rgba(255,255,255,0.1);">
-                            <div class="bg-light rounded-circle d-flex align-items-center justify-content-center me-3" 
-                                 style="width: 40px; height: 40px;">
-                                <i class="fas fa-user text-primary"></i>
+                            <div class="user-avatar me-3">
+                                {{ username[0]|upper }}
                             </div>
                             <div class="flex-grow-1">
                                 <strong class="d-block">{{ username }}</strong>
@@ -364,21 +442,66 @@
             </div>
 
             <!-- Main Content -->
-            <div class="col-md-9 col-lg-10 ms-sm-auto px-4 py-4 main-content">
+            <div class="col-lg-10 main-content">
                 <!-- Header -->
-                <div class="d-flex justify-content-between align-items-center mb-4 fade-in">
-                    <div>
-                        <h2 class="fw-bold text-dark mb-1">
-                            <i class="fas fa-cogs me-2"></i>
-                            {{ texts.settings }}
-                        </h2>
-                        <p class="text-muted mb-0">Tizim sozlamalari va profil boshqaruvi</p>
+                <div class="page-header fade-in">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h1 class="fw-bold text-dark mb-1">
+                                <i class="fas fa-cogs me-2"></i>
+                                {{ texts.settings }}
+                            </h1>
+                            <p class="text-muted mb-0">Tizim sozlamalari va profil boshqaruvi</p>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <span class="me-3 text-muted">
+                                <i class="fas fa-user-shield me-2"></i>
+                                {{ session.role|replace('_', ' ')|title if session.role else 'Admin' }}
+                            </span>
+                            <div class="user-avatar">
+                                {{ username[0]|upper }}
+                            </div>
+                        </div>
                     </div>
-                    <div class="d-flex align-items-center">
-                        <span class="me-3 text-muted">
-                            <i class="fas fa-user-shield me-2"></i>
-                            {{ session.role|replace('_', ' ')|title if session.role else 'Admin' }}
-                        </span>
+                </div>
+
+                <!-- Stats Cards -->
+                <div class="row mb-4 fade-in">
+                    <div class="col-md-3 col-sm-6 mb-3">
+                        <div class="stats-card">
+                            <div class="stats-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="stats-number">{{ admins|length }}</div>
+                            <div class="stats-label">Adminlar</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6 mb-3">
+                        <div class="stats-card">
+                            <div class="stats-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="stats-number">{{ stats.total_regions }}</div>
+                            <div class="stats-label">Viloyatlar</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6 mb-3">
+                        <div class="stats-card">
+                            <div class="stats-icon">
+                                <i class="fas fa-map"></i>
+                            </div>
+                            <div class="stats-number">{{ stats.total_districts }}</div>
+                            <div class="stats-label">Tumanlar</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6 mb-3">
+                        <div class="stats-card">
+                            <div class="stats-icon">
+                                <i class="fas fa-home"></i>
+                            </div>
+                            <div class="stats-number">{{ stats.total_neighborhoods }}</div>
+                            <div class="stats-label">MFYlar</div>
+                        </div>
                     </div>
                 </div>
 
@@ -397,25 +520,37 @@
                                 <div class="col-md-6">
                                     <div class="mb-4">
                                         <label class="form-label fw-bold">Foydalanuvchi nomi</label>
-                                        <input type="text" class="form-control" value="{{ username }}" readonly>
-                                        <div class="form-text">Foydalanuvchi nomini o'zgartirish mumkin emas</div>
+                                        <div class="input-group">
+                                            <span class="input-group-text"><i class="fas fa-user"></i></span>
+                                            <input type="text" class="form-control" value="{{ username }}" readonly>
+                                        </div>
+                                        <div class="form-text">Foydalanuvchi nomini o'zgartirish uchun pastdagi bo'limdan foydalaning</div>
                                     </div>
                                     
                                     <div class="mb-4">
                                         <label class="form-label fw-bold">Joriy parol</label>
-                                        <input type="password" class="form-control" name="current_password" placeholder="Joriy parolingizni kiriting" required>
+                                        <div class="input-group">
+                                            <span class="input-group-text"><i class="fas fa-lock"></i></span>
+                                            <input type="password" class="form-control" name="current_password" placeholder="Joriy parolingizni kiriting" required>
+                                        </div>
                                     </div>
                                     
                                     <div class="mb-4">
                                         <label class="form-label fw-bold">Yangi parol</label>
-                                        <input type="password" class="form-control" name="new_password" id="newPassword" placeholder="Yangi parol kiriting" required onkeyup="checkPasswordStrength()">
+                                        <div class="input-group">
+                                            <span class="input-group-text"><i class="fas fa-key"></i></span>
+                                            <input type="password" class="form-control" name="new_password" id="newPassword" placeholder="Yangi parol kiriting" required onkeyup="checkPasswordStrength()">
+                                        </div>
                                         <div class="password-strength" id="passwordStrength"></div>
                                         <div class="form-text">Parol kamida 8 belgidan iborat bo'lishi kerak</div>
                                     </div>
                                     
                                     <div class="mb-4">
                                         <label class="form-label fw-bold">Yangi parolni tasdiqlang</label>
-                                        <input type="password" class="form-control" name="confirm_password" id="confirmPassword" placeholder="Yangi parolni qayta kiriting" required onkeyup="checkPasswordMatch()">
+                                        <div class="input-group">
+                                            <span class="input-group-text"><i class="fas fa-check-circle"></i></span>
+                                            <input type="password" class="form-control" name="confirm_password" id="confirmPassword" placeholder="Yangi parolni qayta kiriting" required onkeyup="checkPasswordMatch()">
+                                        </div>
                                         <div class="form-text text-danger" id="passwordMatch" style="display: none;">
                                             <i class="fas fa-exclamation-circle me-1"></i> Parollar mos kelmadi
                                         </div>
@@ -423,49 +558,53 @@
                                     
                                     <button type="button" class="btn btn-primary" onclick="updatePassword()">
                                         <i class="fas fa-save me-2"></i>
-                                        {{ texts.save }}
+                                        Parolni yangilash
                                     </button>
                                 </div>
                                 
                                 <div class="col-md-6">
-                                    <div class="p-4 rounded" style="background: #f8f9fa; border-left: 4px solid var(--secondary-color);">
+                                    <div class="security-tips">
                                         <h6 class="fw-bold text-primary mb-3">
                                             <i class="fas fa-shield-alt me-2"></i>
                                             Parol xavfsizligi
                                         </h6>
-                                        <ul class="list-unstyled mb-0">
-                                            <li class="mb-2">
-                                                <i class="fas fa-check text-success me-2"></i>
-                                                Kamida 8 ta belgi
-                                            </li>
-                                            <li class="mb-2">
-                                                <i class="fas fa-check text-success me-2"></i>
-                                                Katta va kichik harflar
-                                            </li>
-                                            <li class="mb-2">
-                                                <i class="fas fa-check text-success me-2"></i>
-                                                Raqamlar va belgilar
-                                            </li>
-                                            <li class="mb-2">
-                                                <i class="fas fa-check text-success me-2"></i>
-                                                O'xshash parollardan foydalanmang
-                                            </li>
-                                        </ul>
+                                        <div class="tip-item">
+                                            <i class="fas fa-check-circle"></i>
+                                            <span>Kamida 8 ta belgidan iborat bo'lsin</span>
+                                        </div>
+                                        <div class="tip-item">
+                                            <i class="fas fa-check-circle"></i>
+                                            <span>Katta va kichik harflardan foydalaning</span>
+                                        </div>
+                                        <div class="tip-item">
+                                            <i class="fas fa-check-circle"></i>
+                                            <span>Raqamlar va maxsus belgilar qo'shing</span>
+                                        </div>
+                                        <div class="tip-item">
+                                            <i class="fas fa-check-circle"></i>
+                                            <span>Oldingi parollaringizga o'xshamasligiga ishonch hosil qiling</span>
+                                        </div>
                                     </div>
                                     
                                     <!-- Login o'zgartirish bo'limi -->
-                                    <div class="login-change-section">
+                                    <div class="login-change-section mt-4">
                                         <h6 class="fw-bold text-info mb-3">
                                             <i class="fas fa-user-edit me-2"></i>
                                             Login o'zgartirish
                                         </h6>
                                         <div class="mb-3">
                                             <label class="form-label fw-bold">Yangi login</label>
-                                            <input type="text" class="form-control" name="new_username" id="newUsername" placeholder="Yangi login kiriting">
+                                            <div class="input-group">
+                                                <span class="input-group-text"><i class="fas fa-user-edit"></i></span>
+                                                <input type="text" class="form-control" name="new_username" id="newUsername" placeholder="Yangi login kiriting">
+                                            </div>
                                         </div>
                                         <div class="mb-3">
                                             <label class="form-label fw-bold">Login o'zgartirish uchun parol</label>
-                                            <input type="password" class="form-control" name="username_change_password" placeholder="Parolingizni kiriting">
+                                            <div class="input-group">
+                                                <span class="input-group-text"><i class="fas fa-lock"></i></span>
+                                                <input type="password" class="form-control" name="username_change_password" placeholder="Parolingizni kiriting">
+                                            </div>
                                         </div>
                                         <button type="button" class="btn btn-info" onclick="updateUsername()">
                                             <i class="fas fa-user-edit me-2"></i>
@@ -506,15 +645,15 @@
                                 </div>
                             </div>
                             <div class="col-md-6">
-                                <div class="text-center p-3 rounded" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white;">
-                                    <i class="fas fa-globe fa-2x mb-2"></i>
+                                <div class="text-center p-4 rounded" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white;">
+                                    <i class="fas fa-globe fa-3x mb-3"></i>
                                     <h6 class="mb-1">Joriy til</h6>
-                                    <h5 class="fw-bold mb-0">
+                                    <h4 class="fw-bold mb-0">
                                         {% if language == 'uz' %}O'zbekcha
                                         {% elif language == 'ru' %}Русский
                                         {% elif language == 'en' %}English
                                         {% endif %}
-                                    </h5>
+                                    </h4>
                                 </div>
                             </div>
                         </div>
@@ -537,7 +676,7 @@
                                 <i class="fas fa-user-plus me-2"></i>
                                 Yangi admin qo'shish
                             </button>
-                            <span class="badge bg-primary fs-6">
+                            <span class="badge bg-primary fs-6 p-2">
                                 {{ admins|length }} ta admin
                             </span>
                         </div>

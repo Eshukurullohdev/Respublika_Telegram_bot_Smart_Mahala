@@ -48,64 +48,7 @@ def load_data():
         else:
             print("🆕 Yangi ma'lumotlar bazasi yaratildi")
             initial_data = {
-                "Toshkent shahri": {
-                    "type": "viloyat",
-                    "tumanlar": {
-                        "Mirzo Ulug'bek tumani": {
-                            "type": "tuman",
-                            "mfylar": {
-                                "Traktorsozlar MFY": {
-                                    "xodimlar": {
-                                        "hokim": {
-                                            "ism": "Ali Valiyev",
-                                            "telefon": "+998-901234567",
-                                            "email": "hokim@example.com",
-                                            "holat": "faol"
-                                        },
-                                        "2-sektor_rahbari": {
-                                            "ism": "Mannanov Oybek Melsovich",
-                                            "telefon": "+998-997887050", 
-                                            "email": "oybek@example.com",
-                                            "holat": "faol"
-                                        },
-                                        "mfy_raisi": {
-                                            "ism": "Ibragimov Baxodir Baxriyevich",
-                                            "telefon": "+998-974551350",
-                                            "email": "baxodir@example.com",
-                                            "holat": "faol"
-                                        }
-                                    },
-                                    "foydalanuvchilar_soni": "13929",
-                                    "yaratilgan_vaqt": datetime.now().isoformat(),
-                                    "holat": "faol"
-                                }
-                            }
-                        }
-                    }
-                },
-                "Toshkent viloyati": {
-                    "type": "viloyat",
-                    "tumanlar": {
-                        "Olmaliq shahri": {
-                            "type": "shahar",
-                            "mfylar": {
-                                "Markaziy MFY": {
-                                    "xodimlar": {
-                                        "hokim": {
-                                            "ism": "Hasan Husanov",
-                                            "telefon": "+998-901234568",
-                                            "email": "hasan@example.com",
-                                            "holat": "faol"
-                                        }
-                                    },
-                                    "foydalanuvchilar_soni": "8500",
-                                    "yaratilgan_vaqt": datetime.now().isoformat(),
-                                    "holat": "faol"
-                                }
-                            }
-                        }
-                    }
-                }
+             
             }
             save_data(initial_data)
             return initial_data
@@ -130,7 +73,7 @@ def load_admins():
                 return json.load(f)
         else:
             default_admins = {
-                "admin": {
+                "smartmahalla": {
                     "password": generate_password_hash("SmartMahalla1.0v"),
                     "role": "super_admin",
                     "email": "admin@mahallah.uz",
@@ -234,7 +177,6 @@ TEXTS = {
         'activity': 'Faoliyat',
         'logout': 'Chiqish',
         'welcome': 'Xush kelibsiz',
-        'total_users': 'Jami foydalanuvchilar',
         'total_regions': 'Viloyatlar',
         'total_districts': 'Tumanlar/Shaharlar',
         'total_neighborhoods': 'MFYlar',
@@ -1392,7 +1334,6 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
         out = f"📍 *{viloyat} - {tuman}*\n"
         out += f"🏘️ *{mahalla}*\n\n"
-        out += f"👥 *Foydalanuvchilar soni:* {info.get('foydalanuvchilar_soni', '0')}\n\n"
         
         xodimlar = info.get('xodimlar', {})
         for lavozim, malumot in xodimlar.items():
@@ -1451,7 +1392,6 @@ async def stats_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
     stats_text = f"""
 📊 *Smart Mahallah Statistika*
 
-👥 *Jami foydalanuvchilar:* {stats['total_users']}
 🏛️ *Viloyatlar/Shaharlar:* {stats['total_regions']} ta
 📍 *Tumanlar:* {stats['total_districts']} ta
 🏘️ *Mahallalar:* {stats['total_neighborhoods']} ta
@@ -1463,7 +1403,7 @@ async def stats_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 # Botni ishga tushirish
 def run_bot():
-    BOT_TOKEN = "8250661516:AAHNwNWH1JWFK83FDCv6juuptqUvAqPNA98"
+    BOT_TOKEN = "7953323094:AAE81rkkc8oAb5tp8W2dTCLJy55NRxlm_rs"
     
     try:
         loop = asyncio.new_event_loop()
