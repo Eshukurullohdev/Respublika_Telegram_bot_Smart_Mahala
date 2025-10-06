@@ -47,9 +47,7 @@ def load_data():
                 return data
         else:
             print("🆕 Yangi ma'lumotlar bazasi yaratildi")
-            initial_data = {
-             
-            }
+            initial_data = {}
             save_data(initial_data)
             return initial_data
     except Exception as e:
@@ -161,7 +159,7 @@ def add_activity(action, details, username):
 
 # Flask admin panel
 app = Flask(__name__)
-app.secret_key = 'smart-mahallah-secret-key-2024'
+app.secret_key = os.environ.get('SECRET_KEY', 'smart-mahallah-secret-key-2024')
 app.config['SESSION_TYPE'] = 'filesystem'
 
 # Til matnlari
@@ -378,14 +376,14 @@ def admin_dashboard():
     active_admins = sum(1 for admin in admins.values() if admin.get('is_active', False))
     
     return render_template('admin_dashboard.html', 
-                         data=DATA, 
-                         stats=stats, 
-                         username=session.get('username'),
-                         now=datetime.now().strftime('%H:%M'),
-                         texts=TEXTS[language],
-                         active_admins=active_admins,
-                         activities=activities,
-                         language=language)
+                        data=DATA, 
+                        stats=stats, 
+                        username=session.get('username'),
+                        now=datetime.now().strftime('%H:%M'),
+                        texts=TEXTS[language],
+                        active_admins=active_admins,
+                        activities=activities,
+                        language=language)
 
 @app.route('/admin/viloyatlar')
 @login_required
@@ -395,11 +393,11 @@ def admin_viloyatlar():
     language = session.get('language', 'uz')
     
     return render_template('viloyatlar.html', 
-                         data=DATA, 
-                         stats=stats, 
-                         username=session.get('username'),
-                         texts=TEXTS[language],
-                         language=language)
+                        data=DATA, 
+                        stats=stats, 
+                        username=session.get('username'),
+                        texts=TEXTS[language],
+                        language=language)
 
 @app.route('/admin/tumanlar')
 @login_required
@@ -420,12 +418,12 @@ def admin_tumanlar():
             })
     
     return render_template('tumanlar.html', 
-                         data=DATA, 
-                         stats=stats, 
-                         tumanlar=tumanlar_list,
-                         username=session.get('username'),
-                         texts=TEXTS[language],
-                         language=language)
+                        data=DATA, 
+                        stats=stats, 
+                        tumanlar=tumanlar_list,
+                        username=session.get('username'),
+                        texts=TEXTS[language],
+                        language=language)
 
 @app.route('/admin/mfylar')
 @login_required
@@ -449,12 +447,12 @@ def admin_mfylar():
                 })
     
     return render_template('mfylar.html', 
-                         data=DATA, 
-                         stats=stats, 
-                         mfylar=mfylar_list,
-                         username=session.get('username'),
-                         texts=TEXTS[language],
-                         language=language)
+                        data=DATA, 
+                        stats=stats, 
+                        mfylar=mfylar_list,
+                        username=session.get('username'),
+                        texts=TEXTS[language],
+                        language=language)
 
 @app.route('/admin/lavozimlar')
 @login_required
@@ -486,13 +484,13 @@ def admin_lavozimlar():
                         })
     
     return render_template('lavozimlar.html', 
-                         data=DATA, 
-                         stats=stats, 
-                         lavozimlar=lavozimlar,
-                         xodimlar=xodimlar_list,
-                         username=session.get('username'),
-                         texts=TEXTS[language],
-                         language=language)
+                        data=DATA, 
+                        stats=stats, 
+                        lavozimlar=lavozimlar,
+                        xodimlar=xodimlar_list,
+                        username=session.get('username'),
+                        texts=TEXTS[language],
+                        language=language)
 
 @app.route('/admin/sozlamalar')
 @login_required
@@ -506,14 +504,14 @@ def admin_sozlamalar():
     active_admins = sum(1 for admin in admins.values() if admin.get('is_active', False))
     
     return render_template('sozlamalar.html', 
-                         data=DATA, 
-                         stats=stats, 
-                         username=session.get('username'),
-                         settings=settings,
-                         admins=admins,
-                         active_admins=active_admins,
-                         texts=TEXTS[language],
-                         language=language)
+                        data=DATA, 
+                        stats=stats, 
+                        username=session.get('username'),
+                        settings=settings,
+                        admins=admins,
+                        active_admins=active_admins,
+                        texts=TEXTS[language],
+                        language=language)
 
 @app.route('/admin/faoliyat')
 @login_required
@@ -524,12 +522,12 @@ def admin_faoliyat():
     activities = load_activity()
     
     return render_template('faoliyat.html', 
-                         data=DATA, 
-                         stats=stats, 
-                         username=session.get('username'),
-                         texts=TEXTS[language],
-                         activities=activities,
-                         language=language)
+                        data=DATA, 
+                        stats=stats, 
+                        username=session.get('username'),
+                        texts=TEXTS[language],
+                        activities=activities,
+                        language=language)
 
 @app.route('/admin/xodimlar')
 @login_required
@@ -551,15 +549,15 @@ def admin_xodimlar():
             xodimlar = DATA[viloyat]['tumanlar'][tuman]['mfylar'][mahalla]['xodimlar']
     
     return render_template('xodimlar.html', 
-                         data=DATA, 
-                         stats=stats, 
-                         username=session.get('username'),
-                         texts=TEXTS[language],
-                         xodimlar=xodimlar,
-                         selected_viloyat=viloyat,
-                         selected_tuman=tuman,
-                         selected_mahalla=mahalla,
-                         language=language)
+                        data=DATA, 
+                        stats=stats, 
+                        username=session.get('username'),
+                        texts=TEXTS[language],
+                        xodimlar=xodimlar,
+                        selected_viloyat=viloyat,
+                        selected_tuman=tuman,
+                        selected_mahalla=mahalla,
+                        language=language)
 
 # API Route'lari
 @app.route('/admin/add_viloyat', methods=['POST'])
@@ -1237,8 +1235,8 @@ def get_xodimlar():
 def not_found(error):
     language = session.get('language', 'uz') if session.get('logged_in') else 'uz'
     return render_template('404.html', 
-                         language=language, 
-                         texts=TEXTS.get(language, TEXTS['uz'])), 404
+                        language=language, 
+                        texts=TEXTS.get(language, TEXTS['uz'])), 404
 
 # Telegram bot qismi
 def get_viloyatlar():
@@ -1403,7 +1401,7 @@ async def stats_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 # Botni ishga tushirish
 def run_bot():
-    BOT_TOKEN = "7953323094:AAE81rkkc8oAb5tp8W2dTCLJy55NRxlm_rs"
+    BOT_TOKEN = os.environ.get('BOT_TOKEN', "7953323094:AAE81rkkc8oAb5tp8W2dTCLJy55NRxlm_rs")
     
     try:
         loop = asyncio.new_event_loop()
@@ -1420,7 +1418,8 @@ def run_bot():
     except Exception as e:
         print(f"❌ Bot xatosi: {e}")
 
-if __name__ == "__main__":
+# Asosiy funksiya
+def main():
     for folder in ['templates', 'backups', 'exports']:
         if not os.path.exists(folder):
             os.makedirs(folder)
@@ -1431,8 +1430,12 @@ if __name__ == "__main__":
     bot_thread.start()
     
     print("🌐 Admin panel http://localhost:5000/admin da ishga tushdi")
-    print("🔐 Login: admin, Parol: admin123")
+    print("🔐 Login: smartmahalla, Parol: SmartMahalla1.0v")
     print("🤖 Bot ishga tushirildi")
     print("📊 Ma'lumotlar bazasi yuklandi")
     
-    app.run(host='0.0.0.0', port=5000, debug=False)
+    port = int(os.environ.get('PORT', 5000))
+    app.run(host='0.0.0.0', port=port, debug=False)
+
+if __name__ == "__main__":
+    main()
