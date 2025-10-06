@@ -1247,7 +1247,7 @@ def get_viloyatlar():
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     user = update.effective_user
-    text = f"👋 Assalomu alaykum, {user.first_name}!\n\n🏛️ *Smart Mahallah* botiga xush kelibsiz!\n\nViloyatingizni tanlang:"
+    text = f"👋 Assalomu alaykum, {user.first_name}!\n\n🏛️ *Smart Mahalla* botiga xush kelibsiz!\n\nViloyatingizni tanlang:"
     keyboard = []
     for v in get_viloyatlar():
         keyboard.append([InlineKeyboardButton(f"🏛️ {v}", callback_data=f"VIL|{v}")])
@@ -1362,14 +1362,14 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
             for v in get_viloyatlar():
                 keyboard.append([InlineKeyboardButton(f"🏛️ {v}", callback_data=f"VIL|{v}")])
             await query.edit_message_text(
-                "👋 *Smart Mahallah* botiga xush kelibsiz!\n\n🏛️ Viloyatingizni tanlang:",
+                "👋 *Smart Mahalla* botiga xush kelibsiz!\n\n🏛️ Viloyatingizni tanlang:",
                 reply_markup=InlineKeyboardMarkup(keyboard),
                 parse_mode="Markdown"
             )
 
 async def help_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
     help_text = """
-🤖 *Smart Mahallah Bot*
+🤖 *Smart Mahalla Bot*
 
 *Buyruqlar:*
 /start - Botni ishga tushirish

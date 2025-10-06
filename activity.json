@@ -1,237 +1,5 @@
 [
   {
-    "action": "Yangi viloyat qo'shildi",
-    "details": "Jizzax viloyati qo'shildi",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:27:40.147097",
-    "time_display": "22:27",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Yangi viloyat qo'shildi",
-    "details": "Namangan viloyati qo'shildi",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:27:47.400254",
-    "time_display": "22:27",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Yangi viloyat qo'shildi",
-    "details": "Navoiy viloyati qo'shildi",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:28:10.760040",
-    "time_display": "22:28",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Yangi viloyat qo'shildi",
-    "details": "Qashqadaryo viloyati qo'shildi",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:28:18.855198",
-    "time_display": "22:28",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Yangi viloyat qo'shildi",
-    "details": "Samarqand viloyati qo'shildi",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:28:35.690604",
-    "time_display": "22:28",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Yangi viloyat qo'shildi",
-    "details": "Sirdaryo viloyati qo'shildi",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:28:42.767468",
-    "time_display": "22:28",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Yangi viloyat qo'shildi",
-    "details": "Surxondaryo viloyati qo'shildi",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:28:48.889773",
-    "time_display": "22:28",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Yangi viloyat qo'shildi",
-    "details": "Toshkent viloyati qo'shildi",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:28:56.089930",
-    "time_display": "22:28",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Yangi viloyat qo'shildi",
-    "details": "Xorazm viloyati qo'shildi",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:29:03.680411",
-    "time_display": "22:29",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Yangi tuman/shahar qo'shildi",
-    "details": "Andijon viloyati, Asaka tumani (tuman) qo'shildi",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:30:04.130217",
-    "time_display": "22:30",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Yangi tuman/shahar qo'shildi",
-    "details": "Andijon viloyati, Paxtaobod tumani (shahar) qo'shildi",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:30:15.415034",
-    "time_display": "22:30",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Yangi tuman/shahar qo'shildi",
-    "details": "Andijon viloyati, Shahrixon tumani (tuman) qo'shildi",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:30:27.536897",
-    "time_display": "22:30",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Til o'zgartirildi",
-    "details": "Til uz ga o'zgartirildi",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:30:53.370968",
-    "time_display": "22:30",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Yangi tuman/shahar qo'shildi",
-    "details": "Buxoro viloyati, G‘ijduvon tumani (tuman) qo'shildi",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:31:05.402724",
-    "time_display": "22:31",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Yangi tuman/shahar qo'shildi",
-    "details": "Buxoro viloyati, Vobkent tumani (tuman) qo'shildi",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:31:19.249067",
-    "time_display": "22:31",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Yangi tuman/shahar qo'shildi",
-    "details": "Buxoro viloyati, Qorako‘l tumani (tuman) qo'shildi",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:31:28.662314",
-    "time_display": "22:31",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Yangi tuman/shahar qo'shildi",
-    "details": "Farg‘ona viloyati, Qo‘qon (shahar) qo'shildi",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:32:03.556087",
-    "time_display": "22:32",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Yangi tuman/shahar qo'shildi",
-    "details": "Farg‘ona viloyati, Marg‘ilon tumani (tuman) qo'shildi",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:32:19.122724",
-    "time_display": "22:32",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Yangi MFY qo'shildi",
-    "details": "Andijon viloyati, Asaka tumani, Guzar mfy MFYsi qo'shildi",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:32:43.406971",
-    "time_display": "22:32",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Xodim qo'shildi",
-    "details": "Andijon viloyati, Asaka tumani, Guzar mfy - hokim: Gopirov Zokirjon",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:32:56.374295",
-    "time_display": "22:32",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Tuman yangilandi",
-    "details": "Andijon viloyati, Asaka tumani -> Andijon viloyati, Asakaa tumani (tuman)",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:33:30.654873",
-    "time_display": "22:33",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Yangi viloyat qo'shildi",
-    "details": "humoyun qo'shildi",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:36:31.982797",
-    "time_display": "22:36",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Yangi tuman/shahar qo'shildi",
-    "details": "humoyun, humoyun taur (shahar) qo'shildi",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:36:56.112705",
-    "time_display": "22:36",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Yangi MFY qo'shildi",
-    "details": "humoyun, humoyun taur, humoyun mfy MFYsi qo'shildi",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:37:13.970410",
-    "time_display": "22:37",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Xodim qo'shildi",
-    "details": "humoyun, humoyun taur, humoyun mfy - hokim orin bosari: Gopirov Zokirjon",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:37:39.996712",
-    "time_display": "22:37",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Yangi tuman/shahar qo'shildi",
-    "details": "Andijon viloyati, eski shaxar (tuman) qo'shildi",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:38:44.538459",
-    "time_display": "22:38",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Tuman o'chirildi",
-    "details": "Andijon viloyati, eski shaxar (0 ta MFY bilan)",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:38:54.290108",
-    "time_display": "22:38",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Xodim qo'shildi",
-    "details": "Andijon viloyati, Asakaa tumani, Guzar mfy - hokim: Humoyun Mamasodiqov",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:39:22.568384",
-    "time_display": "22:39",
-    "date_display": "04.10.2025"
-  },
-  {
-    "action": "Xodim qo'shildi",
-    "details": "Andijon viloyati, Asakaa tumani, Guzar mfy - hokim5: Gopirov Zokirjon",
-    "username": "humoyun",
-    "timestamp": "2025-10-04T22:39:40.467509",
-    "time_display": "22:39",
-    "date_display": "04.10.2025"
-  },
-  {
     "action": "Xodim qo'shildi",
     "details": "Andijon viloyati, Asakaa tumani, Guzar mfy - hokim: Gopirov Zokirjon",
     "username": "humoyun",
@@ -398,5 +166,237 @@
     "timestamp": "2025-10-05T09:59:53.672632",
     "time_display": "09:59",
     "date_display": "05.10.2025"
+  },
+  {
+    "action": "Tizimga kirish",
+    "details": "smartmahalla tizimga kirdi",
+    "username": "smartmahalla",
+    "timestamp": "2025-10-05T18:41:45.050492",
+    "time_display": "18:41",
+    "date_display": "05.10.2025"
+  },
+  {
+    "action": "Yangi viloyat qo'shildi",
+    "details": "Durbek qo'shildi",
+    "username": "smartmahalla",
+    "timestamp": "2025-10-05T18:42:54.948627",
+    "time_display": "18:42",
+    "date_display": "05.10.2025"
+  },
+  {
+    "action": "Yangi tuman/shahar qo'shildi",
+    "details": "Durbek, Yunusabot (shahar) qo'shildi",
+    "username": "smartmahalla",
+    "timestamp": "2025-10-05T18:43:14.242566",
+    "time_display": "18:43",
+    "date_display": "05.10.2025"
+  },
+  {
+    "action": "Yangi MFY qo'shildi",
+    "details": "Durbek, Yunusabot, GUuzar Mfy MFYsi qo'shildi",
+    "username": "smartmahalla",
+    "timestamp": "2025-10-05T18:44:08.800069",
+    "time_display": "18:44",
+    "date_display": "05.10.2025"
+  },
+  {
+    "action": "Xodim qo'shildi",
+    "details": "Durbek, Yunusabot, GUuzar Mfy - Hokim: Durbek",
+    "username": "smartmahalla",
+    "timestamp": "2025-10-05T18:44:43.682352",
+    "time_display": "18:44",
+    "date_display": "05.10.2025"
+  },
+  {
+    "action": "Tizimga kirish",
+    "details": "smartmahalla tizimga kirdi",
+    "username": "smartmahalla",
+    "timestamp": "2025-10-06T12:20:57.182624",
+    "time_display": "12:20",
+    "date_display": "06.10.2025"
+  },
+  {
+    "action": "Yangi viloyat qo'shildi",
+    "details": "Amerika qo'shildi",
+    "username": "smartmahalla",
+    "timestamp": "2025-10-06T12:22:06.005204",
+    "time_display": "12:22",
+    "date_display": "06.10.2025"
+  },
+  {
+    "action": "Yangi tuman/shahar qo'shildi",
+    "details": "Amerika, yunusabot (tuman) qo'shildi",
+    "username": "smartmahalla",
+    "timestamp": "2025-10-06T12:22:58.255960",
+    "time_display": "12:22",
+    "date_display": "06.10.2025"
+  },
+  {
+    "action": "Yangi tuman/shahar qo'shildi",
+    "details": "Amerika, Korea (shahar) qo'shildi",
+    "username": "smartmahalla",
+    "timestamp": "2025-10-06T12:23:42.491633",
+    "time_display": "12:23",
+    "date_display": "06.10.2025"
+  },
+  {
+    "action": "Yangi MFY qo'shildi",
+    "details": "Amerika, yunusabot, Guzar MFY MFYsi qo'shildi",
+    "username": "smartmahalla",
+    "timestamp": "2025-10-06T12:23:59.928120",
+    "time_display": "12:23",
+    "date_display": "06.10.2025"
+  },
+  {
+    "action": "Yangi MFY qo'shildi",
+    "details": "Amerika, yunusabot, dostlik MFy MFYsi qo'shildi",
+    "username": "smartmahalla",
+    "timestamp": "2025-10-06T12:24:23.468696",
+    "time_display": "12:24",
+    "date_display": "06.10.2025"
+  },
+  {
+    "action": "Xodim qo'shildi",
+    "details": "Amerika, yunusabot, Guzar MFY - Hokim orin bosari: Humoyun Mamasodiqov",
+    "username": "smartmahalla",
+    "timestamp": "2025-10-06T12:25:15.090520",
+    "time_display": "12:25",
+    "date_display": "06.10.2025"
+  },
+  {
+    "action": "Viloyat o'chirildi",
+    "details": "Durbek viloyati o'chirildi",
+    "username": "smartmahalla",
+    "timestamp": "2025-10-06T12:26:04.653614",
+    "time_display": "12:26",
+    "date_display": "06.10.2025"
+  },
+  {
+    "action": "Viloyat o'chirildi",
+    "details": "humoyun viloyati o'chirildi",
+    "username": "smartmahalla",
+    "timestamp": "2025-10-06T12:26:11.977809",
+    "time_display": "12:26",
+    "date_display": "06.10.2025"
+  },
+  {
+    "action": "Tuman o'chirildi",
+    "details": "Amerika, Korea (0 ta MFY bilan)",
+    "username": "smartmahalla",
+    "timestamp": "2025-10-06T12:27:17.404624",
+    "time_display": "12:27",
+    "date_display": "06.10.2025"
+  },
+  {
+    "action": "Xodim qo'shildi",
+    "details": "Amerika, yunusabot, Guzar MFY - hokim: Gopirov Zokirjon",
+    "username": "smartmahalla",
+    "timestamp": "2025-10-06T12:28:20.940289",
+    "time_display": "12:28",
+    "date_display": "06.10.2025"
+  },
+  {
+    "action": "Xodim tahrirlandi",
+    "details": "Amerika, yunusabot, Guzar MFY - iib: G'opirov Zokirjon",
+    "username": "smartmahalla",
+    "timestamp": "2025-10-06T12:29:02.868555",
+    "time_display": "12:29",
+    "date_display": "06.10.2025"
+  },
+  {
+    "action": "Yangi tuman/shahar qo'shildi",
+    "details": "Amerika, xitoy (shahar) qo'shildi",
+    "username": "smartmahalla",
+    "timestamp": "2025-10-06T12:30:26.811809",
+    "time_display": "12:30",
+    "date_display": "06.10.2025"
+  },
+  {
+    "action": "Tuman yangilandi",
+    "details": "Andijon viloyati, Shahrixon tumani -> Andijon viloyati, sergili (tuman)",
+    "username": "smartmahalla",
+    "timestamp": "2025-10-06T12:31:29.326411",
+    "time_display": "12:31",
+    "date_display": "06.10.2025"
+  },
+  {
+    "action": "MFY yangilandi",
+    "details": "Amerika, yunusabot, Guzar MFY -> Amerika, yunusabot, Guzar MFY",
+    "username": "smartmahalla",
+    "timestamp": "2025-10-06T12:32:11.098063",
+    "time_display": "12:32",
+    "date_display": "06.10.2025"
+  },
+  {
+    "action": "MFY o'chirildi",
+    "details": "Amerika, yunusabot, Guzar MFY MFYsi o'chirildi",
+    "username": "smartmahalla",
+    "timestamp": "2025-10-06T12:32:37.077735",
+    "time_display": "12:32",
+    "date_display": "06.10.2025"
+  },
+  {
+    "action": "Login o'zgartirildi",
+    "details": "smartmahalla -> humoyun",
+    "username": "humoyun",
+    "timestamp": "2025-10-06T12:36:06.527352",
+    "time_display": "12:36",
+    "date_display": "06.10.2025"
+  },
+  {
+    "action": "Parol yangilandi",
+    "details": "humoyun parolini yangiladi",
+    "username": "humoyun",
+    "timestamp": "2025-10-06T12:36:54.305968",
+    "time_display": "12:36",
+    "date_display": "06.10.2025"
+  },
+  {
+    "action": "Til o'zgartirildi",
+    "details": "Til ru ga o'zgartirildi",
+    "username": "humoyun",
+    "timestamp": "2025-10-06T12:37:07.015910",
+    "time_display": "12:37",
+    "date_display": "06.10.2025"
+  },
+  {
+    "action": "Til o'zgartirildi",
+    "details": "Til en ga o'zgartirildi",
+    "username": "humoyun",
+    "timestamp": "2025-10-06T12:37:17.966354",
+    "time_display": "12:37",
+    "date_display": "06.10.2025"
+  },
+  {
+    "action": "Til o'zgartirildi",
+    "details": "Til uz ga o'zgartirildi",
+    "username": "humoyun",
+    "timestamp": "2025-10-06T12:37:24.864606",
+    "time_display": "12:37",
+    "date_display": "06.10.2025"
+  },
+  {
+    "action": "Yangi admin qo'shildi",
+    "details": "hokim admin qo'shildi",
+    "username": "humoyun",
+    "timestamp": "2025-10-06T12:38:37.048182",
+    "time_display": "12:38",
+    "date_display": "06.10.2025"
+  },
+  {
+    "action": "Tizimga kirish",
+    "details": "hokim tizimga kirdi",
+    "username": "hokim",
+    "timestamp": "2025-10-06T12:40:32.344771",
+    "time_display": "12:40",
+    "date_display": "06.10.2025"
+  },
+  {
+    "action": "Tizimga kirish",
+    "details": "hokim tizimga kirdi",
+    "username": "hokim",
+    "timestamp": "2025-10-06T13:03:22.001281",
+    "time_display": "13:03",
+    "date_display": "06.10.2025"
   }
 ]
